@@ -130,9 +130,9 @@ const speechTimeoutMs = window.DanhYoungSpeech.timeoutFor();
 
   /* Use one lightweight pencil picture for vocabulary and every game. */
   animalsList.forEach(word => {
-    const file = word.name.toLowerCase() + (word.name === 'Turtle' ? '-pencil-v3.webp' : '-pencil-v2.webp');
+    const file = word.name.toLowerCase() + '-pencil-20261114.webp';
     word.image = './assets/images/pencil/animals/' + file;
-    word.emoji = `<img class="animals-pencil-art" src="./assets/images/pencil/animals/compact/${file}" srcset="./assets/images/pencil/animals/compact/${file} 384w, ${word.image} 768w" sizes="(max-width:600px) 110px, 140px" alt="" width="360" height="360" loading="lazy" decoding="async">`;
+    word.emoji = `<img class="animals-pencil-art" src="./assets/images/pencil/compact/animals/${file}" srcset="./assets/images/pencil/compact/animals/${file} 480w, ${word.image} 768w" sizes="(max-width:600px) 110px, 140px" alt="" width="360" height="360" loading="lazy" decoding="async">`;
   });
   countGameQuestions.forEach(question => {
     const word = animalsList.find(word => word.name.toLowerCase() === question.itemSingular);

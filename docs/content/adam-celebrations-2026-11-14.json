@@ -1,0 +1,32 @@
+{
+  "voice": "Adam - Dominant, Firm",
+  "directory": "shared/answer-audio/celebrations-adam-20261114",
+  "entries": [
+    {
+      "text": "Lantern",
+      "file": "shared/answer-audio/celebrations-adam-20261114/lantern.mp3",
+      "ipa": "/ˈlæn.tən/",
+      "source": "ElevenLabs_2026-11-14T16_12_09_Adam - Dominant, Firm_pre_sp70_s50_sb75_f2.mp3",
+      "voice": "Adam - Dominant, Firm",
+      "model": "Eleven Flash v2",
+      "input": "<phoneme alphabet=\"ipa\" ph=\"ˈlæntən\">Lantern</phoneme>",
+      "speed": 0.7,
+      "durationSeconds": 0.97,
+      "sha256": "f992aeab76162cf2b4686dfd0744afb0c8267b5c6654171e4cf5dc47de8ff2b8",
+      "ipaListeningReview": "approved-by-user"
+    },
+    {
+      "text": "Invitation",
+      "file": "shared/answer-audio/celebrations-adam-20261114/invitation.mp3",
+      "ipa": "/ˌɪn.vɪˈteɪ.ʃən/",
+      "source": "ElevenLabs_2026-11-14T16_12_12_Adam - Dominant, Firm_pre_sp70_s50_sb75_f2.mp3",
+      "voice": "Adam - Dominant, Firm",
+      "model": "Eleven Flash v2",
+      "input": "<phoneme alphabet=\"ipa\" ph=\"ˌɪnvɪˈteɪʃən\">Invitation</phoneme>",
+      "speed": 0.7,
+      "durationSeconds": 1.25,
+      "sha256": "b383f762c4e6aba6a00f16d9cc06ba596727fa88dda72bd2f16babf1fde9d9fb",
+      "ipaListeningReview": "approved-by-user"
+    }
+  ]
+}

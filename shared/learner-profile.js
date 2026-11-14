@@ -154,7 +154,7 @@
   const libraryWord = text => !grade3DeviceWord(text) && Object.hasOwn(vocabularyVoiceLibrary,text.toLowerCase());
   const topicWordRecording = text => {
     const topic = document.body?.dataset.topic;
-    const recordings = window.grade2ExtendedTopics?.[topic]?.wordRecordings;
+    const recordings = topic === 'bodyparts' ? window.bodyPartsLesson?.wordRecordings : window.grade2ExtendedTopics?.[topic]?.wordRecordings;
     const word = text.toLowerCase();
     return recordings && Object.hasOwn(recordings, word) ? recordings[word] : null;
   };

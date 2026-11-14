@@ -28,7 +28,7 @@ Ghi nhận nguồn và kết quả kiểm tra của từng tệp. Giữ URL, n�
 
 1. Mở Text to Speech bằng phiên được phép sử dụng. Chọn giọng **Adam – Dominant, Firm**. Đợt trước đã dùng **Eleven Multilingual v2**.
 2. Chọn tốc độ **0,7×** trong ElevenLabs trước khi tạo. Sau thao tác, kiểm tra giá trị hiển thị và tên tệp tải về. Đợt trước tên tệp có `sp70`. Nếu tệp thể hiện tốc độ khác, kiểm tra cài đặt và tạo lại mục đó.
-3. Nhập **một từ hoặc một cụm từ**, tạo và tải MP3 của mục đó. Lặp lại cho từng mục. Với mẫu câu, nhập và tạo từng câu riêng. Không ghép nhiều từ hoặc nhiều câu trong một lượt tạo.
+3. Với từ vựng, dùng mô hình hỗ trợ nhập IPA (ví dụ Eleven Flash v2 với thẻ `phoneme`) và nhập phiên âm đích của **một từ hoặc một cụm từ** theo dữ liệu trên thẻ. Tạo và tải MP3 riêng cho từng mục. Với mẫu câu, nhập và tạo từng câu riêng. Không ghép nhiều mục trong một lượt tạo.
 4. Ghi ngay từ đích, nội dung đã nhập, thời điểm hoặc tên tệp nguồn, giọng, model và tốc độ. Đối chiếu tệp vừa tải với đúng lượt vừa tạo trước khi chuyển sang mục tiếp theo.
 5. Trường hợp phát âm sai hoặc tên ngắn dễ nhầm, tạo lại mục đó và kiểm tra. Nếu dùng cách viết đồng âm để gợi đúng âm, chỉ dùng khi phát âm thực sự trùng trong ngữ cảnh, ghi rõ chữ đã nhập và từ đích trong danh mục, và yêu cầu người nghe kiểm tra khi chưa xác minh được. Ví dụ thử nghiệm trước đây dùng “Thai” để tạo âm /taɪ/ cho **tie** nghĩa là cà vạt. Trường hợp này cần kiểm tra nghe, vì kết quả nhận dạng từ đồng âm không tự xác nhận được ý nghĩa.
 
@@ -54,7 +54,7 @@ Trước khi dùng công cụ tạo âm hoặc tự động hóa trình duyệt,
 
 ## 6. Nghiệm thu trước khi báo hoàn thành
 
-- **Nội dung âm**. Mỗi MP3 giải mã được, không im lặng hoặc méo, không bị cắt và đọc đúng chữ trên thẻ. Nghe từng tệp nếu có khả năng nghe. Nhận dạng giọng tự động chỉ là đối chiếu bổ trợ, đặc biệt với từ ngắn, từ đồng âm và tên riêng. Nếu không thể nghe hoặc kết quả còn mâu thuẫn, nêu rõ mục cần người dùng nghe.
+- **Nội dung âm**. Mỗi MP3 giải mã được, không im lặng hoặc méo và không bị cắt. Nghe từng tệp cuối để đối chiếu từng âm vị, trọng âm chính/phụ và biến thể giọng với IPA trên thẻ. Ghi IPA đích và kết quả nghe trong danh mục. Nhận dạng đúng chữ và IPA đã nhập vào công cụ chỉ là thông tin bổ trợ. Giữ bản chưa nghe xác minh hoặc có kết quả mâu thuẫn ở trạng thái chờ duyệt trước khi gắn vào website.
 - **Đường phát thực tế**. Đối chiếu từng thẻ với đúng tên và URL tệp, kiểm tra tốc độ phát thực tế. Khi thay tệp, kiểm tra nội dung được trả về là tệp mới, kể cả khi có cache.
 - **Thao tác thẻ**. Thử ít nhất thẻ đầu và cuối, vùng ảnh, chữ và khoảng trống, chuột hoặc chạm và Enter/Space. Xác nhận một thao tác phát một lần, không cộng điểm, lật thẻ hoặc chuyển câu.
 - **Vòng học và âm thanh**. Kiểm tra trả lời đúng, tự sửa đúng và câu kế tiếp khi thuộc phạm vi công việc. Kiểm tra không tự đọc khi mở hoặc khôi phục, tải trước im lặng, tắt âm, thao tác lặp, đổi hoặc ẩn tab và lỗi mạng. Với màn hình máy tính bảng có thay đổi liên quan, kiểm tra cả dọc và ngang.

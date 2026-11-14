@@ -296,7 +296,8 @@
     rooms: make('rooms','Rooms in a House','🏡','Các phòng quen thuộc trong nhà','This is the + tên phòng.',rooms,names(rooms).map(([id, meaning]) => [id,`Đây là ${meaning}.`,`This is the ${id.replaceAll('-', ' ')}.`])),
     transport: make('transport','Transport','🚲','Tên các phương tiện đi lại','This is a + phương tiện.',transport,names(transport).map(([id, meaning]) => [id,`Đây là ${meaning}.`,`This is a ${id}.`]))
   };
-  catalog.jobs.supplementaryWordIds = catalog.jobs.words.slice(6).map(word => word.id);
+  catalog.jobs.sentenceRoundLimit = 8;
+  catalog.jobs.sentenceExampleLimit = catalog.jobs.questions.length;
   catalog.jobs.wordRecordings = {
     farmer: 'shared/answer-audio/adam-grade2-grade3-20261114/farmer-v2.mp3',
     teacher: 'shared/answer-audio/adam-grade2-grade3-20261114/teacher.mp3',
@@ -309,6 +310,10 @@
     'police officer': 'shared/answer-audio/jobs-adam-20261114/police-officer.mp3',
     singer: 'shared/answer-audio/jobs-adam-20261114/singer.mp3',
     dancer: 'shared/answer-audio/jobs-adam-20261114/dancer.mp3'
+  };
+  catalog.celebrations.wordRecordings = {
+    lantern: 'shared/answer-audio/celebrations-adam-20261114/lantern.mp3',
+    invitation: 'shared/answer-audio/celebrations-adam-20261114/invitation.mp3'
   };
   window.grade2ExtendedTopics = Object.freeze(catalog);
 })();

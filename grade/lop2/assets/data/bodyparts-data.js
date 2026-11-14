@@ -970,3 +970,14 @@ window.bodyPartsLesson = {
     }
   ]
 };
+
+window.bodyPartsLesson.wordRecordings = Object.fromEntries(
+  window.bodyPartsLesson.vocabulary.map(({ name, id }) => [
+    name.toLowerCase(),
+    `shared/answer-audio/bodyparts-adam-20261114/${id}.mp3`
+  ])
+);
+Object.assign(window.bodyPartsLesson.wordRecordings, {
+  ankle: 'shared/answer-audio/bodyparts-adam-20261114/ankle-v2.mp3',
+  heel: 'shared/answer-audio/bodyparts-adam-20261114/heel-v2.mp3'
+});
