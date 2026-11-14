@@ -3,10 +3,10 @@ const fs = require('node:fs'), vm = require('node:vm');
 const source = fs.readFileSync('shared/learner-profile.js', 'utf8');
 const code = source.slice(source.indexOf('  const answerSpeechEnabled='), source.indexOf('  const memory ='));
 const flush = async () => { for (let i=0;i<12;i++) await new Promise(r=>setTimeout(r,2)); };
-function setup({playing=true, saveData=false, muted=false, fail=false, hold=false, blocked=false, size=128}={}) {
+function setup({playing=true, saveData=false, muted=false, fail=false, hold=false, blocked=false, size=128, page='grade/lop2/gsunit8.html'}={}) {
   const requests=[], audio=[], events=[], revoked=[], windowEvents={}, documentEvents={};
   const surface={closest:()=>null,getClientRects:()=>[{}]};
-  const document={hidden:false,baseURI:'https://lesson.test/grade/lop2/gsunit8.html',documentElement:{dataset:{}},querySelectorAll:()=>playing?[surface]:[],
+  const document={hidden:false,baseURI:new URL(page,'https://lesson.test/').href,documentElement:{dataset:{}},querySelectorAll:()=>playing?[surface]:[],
     addEventListener:(name,fn)=>{(documentEvents[name] ||= []).push(fn);},dispatchEvent:e=>events.push(e.detail)};
   class Media { constructor(src){this.src=src;this.volume=1;audio.push(this);}play(){this.onplaying?.();return hold?new Promise((resolve,reject)=>this.reject=reject):Promise.resolve();}pause(){this.paused=true;}removeAttribute(){this.src='';}load(){} }
   class MediaURL extends URL { static createObjectURL(){return 'blob:lesson-'+Math.random();}static revokeObjectURL(url){revoked.push(url);} }
@@ -25,20 +25,49 @@ function setup({playing=true, saveData=false, muted=false, fail=false, hold=fals
 }
 
 test('prepares current + two next silently, deduplicates, and plays the cached file faster with pitch preserved', async()=>{
-  const s=setup();s.window.DanhGameFlow.prepare(['fox','van','village','not queued']);await flush();
+  const s=setup();s.window.DanhGameFlow.prepare(['apple','pear','plum','not queued']);await flush();
   assert.equal(s.requests.length,3);assert.equal(s.audio.length,0);assert.equal(s.events.length,0);
   assert.equal(s.window.DanhGameFlow.stats.ready,3);
-  s.window.DanhGameFlow.prepare(['fox','van','village']);await flush();assert.equal(s.requests.length,3);
-  const result=s.window.DanhAnswerSpeech.listen('van'),a=s.audio.at(-1);
+  s.window.DanhGameFlow.prepare(['apple','pear','plum']);await flush();assert.equal(s.requests.length,3);
+  const result=s.window.DanhAnswerSpeech.listen('pear'),a=s.audio.at(-1);
   assert.match(a.src,/^blob:/);assert.equal(a.playbackRate,1.15);assert.equal(a.preservesPitch,true);
   a.onended();await result;assert.equal(s.requests.length,3);
   assert.deepEqual(s.events.map(e=>e.state),['playing','ended']);
-  s.setPlaying(false);const slow=s.window.DanhAnswerSpeech.listen('fox');assert.equal(s.audio.at(-1).playbackRate,.85);s.audio.at(-1).onended();await slow;
+  s.setPlaying(false);const slow=s.window.DanhAnswerSpeech.listen('apple');assert.equal(s.audio.at(-1).playbackRate,.85);s.audio.at(-1).onended();await slow;
 });
 
 test('game TTS is faster while study TTS keeps its slow reading', async()=>{
-  const s=setup();await s.window.DanhAnswerSpeech.say('fox',{preferSpeech:true});assert.equal(s.window.utterance.rate,.95);
-  s.setPlaying(false);await s.window.DanhAnswerSpeech.say('fox',{preferSpeech:true});assert.equal(s.window.utterance.rate,.82);
+  const s=setup();await s.window.DanhAnswerSpeech.say('apple',{preferSpeech:true});assert.equal(s.window.utterance.rate,.95);
+  s.setPlaying(false);await s.window.DanhAnswerSpeech.say('apple',{preferSpeech:true});assert.equal(s.window.utterance.rate,.82);
+});
+
+test('manual listening preserves pitch and plays preslowed library words at file speed', async()=>{
+  const s=setup({playing:false,page:'grade/lop3/unit1.html'});
+  for(const text of ['playground','Is there a playground?']){
+    const result=s.window.DanhAnswerSpeech.listen(text);
+    const player=s.audio.at(-1);
+    assert.equal(player.playbackRate,text === 'playground' ? 1 : .85);
+    assert.equal(player.preservesPitch,true);
+    player.onended();
+    await result;
+  }
+});
+
+test('grade 2 vocabulary cards slow recordings and device speech during study', async()=>{
+  const s=setup({playing:false});
+  const result=s.window.DanhAnswerSpeech.listen('apple',{vocabulary:true});
+  const player=s.audio.at(-1);
+  assert.equal(player.playbackRate,.70);
+  assert.equal(player.preservesPitch,true);
+  player.onended();
+  await result;
+  await s.window.DanhAnswerSpeech.say('apple',{manual:true,vocabulary:true,preferSpeech:true});
+  assert.equal(s.window.utterance.rate,.72);
+  s.setPlaying(true);
+  const game=s.window.DanhAnswerSpeech.listen('apple',{vocabulary:true});
+  assert.equal(s.audio.at(-1).playbackRate,1.15);
+  s.audio.at(-1).onended();
+  await game;
 });
 
 test('device speech uses a natural English voice at full volume without the young learner helper', async()=>{
@@ -61,15 +90,15 @@ test('save-data, hidden/offline and mute do not start speculative audio or autom
   for(const kind of ['saveData','hidden','offline','muted']){
     const s=setup({saveData:kind==='saveData',muted:kind==='muted'});
     if(kind==='hidden')s.document.hidden=true;if(kind==='offline')s.navigator.onLine=false;
-    s.window.DanhGameFlow.prepare(['fox','van']);await flush();assert.equal(s.requests.length,0,kind);assert.equal(s.audio.length,0);
-    s.window.DanhAnswerSpeech.prepare(['fox','van']);await flush();assert.equal(s.requests.length,0,kind);assert.equal(s.audio.length,0);
-    if(kind==='hidden'||kind==='muted')assert.equal(s.window.DanhAnswerSpeech.say('fox'),false);
+    s.window.DanhGameFlow.prepare(['apple','pear']);await flush();assert.equal(s.requests.length,0,kind);assert.equal(s.audio.length,0);
+    s.window.DanhAnswerSpeech.prepare(['apple','pear']);await flush();assert.equal(s.requests.length,0,kind);assert.equal(s.audio.length,0);
+    if(kind==='hidden'||kind==='muted')assert.equal(s.window.DanhAnswerSpeech.say('apple'),false);
   }
 });
 
 test('failed warming never blocks direct playback; late rejection cannot restart stopped speech', async()=>{
-  const s=setup({fail:true,hold:true});s.window.DanhGameFlow.prepare(['fox']);await flush();assert.equal(s.window.DanhGameFlow.stats.ready,0);
-  const result=s.window.DanhAnswerSpeech.listen('fox');const a=s.audio[0];assert.match(a.src,/\/answer-audio\/.+\.mp3$/);
+  const s=setup({fail:true,hold:true});s.window.DanhGameFlow.prepare(['apple']);await flush();assert.equal(s.window.DanhGameFlow.stats.ready,0);
+  const result=s.window.DanhAnswerSpeech.listen('apple');const a=s.audio[0];assert.match(a.src,/\/answer-audio\/.+\.mp3$/);
   s.window.DanhAnswerSpeech.stop();a.reject(Error('interrupted'));await result;await flush();
   assert.equal(s.audio.length,1);assert.equal(s.window.utterance,undefined);assert(!s.events.some(e=>e.state==='error'));
 });
@@ -82,7 +111,7 @@ test('cache is bounded and page exit releases blob URLs', async()=>{
 });
 
 test('only two background downloads run; hiding aborts pending work and allows a later retry', async()=>{
-  const s=setup({blocked:true});s.window.DanhGameFlow.prepare(['fox','van','village']);await flush();
+  const s=setup({blocked:true});s.window.DanhGameFlow.prepare(['apple','pear','plum']);await flush();
   assert.equal(s.requests.length,2);assert.equal(s.window.DanhGameFlow.stats.active,2);assert.equal(s.window.DanhGameFlow.stats.pending,1);
   s.document.hidden=true;for(const fn of s.documentEvents.visibilitychange)fn();await flush();
   assert.equal(s.window.DanhGameFlow.stats.active,0);assert.equal(s.window.DanhGameFlow.stats.pending,0);
@@ -92,23 +121,23 @@ test('only two background downloads run; hiding aborts pending work and allows a
 
 test('oversized audio and external/invalid images do not enter the cache', async()=>{
   const s=setup({size:1024*1024+1});
-  s.window.DanhGameFlow.prepare([{text:'fox',image:'https://other.test/a.png',visual:'<image href="javascript:bad"/>'}]);await flush();
+  s.window.DanhGameFlow.prepare([{text:'apple',image:'https://other.test/a.png',visual:'<image href="javascript:bad"/>'}]);await flush();
   assert.equal(s.window.DanhGameFlow.stats.ready,0);assert.equal(s.window.DanhGameFlow.stats.images,0);
 });
 
 test('visible-card audio prepares silently and reuses the same ready player for repeated taps',async()=>{
-  const s=setup({playing:false});s.window.DanhAnswerSpeech.prepare(['fox','van','fox']);await flush();
+  const s=setup({playing:false});s.window.DanhAnswerSpeech.prepare(['apple','pear','apple']);await flush();
   let audioContexts=0;
   s.window.AudioContext=class{constructor(){audioContexts++;}};
   assert.equal(s.requests.length,2);assert.equal(s.audio.length,2);assert.equal(s.events.length,0);
   const player=s.audio[0],src=player.src;
   for(let i=0;i<3;i++){
-    const result=s.window.DanhAnswerSpeech.listen('fox');assert.equal(s.audio.length,2);assert.equal(player.playbackRate,.85);assert.equal(player.src,src);
+    const result=s.window.DanhAnswerSpeech.listen('apple');assert.equal(s.audio.length,2);assert.equal(player.playbackRate,.85);assert.equal(player.src,src);
     player.onended();await result;
   }
   assert.equal(audioContexts,0,'speech uses the original media output');
   assert.equal(player.volume,1);
   assert.equal(s.requests.length,2);assert.equal(s.events.filter(e=>e.state==='playing').length,3);
-  const result=s.window.DanhAnswerSpeech.listen('fox');s.window.DanhAnswerSpeech.stop();await result;assert.equal(player.src,src,'stopping preserves the prepared source');
+  const result=s.window.DanhAnswerSpeech.listen('apple');s.window.DanhAnswerSpeech.stop();await result;assert.equal(player.src,src,'stopping preserves the prepared source');
   for(const fn of s.windowEvents.pagehide)fn();assert(s.audio.every(a=>a.src===''));assert.equal(s.window.DanhGameFlow.stats.bytes,0);
 });

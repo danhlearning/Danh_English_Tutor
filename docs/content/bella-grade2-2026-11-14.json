@@ -1,0 +1,13 @@
+{
+  "provider": "ElevenLabs",
+  "voice": "Bella - Professional, Bright, Warm",
+  "model": "Eleven Multilingual v2",
+  "speed": 0.7,
+  "recordings": [{
+    "text": "Pilot",
+    "file": "shared/answer-audio/grade2-bella-20261114/pilot.mp3",
+    "source": "ElevenLabs_2026-11-14T01_07_21_Bella - Professional, Bright, Warm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+    "processing": "None; playback at 1x",
+    "verification": "Generated for Pilot; manual listening still required."
+  }]
+}

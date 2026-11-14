@@ -1,0 +1,1276 @@
+{
+  "provider": "ElevenLabs",
+  "voice": "Adam - Dominant, Firm",
+  "model": "Eleven Multilingual v2",
+  "speed": 0.7,
+  "processing": "loudnorm I=-18 TP=-1.5; playback 1x",
+  "recordings": [
+    {
+      "text": "answer",
+      "group": "grade2",
+      "file": "shared/answer-audio/adam-grade2-grade3-20261114/answer.mp3",
+      "source": "ElevenLabs_2026-11-14T10_07_14_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "bag of rice",
+      "group": "grade2",
+      "file": "shared/answer-audio/adam-grade2-grade3-20261114/bag-of-rice.mp3",
+      "source": "ElevenLabs_2026-11-14T10_07_26_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "barn",
+      "group": "grade2",
+      "file": "shared/answer-audio/adam-grade2-grade3-20261114/barn.mp3",
+      "source": "ElevenLabs_2026-11-14T10_07_29_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "basket",
+      "group": "grade2",
+      "file": "shared/answer-audio/adam-grade2-grade3-20261114/basket.mp3",
+      "source": "ElevenLabs_2026-11-14T10_07_33_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "bottle of milk",
+      "group": "grade2",
+      "file": "shared/answer-audio/adam-grade2-grade3-20261114/bottle-of-milk.mp3",
+      "source": "ElevenLabs_2026-11-14T10_07_36_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "bridge",
+      "group": "grade2",
+      "file": "shared/answer-audio/adam-grade2-grade3-20261114/bridge.mp3",
+      "source": "ElevenLabs_2026-11-14T10_07_38_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "campfire",
+      "group": "grade2",
+      "file": "shared/answer-audio/adam-grade2-grade3-20261114/campfire.mp3",
+      "source": "ElevenLabs_2026-11-14T10_07_42_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "fence",
+      "group": "grade2",
+      "file": "shared/answer-audio/adam-grade2-grade3-20261114/fence.mp3",
+      "source": "ElevenLabs_2026-11-14T10_07_45_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "hen",
+      "group": "grade2",
+      "file": "shared/answer-audio/adam-grade2-grade3-20261114/hen.mp3",
+      "source": "ElevenLabs_2026-11-14T10_07_48_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "hill",
+      "group": "grade2",
+      "file": "shared/answer-audio/adam-grade2-grade3-20261114/hill.mp3",
+      "source": "ElevenLabs_2026-11-14T10_07_51_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "jar",
+      "group": "grade2",
+      "file": "shared/answer-audio/adam-grade2-grade3-20261114/jar.mp3",
+      "source": "ElevenLabs_2026-11-14T10_07_54_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "jug",
+      "group": "grade2",
+      "file": "shared/answer-audio/adam-grade2-grade3-20261114/jug.mp3",
+      "source": "ElevenLabs_2026-11-14T10_07_56_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "key",
+      "group": "grade2",
+      "file": "shared/answer-audio/adam-grade2-grade3-20261114/key.mp3",
+      "source": "ElevenLabs_2026-11-14T10_07_59_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "marker",
+      "group": "grade2",
+      "file": "shared/answer-audio/adam-grade2-grade3-20261114/marker.mp3",
+      "source": "ElevenLabs_2026-11-14T10_08_19_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "market",
+      "group": "grade2",
+      "file": "shared/answer-audio/adam-grade2-grade3-20261114/market.mp3",
+      "source": "ElevenLabs_2026-11-14T10_08_23_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "menu",
+      "group": "grade2",
+      "file": "shared/answer-audio/adam-grade2-grade3-20261114/menu.mp3",
+      "source": "ElevenLabs_2026-11-14T10_08_26_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "party",
+      "group": "grade2",
+      "file": "shared/answer-audio/adam-grade2-grade3-20261114/party.mp3",
+      "source": "ElevenLabs_2026-11-14T10_08_30_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "pie",
+      "group": "grade2",
+      "file": "shared/answer-audio/adam-grade2-grade3-20261114/pie.mp3",
+      "source": "ElevenLabs_2026-11-14T10_08_34_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "plus",
+      "group": "grade2",
+      "file": "shared/answer-audio/adam-grade2-grade3-20261114/plus.mp3",
+      "source": "ElevenLabs_2026-11-14T10_08_37_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "rice field",
+      "group": "grade2",
+      "file": "shared/answer-audio/adam-grade2-grade3-20261114/rice-field.mp3",
+      "source": "ElevenLabs_2026-11-14T10_08_40_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "sandals",
+      "group": "grade2",
+      "file": "shared/answer-audio/adam-grade2-grade3-20261114/sandals.mp3",
+      "source": "ElevenLabs_2026-11-14T10_08_43_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "sandcastle",
+      "group": "grade2",
+      "file": "shared/answer-audio/adam-grade2-grade3-20261114/sandcastle.mp3",
+      "source": "ElevenLabs_2026-11-14T10_08_46_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "seagull",
+      "group": "grade2",
+      "file": "shared/answer-audio/adam-grade2-grade3-20261114/seagull.mp3",
+      "source": "ElevenLabs_2026-11-14T10_08_49_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "seesaw",
+      "group": "grade2",
+      "file": "shared/answer-audio/adam-grade2-grade3-20261114/seesaw.mp3",
+      "source": "ElevenLabs_2026-11-14T10_08_51_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "shell",
+      "group": "grade2",
+      "file": "shared/answer-audio/adam-grade2-grade3-20261114/shell.mp3",
+      "source": "ElevenLabs_2026-11-14T10_09_02_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "sleeping bag",
+      "group": "grade2",
+      "file": "shared/answer-audio/adam-grade2-grade3-20261114/sleeping-bag.mp3",
+      "source": "ElevenLabs_2026-11-14T10_09_05_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "spoon",
+      "group": "grade2",
+      "file": "shared/answer-audio/adam-grade2-grade3-20261114/spoon.mp3",
+      "source": "ElevenLabs_2026-11-14T10_09_08_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "swing",
+      "group": "grade2",
+      "file": "shared/answer-audio/adam-grade2-grade3-20261114/swing.mp3",
+      "source": "ElevenLabs_2026-11-14T10_09_10_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "teacup",
+      "group": "grade2",
+      "file": "shared/answer-audio/adam-grade2-grade3-20261114/teacup.mp3",
+      "source": "ElevenLabs_2026-11-14T10_09_13_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "torch",
+      "group": "grade2",
+      "file": "shared/answer-audio/adam-grade2-grade3-20261114/torch.mp3",
+      "source": "ElevenLabs_2026-11-14T10_09_16_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "tray",
+      "group": "grade2",
+      "file": "shared/answer-audio/adam-grade2-grade3-20261114/tray.mp3",
+      "source": "ElevenLabs_2026-11-14T10_09_18_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "try on",
+      "group": "grade2",
+      "file": "shared/answer-audio/adam-grade2-grade3-20261114/try-on.mp3",
+      "source": "ElevenLabs_2026-11-14T10_09_21_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "vet",
+      "group": "grade2",
+      "file": "shared/answer-audio/adam-grade2-grade3-20261114/vet.mp3",
+      "source": "ElevenLabs_2026-11-14T10_09_24_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "whiteboard",
+      "group": "grade2",
+      "file": "shared/answer-audio/adam-grade2-grade3-20261114/whiteboard.mp3",
+      "source": "ElevenLabs_2026-11-14T10_09_26_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "zoo map",
+      "group": "grade2",
+      "file": "shared/answer-audio/adam-grade2-grade3-20261114/zoo-map.mp3",
+      "source": "ElevenLabs_2026-11-14T10_09_29_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "hello",
+      "group": "grade3",
+      "file": "shared/answer-audio/adam-grade2-grade3-20261114/hello.mp3",
+      "source": "ElevenLabs_2026-11-14T10_09_45_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "goodbye",
+      "group": "grade3",
+      "file": "shared/answer-audio/adam-grade2-grade3-20261114/goodbye.mp3",
+      "source": "ElevenLabs_2026-11-14T10_09_48_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "thank you",
+      "group": "grade3",
+      "file": "shared/answer-audio/adam-grade2-grade3-20261114/thank-you.mp3",
+      "source": "ElevenLabs_2026-11-14T10_09_51_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "fine",
+      "group": "grade3",
+      "file": "shared/answer-audio/adam-grade2-grade3-20261114/fine.mp3",
+      "source": "ElevenLabs_2026-11-14T10_09_53_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "name",
+      "group": "grade3",
+      "file": "shared/answer-audio/adam-grade2-grade3-20261114/name.mp3",
+      "source": "ElevenLabs_2026-11-14T10_09_56_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "my",
+      "group": "grade3",
+      "file": "shared/answer-audio/adam-grade2-grade3-20261114/my.mp3",
+      "source": "ElevenLabs_2026-11-14T10_09_59_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "your",
+      "group": "grade3",
+      "file": "shared/answer-audio/adam-grade2-grade3-20261114/your.mp3",
+      "source": "ElevenLabs_2026-11-14T10_10_02_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "what",
+      "group": "grade3",
+      "file": "shared/answer-audio/adam-grade2-grade3-20261114/what.mp3",
+      "source": "ElevenLabs_2026-11-14T10_10_04_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "friend",
+      "group": "grade3",
+      "file": "shared/answer-audio/adam-grade2-grade3-20261114/friend.mp3",
+      "source": "ElevenLabs_2026-11-14T10_10_07_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "teacher",
+      "group": "grade3",
+      "file": "shared/answer-audio/adam-grade2-grade3-20261114/teacher.mp3",
+      "source": "ElevenLabs_2026-11-14T10_10_10_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "boy",
+      "group": "grade3",
+      "file": "shared/answer-audio/adam-grade2-grade3-20261114/boy.mp3",
+      "source": "ElevenLabs_2026-11-14T10_10_12_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "girl",
+      "group": "grade3",
+      "file": "shared/answer-audio/adam-grade2-grade3-20261114/girl.mp3",
+      "source": "ElevenLabs_2026-11-14T10_10_15_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "hand",
+      "group": "grade3",
+      "file": "shared/answer-audio/adam-grade2-grade3-20261114/hand.mp3",
+      "source": "ElevenLabs_2026-11-14T10_10_18_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "eye",
+      "group": "grade3",
+      "file": "shared/answer-audio/adam-grade2-grade3-20261114/eye.mp3",
+      "source": "ElevenLabs_2026-11-14T10_10_21_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "ear",
+      "group": "grade3",
+      "file": "shared/answer-audio/adam-grade2-grade3-20261114/ear.mp3",
+      "source": "ElevenLabs_2026-11-14T10_10_23_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "mouth",
+      "group": "grade3",
+      "file": "shared/answer-audio/adam-grade2-grade3-20261114/mouth.mp3",
+      "source": "ElevenLabs_2026-11-14T10_10_28_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "head",
+      "group": "grade3",
+      "file": "shared/answer-audio/adam-grade2-grade3-20261114/head.mp3",
+      "source": "ElevenLabs_2026-11-14T10_10_31_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "singing",
+      "group": "grade3",
+      "file": "shared/answer-audio/adam-grade2-grade3-20261114/singing.mp3",
+      "source": "ElevenLabs_2026-11-14T10_10_45_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "dancing",
+      "group": "grade3",
+      "file": "shared/answer-audio/adam-grade2-grade3-20261114/dancing.mp3",
+      "source": "ElevenLabs_2026-11-14T10_10_47_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "drawing",
+      "group": "grade3",
+      "file": "shared/answer-audio/adam-grade2-grade3-20261114/drawing.mp3",
+      "source": "ElevenLabs_2026-11-14T10_10_50_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "swimming",
+      "group": "grade3",
+      "file": "shared/answer-audio/adam-grade2-grade3-20261114/swimming.mp3",
+      "source": "ElevenLabs_2026-11-14T10_10_53_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "classroom",
+      "group": "grade3",
+      "file": "shared/answer-audio/adam-grade2-grade3-20261114/classroom.mp3",
+      "source": "ElevenLabs_2026-11-14T10_10_56_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "library",
+      "group": "grade3",
+      "file": "shared/answer-audio/adam-grade2-grade3-20261114/library.mp3",
+      "source": "ElevenLabs_2026-11-14T10_10_58_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "playground",
+      "group": "grade3",
+      "file": "shared/answer-audio/adam-grade2-grade3-20261114/playground.mp3",
+      "source": "ElevenLabs_2026-11-14T10_11_01_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "gym",
+      "group": "grade3",
+      "file": "shared/answer-audio/adam-grade2-grade3-20261114/gym.mp3",
+      "source": "ElevenLabs_2026-11-14T10_11_03_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "stand up",
+      "group": "grade3",
+      "file": "shared/answer-audio/adam-grade2-grade3-20261114/stand-up.mp3",
+      "source": "ElevenLabs_2026-11-14T10_11_06_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "sit down",
+      "group": "grade3",
+      "file": "shared/answer-audio/adam-grade2-grade3-20261114/sit-down.mp3",
+      "source": "ElevenLabs_2026-11-14T10_11_09_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "open",
+      "group": "grade3",
+      "file": "shared/answer-audio/adam-grade2-grade3-20261114/open.mp3",
+      "source": "ElevenLabs_2026-11-14T10_11_12_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "close",
+      "group": "grade3",
+      "file": "shared/answer-audio/adam-grade2-grade3-20261114/close.mp3",
+      "source": "ElevenLabs_2026-11-14T10_11_14_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "school bag",
+      "group": "grade3",
+      "file": "shared/answer-audio/adam-grade2-grade3-20261114/school-bag.mp3",
+      "source": "ElevenLabs_2026-11-14T10_11_17_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "book",
+      "group": "grade3",
+      "file": "shared/answer-audio/adam-grade2-grade3-20261114/book.mp3",
+      "source": "ElevenLabs_2026-11-14T10_11_20_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "pen",
+      "group": "grade3",
+      "file": "shared/answer-audio/adam-grade2-grade3-20261114/pen.mp3",
+      "source": "ElevenLabs_2026-11-14T10_11_22_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "pencil",
+      "group": "grade3",
+      "file": "shared/answer-audio/adam-grade2-grade3-20261114/pencil.mp3",
+      "source": "ElevenLabs_2026-11-14T10_11_25_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "ruler",
+      "group": "grade3",
+      "file": "shared/answer-audio/adam-grade2-grade3-20261114/ruler.mp3",
+      "source": "ElevenLabs_2026-11-14T10_11_28_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "notebook",
+      "group": "grade3",
+      "file": "shared/answer-audio/adam-grade2-grade3-20261114/notebook.mp3",
+      "source": "ElevenLabs_2026-11-14T10_11_30_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "red",
+      "group": "grade3",
+      "file": "shared/answer-audio/adam-grade2-grade3-20261114/red.mp3",
+      "source": "ElevenLabs_2026-11-14T10_11_43_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "blue",
+      "group": "grade3",
+      "file": "shared/answer-audio/adam-grade2-grade3-20261114/blue.mp3",
+      "source": "ElevenLabs_2026-11-14T10_11_46_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "yellow",
+      "group": "grade3",
+      "file": "shared/answer-audio/adam-grade2-grade3-20261114/yellow.mp3",
+      "source": "ElevenLabs_2026-11-14T10_11_49_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "green",
+      "group": "grade3",
+      "file": "shared/answer-audio/adam-grade2-grade3-20261114/green.mp3",
+      "source": "ElevenLabs_2026-11-14T10_11_54_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "black",
+      "group": "grade3",
+      "file": "shared/answer-audio/adam-grade2-grade3-20261114/black.mp3",
+      "source": "ElevenLabs_2026-11-14T10_11_57_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "white",
+      "group": "grade3",
+      "file": "shared/answer-audio/adam-grade2-grade3-20261114/white.mp3",
+      "source": "ElevenLabs_2026-11-14T10_11_59_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "badminton",
+      "group": "grade3",
+      "file": "shared/answer-audio/adam-grade2-grade3-20261114/badminton.mp3",
+      "source": "ElevenLabs_2026-11-14T10_12_02_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "football",
+      "group": "grade3",
+      "file": "shared/answer-audio/adam-grade2-grade3-20261114/football.mp3",
+      "source": "ElevenLabs_2026-11-14T10_12_04_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "basketball",
+      "group": "grade3",
+      "file": "shared/answer-audio/adam-grade2-grade3-20261114/basketball.mp3",
+      "source": "ElevenLabs_2026-11-14T10_12_07_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "table tennis",
+      "group": "grade3",
+      "file": "shared/answer-audio/adam-grade2-grade3-20261114/table-tennis.mp3",
+      "source": "ElevenLabs_2026-11-14T10_12_10_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "father",
+      "group": "grade3",
+      "file": "shared/answer-audio/adam-grade2-grade3-20261114/father.mp3",
+      "source": "ElevenLabs_2026-11-14T10_12_13_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "mother",
+      "group": "grade3",
+      "file": "shared/answer-audio/adam-grade2-grade3-20261114/mother.mp3",
+      "source": "ElevenLabs_2026-11-14T10_12_16_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "brother",
+      "group": "grade3",
+      "file": "shared/answer-audio/adam-grade2-grade3-20261114/brother.mp3",
+      "source": "ElevenLabs_2026-11-14T10_12_18_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "sister",
+      "group": "grade3",
+      "file": "shared/answer-audio/adam-grade2-grade3-20261114/sister.mp3",
+      "source": "ElevenLabs_2026-11-14T10_12_21_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "doctor",
+      "group": "grade3",
+      "file": "shared/answer-audio/adam-grade2-grade3-20261114/doctor.mp3",
+      "source": "ElevenLabs_2026-11-14T10_12_23_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "farmer",
+      "group": "grade3",
+      "file": "shared/answer-audio/adam-grade2-grade3-20261114/farmer.mp3",
+      "source": "ElevenLabs_2026-11-14T10_12_26_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "driver",
+      "group": "grade3",
+      "file": "shared/answer-audio/adam-grade2-grade3-20261114/driver.mp3",
+      "source": "ElevenLabs_2026-11-14T10_12_29_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "bedroom",
+      "group": "grade3",
+      "file": "shared/answer-audio/adam-grade2-grade3-20261114/bedroom.mp3",
+      "source": "ElevenLabs_2026-11-14T10_12_31_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "living room",
+      "group": "grade3",
+      "file": "shared/answer-audio/adam-grade2-grade3-20261114/living-room.mp3",
+      "source": "ElevenLabs_2026-11-14T10_12_42_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "kitchen",
+      "group": "grade3",
+      "file": "shared/answer-audio/adam-grade2-grade3-20261114/kitchen.mp3",
+      "source": "ElevenLabs_2026-11-14T10_12_45_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "bathroom",
+      "group": "grade3",
+      "file": "shared/answer-audio/adam-grade2-grade3-20261114/bathroom.mp3",
+      "source": "ElevenLabs_2026-11-14T10_12_48_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "garden",
+      "group": "grade3",
+      "file": "shared/answer-audio/adam-grade2-grade3-20261114/garden.mp3",
+      "source": "ElevenLabs_2026-11-14T10_12_50_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "table",
+      "group": "grade3",
+      "file": "shared/answer-audio/adam-grade2-grade3-20261114/table.mp3",
+      "source": "ElevenLabs_2026-11-14T10_12_53_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "bed",
+      "group": "grade3",
+      "file": "shared/answer-audio/adam-grade2-grade3-20261114/bed.mp3",
+      "source": "ElevenLabs_2026-11-14T10_12_56_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "chair",
+      "group": "grade3",
+      "file": "shared/answer-audio/adam-grade2-grade3-20261114/chair.mp3",
+      "source": "ElevenLabs_2026-11-14T10_12_59_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "box",
+      "group": "grade3",
+      "file": "shared/answer-audio/adam-grade2-grade3-20261114/box.mp3",
+      "source": "ElevenLabs_2026-11-14T10_13_01_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "water",
+      "group": "grade3",
+      "file": "shared/answer-audio/adam-grade2-grade3-20261114/water.mp3",
+      "source": "ElevenLabs_2026-11-14T10_13_04_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "juice",
+      "group": "grade3",
+      "file": "shared/answer-audio/adam-grade2-grade3-20261114/juice.mp3",
+      "source": "ElevenLabs_2026-11-14T10_13_07_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "rice",
+      "group": "grade3",
+      "file": "shared/answer-audio/adam-grade2-grade3-20261114/rice.mp3",
+      "source": "ElevenLabs_2026-11-14T10_13_10_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "bread",
+      "group": "grade3",
+      "file": "shared/answer-audio/adam-grade2-grade3-20261114/bread.mp3",
+      "source": "ElevenLabs_2026-11-14T10_13_14_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "milk",
+      "group": "grade3",
+      "file": "shared/answer-audio/adam-grade2-grade3-20261114/milk.mp3",
+      "source": "ElevenLabs_2026-11-14T10_13_18_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "fish",
+      "group": "grade3",
+      "file": "shared/answer-audio/adam-grade2-grade3-20261114/fish.mp3",
+      "source": "ElevenLabs_2026-11-14T10_13_21_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "cat",
+      "group": "grade3",
+      "file": "shared/answer-audio/adam-grade2-grade3-20261114/cat.mp3",
+      "source": "ElevenLabs_2026-11-14T10_13_24_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "dog",
+      "group": "grade3",
+      "file": "shared/answer-audio/adam-grade2-grade3-20261114/dog.mp3",
+      "source": "ElevenLabs_2026-11-14T10_13_27_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "bird",
+      "group": "grade3",
+      "file": "shared/answer-audio/adam-grade2-grade3-20261114/bird.mp3",
+      "source": "ElevenLabs_2026-11-14T10_13_29_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "kite",
+      "group": "grade3",
+      "file": "shared/answer-audio/adam-grade2-grade3-20261114/kite.mp3",
+      "source": "ElevenLabs_2026-11-14T10_13_32_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "ball",
+      "group": "grade3",
+      "file": "shared/answer-audio/adam-grade2-grade3-20261114/ball.mp3",
+      "source": "ElevenLabs_2026-11-14T10_13_46_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "doll",
+      "group": "grade3",
+      "file": "shared/answer-audio/adam-grade2-grade3-20261114/doll.mp3",
+      "source": "ElevenLabs_2026-11-14T10_13_48_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "car",
+      "group": "grade3",
+      "file": "shared/answer-audio/adam-grade2-grade3-20261114/car.mp3",
+      "source": "ElevenLabs_2026-11-14T10_13_51_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "reading",
+      "group": "grade3",
+      "file": "shared/answer-audio/adam-grade2-grade3-20261114/reading.mp3",
+      "source": "ElevenLabs_2026-11-14T10_13_53_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "cooking",
+      "group": "grade3",
+      "file": "shared/answer-audio/adam-grade2-grade3-20261114/cooking.mp3",
+      "source": "ElevenLabs_2026-11-14T10_13_57_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "running",
+      "group": "grade3",
+      "file": "shared/answer-audio/adam-grade2-grade3-20261114/running.mp3",
+      "source": "ElevenLabs_2026-11-14T10_14_00_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "cycling",
+      "group": "grade3",
+      "file": "shared/answer-audio/adam-grade2-grade3-20261114/cycling.mp3",
+      "source": "ElevenLabs_2026-11-14T10_14_02_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "walking",
+      "group": "grade3",
+      "file": "shared/answer-audio/adam-grade2-grade3-20261114/walking.mp3",
+      "source": "ElevenLabs_2026-11-14T10_14_05_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "elephant",
+      "group": "grade3",
+      "file": "shared/answer-audio/adam-grade2-grade3-20261114/elephant.mp3",
+      "source": "ElevenLabs_2026-11-14T10_14_08_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "giraffe",
+      "group": "grade3",
+      "file": "shared/answer-audio/adam-grade2-grade3-20261114/giraffe.mp3",
+      "source": "ElevenLabs_2026-11-14T10_14_11_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "zebra",
+      "group": "grade3",
+      "file": "shared/answer-audio/adam-grade2-grade3-20261114/zebra.mp3",
+      "source": "ElevenLabs_2026-11-14T10_14_13_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "parrot",
+      "group": "grade3",
+      "file": "shared/answer-audio/adam-grade2-grade3-20261114/parrot.mp3",
+      "source": "ElevenLabs_2026-11-14T10_14_16_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "turtle",
+      "group": "grade3",
+      "file": "shared/answer-audio/adam-grade2-grade3-20261114/turtle.mp3",
+      "source": "ElevenLabs_2026-11-14T10_14_19_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "monkey",
+      "group": "grade3",
+      "file": "shared/answer-audio/adam-grade2-grade3-20261114/monkey.mp3",
+      "source": "ElevenLabs_2026-11-14T10_14_21_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "good morning",
+      "group": "grade3",
+      "file": "shared/answer-audio/adam-grade2-grade3-20261114/good-morning.mp3",
+      "source": "ElevenLabs_2026-11-14T10_14_24_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "nice to meet you",
+      "group": "grade3",
+      "file": "shared/answer-audio/adam-grade2-grade3-20261114/nice-to-meet-you.mp3",
+      "source": "ElevenLabs_2026-11-14T10_14_27_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "see you tomorrow",
+      "group": "grade3",
+      "file": "shared/answer-audio/adam-grade2-grade3-20261114/see-you-tomorrow.mp3",
+      "source": "ElevenLabs_2026-11-14T10_14_30_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "first name",
+      "group": "grade3",
+      "file": "shared/answer-audio/adam-grade2-grade3-20261114/first-name.mp3",
+      "source": "ElevenLabs_2026-11-14T10_14_33_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "surname",
+      "group": "grade3",
+      "file": "shared/answer-audio/adam-grade2-grade3-20261114/surname.mp3",
+      "source": "ElevenLabs_2026-11-14T10_14_47_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "spell",
+      "group": "grade3",
+      "file": "shared/answer-audio/adam-grade2-grade3-20261114/spell.mp3",
+      "source": "ElevenLabs_2026-11-14T10_14_49_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "classmate",
+      "group": "grade3",
+      "file": "shared/answer-audio/adam-grade2-grade3-20261114/classmate.mp3",
+      "source": "ElevenLabs_2026-11-14T10_14_52_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "best friend",
+      "group": "grade3",
+      "file": "shared/answer-audio/adam-grade2-grade3-20261114/best-friend.mp3",
+      "source": "ElevenLabs_2026-11-14T10_14_55_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "new student",
+      "group": "grade3",
+      "file": "shared/answer-audio/adam-grade2-grade3-20261114/new-student.mp3",
+      "source": "ElevenLabs_2026-11-14T10_14_57_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "shoulder",
+      "group": "grade3",
+      "file": "shared/answer-audio/adam-grade2-grade3-20261114/shoulder.mp3",
+      "source": "ElevenLabs_2026-11-14T10_15_00_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "elbow",
+      "group": "grade3",
+      "file": "shared/answer-audio/adam-grade2-grade3-20261114/elbow.mp3",
+      "source": "ElevenLabs_2026-11-14T10_15_03_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "knee",
+      "group": "grade3",
+      "file": "shared/answer-audio/adam-grade2-grade3-20261114/knee.mp3",
+      "source": "ElevenLabs_2026-11-14T10_15_05_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "painting",
+      "group": "grade3",
+      "file": "shared/answer-audio/adam-grade2-grade3-20261114/painting.mp3",
+      "source": "ElevenLabs_2026-11-14T10_15_08_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "reading comics",
+      "group": "grade3",
+      "file": "shared/answer-audio/adam-grade2-grade3-20261114/reading-comics.mp3",
+      "source": "ElevenLabs_2026-11-14T10_15_11_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "taking photos",
+      "group": "grade3",
+      "file": "shared/answer-audio/adam-grade2-grade3-20261114/taking-photos.mp3",
+      "source": "ElevenLabs_2026-11-14T10_15_13_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "school gate",
+      "group": "grade3",
+      "file": "shared/answer-audio/adam-grade2-grade3-20261114/school-gate.mp3",
+      "source": "ElevenLabs_2026-11-14T10_15_16_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "school hall",
+      "group": "grade3",
+      "file": "shared/answer-audio/adam-grade2-grade3-20261114/school-hall.mp3",
+      "source": "ElevenLabs_2026-11-14T10_15_19_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "computer room",
+      "group": "grade3",
+      "file": "shared/answer-audio/adam-grade2-grade3-20261114/computer-room.mp3",
+      "source": "ElevenLabs_2026-11-14T10_15_21_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "look at the board",
+      "group": "grade3",
+      "file": "shared/answer-audio/adam-grade2-grade3-20261114/look-at-the-board.mp3",
+      "source": "ElevenLabs_2026-11-14T10_15_24_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "raise your hand",
+      "group": "grade3",
+      "file": "shared/answer-audio/adam-grade2-grade3-20261114/raise-your-hand.mp3",
+      "source": "ElevenLabs_2026-11-14T10_15_27_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "work in pairs",
+      "group": "grade3",
+      "file": "shared/answer-audio/adam-grade2-grade3-20261114/work-in-pairs.mp3",
+      "source": "ElevenLabs_2026-11-14T10_15_30_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "pencil case",
+      "group": "grade3",
+      "file": "shared/answer-audio/adam-grade2-grade3-20261114/pencil-case.mp3",
+      "source": "ElevenLabs_2026-11-14T10_15_33_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "sharpener",
+      "group": "grade3",
+      "file": "shared/answer-audio/adam-grade2-grade3-20261114/sharpener.mp3",
+      "source": "ElevenLabs_2026-11-14T10_15_46_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "glue stick",
+      "group": "grade3",
+      "file": "shared/answer-audio/adam-grade2-grade3-20261114/glue-stick.mp3",
+      "source": "ElevenLabs_2026-11-14T10_15_48_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "purple",
+      "group": "grade3",
+      "file": "shared/answer-audio/adam-grade2-grade3-20261114/purple.mp3",
+      "source": "ElevenLabs_2026-11-14T10_15_51_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "brown",
+      "group": "grade3",
+      "file": "shared/answer-audio/adam-grade2-grade3-20261114/brown.mp3",
+      "source": "ElevenLabs_2026-11-14T10_15_53_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "grey",
+      "group": "grade3",
+      "file": "shared/answer-audio/adam-grade2-grade3-20261114/grey.mp3",
+      "source": "ElevenLabs_2026-11-14T10_15_56_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "skip rope",
+      "group": "grade3",
+      "file": "shared/answer-audio/adam-grade2-grade3-20261114/skip-rope.mp3",
+      "source": "ElevenLabs_2026-11-14T10_15_59_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "play tag",
+      "group": "grade3",
+      "file": "shared/answer-audio/adam-grade2-grade3-20261114/play-tag.mp3",
+      "source": "ElevenLabs_2026-11-14T10_16_01_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "take turns",
+      "group": "grade3",
+      "file": "shared/answer-audio/adam-grade2-grade3-20261114/take-turns.mp3",
+      "source": "ElevenLabs_2026-11-14T10_16_04_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "cousin",
+      "group": "grade3",
+      "file": "shared/answer-audio/adam-grade2-grade3-20261114/cousin.mp3",
+      "source": "ElevenLabs_2026-11-14T10_16_08_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "twins",
+      "group": "grade3",
+      "file": "shared/answer-audio/adam-grade2-grade3-20261114/twins.mp3",
+      "source": "ElevenLabs_2026-11-14T10_16_11_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "family photo",
+      "group": "grade3",
+      "file": "shared/answer-audio/adam-grade2-grade3-20261114/family-photo.mp3",
+      "source": "ElevenLabs_2026-11-14T10_16_13_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "nurse",
+      "group": "grade3",
+      "file": "shared/answer-audio/adam-grade2-grade3-20261114/nurse.mp3",
+      "source": "ElevenLabs_2026-11-14T10_16_16_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "mechanic",
+      "group": "grade3",
+      "file": "shared/answer-audio/adam-grade2-grade3-20261114/mechanic.mp3",
+      "source": "ElevenLabs_2026-11-14T10_16_18_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "bus driver",
+      "group": "grade3",
+      "file": "shared/answer-audio/adam-grade2-grade3-20261114/bus-driver.mp3",
+      "source": "ElevenLabs_2026-11-14T10_16_21_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "hallway",
+      "group": "grade3",
+      "file": "shared/answer-audio/adam-grade2-grade3-20261114/hallway.mp3",
+      "source": "ElevenLabs_2026-11-14T10_16_24_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "dining room",
+      "group": "grade3",
+      "file": "shared/answer-audio/adam-grade2-grade3-20261114/dining-room.mp3",
+      "source": "ElevenLabs_2026-11-14T10_16_26_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "upstairs",
+      "group": "grade3",
+      "file": "shared/answer-audio/adam-grade2-grade3-20261114/upstairs.mp3",
+      "source": "ElevenLabs_2026-11-14T10_16_29_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "wardrobe",
+      "group": "grade3",
+      "file": "shared/answer-audio/adam-grade2-grade3-20261114/wardrobe.mp3",
+      "source": "ElevenLabs_2026-11-14T10_16_32_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "bookshelf",
+      "group": "grade3",
+      "file": "shared/answer-audio/adam-grade2-grade3-20261114/bookshelf.mp3",
+      "source": "ElevenLabs_2026-11-14T10_16_45_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "desk lamp",
+      "group": "grade3",
+      "file": "shared/answer-audio/adam-grade2-grade3-20261114/desk-lamp.mp3",
+      "source": "ElevenLabs_2026-11-14T10_16_47_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "chopsticks",
+      "group": "grade3",
+      "file": "shared/answer-audio/adam-grade2-grade3-20261114/chopsticks.mp3",
+      "source": "ElevenLabs_2026-11-14T10_16_50_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "bowl",
+      "group": "grade3",
+      "file": "shared/answer-audio/adam-grade2-grade3-20261114/bowl.mp3",
+      "source": "ElevenLabs_2026-11-14T10_16_53_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "napkin",
+      "group": "grade3",
+      "file": "shared/answer-audio/adam-grade2-grade3-20261114/napkin.mp3",
+      "source": "ElevenLabs_2026-11-14T10_16_59_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "goldfish",
+      "group": "grade3",
+      "file": "shared/answer-audio/adam-grade2-grade3-20261114/goldfish.mp3",
+      "source": "ElevenLabs_2026-11-14T10_17_01_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "puppy",
+      "group": "grade3",
+      "file": "shared/answer-audio/adam-grade2-grade3-20261114/puppy.mp3",
+      "source": "ElevenLabs_2026-11-14T10_17_04_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "kitten",
+      "group": "grade3",
+      "file": "shared/answer-audio/adam-grade2-grade3-20261114/kitten.mp3",
+      "source": "ElevenLabs_2026-11-14T10_17_07_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "building blocks",
+      "group": "grade3",
+      "file": "shared/answer-audio/adam-grade2-grade3-20261114/building-blocks.mp3",
+      "source": "ElevenLabs_2026-11-14T10_17_10_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "toy train",
+      "group": "grade3",
+      "file": "shared/answer-audio/adam-grade2-grade3-20261114/toy-train.mp3",
+      "source": "ElevenLabs_2026-11-14T10_17_13_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "puzzle",
+      "group": "grade3",
+      "file": "shared/answer-audio/adam-grade2-grade3-20261114/puzzle.mp3",
+      "source": "ElevenLabs_2026-11-14T10_17_16_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "writing a story",
+      "group": "grade3",
+      "file": "shared/answer-audio/adam-grade2-grade3-20261114/writing-a-story.mp3",
+      "source": "ElevenLabs_2026-11-14T10_17_18_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "making a model",
+      "group": "grade3",
+      "file": "shared/answer-audio/adam-grade2-grade3-20261114/making-a-model.mp3",
+      "source": "ElevenLabs_2026-11-14T10_17_21_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "playing the guitar",
+      "group": "grade3",
+      "file": "shared/answer-audio/adam-grade2-grade3-20261114/playing-the-guitar.mp3",
+      "source": "ElevenLabs_2026-11-14T10_17_24_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "skating",
+      "group": "grade3",
+      "file": "shared/answer-audio/adam-grade2-grade3-20261114/skating.mp3",
+      "source": "ElevenLabs_2026-11-14T10_17_26_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "hiking",
+      "group": "grade3",
+      "file": "shared/answer-audio/adam-grade2-grade3-20261114/hiking.mp3",
+      "source": "ElevenLabs_2026-11-14T10_17_29_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "flying a kite",
+      "group": "grade3",
+      "file": "shared/answer-audio/adam-grade2-grade3-20261114/flying-a-kite.mp3",
+      "source": "ElevenLabs_2026-11-14T10_17_31_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "zookeeper",
+      "group": "grade3",
+      "file": "shared/answer-audio/adam-grade2-grade3-20261114/zookeeper.mp3",
+      "source": "ElevenLabs_2026-11-14T10_17_34_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "hippo",
+      "group": "grade3",
+      "file": "shared/answer-audio/adam-grade2-grade3-20261114/hippo.mp3",
+      "source": "ElevenLabs_2026-11-14T10_17_37_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "rhino",
+      "group": "grade3",
+      "file": "shared/answer-audio/adam-grade2-grade3-20261114/rhino.mp3",
+      "source": "ElevenLabs_2026-11-14T10_17_39_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "nose",
+      "group": "grade3",
+      "file": "shared/answer-audio/adam-grade2-grade3-20261114/nose.mp3",
+      "source": "ElevenLabs_2026-11-14T10_19_21_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    }
+  ]
+}

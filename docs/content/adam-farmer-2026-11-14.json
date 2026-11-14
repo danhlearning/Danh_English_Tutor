@@ -1,0 +1,15 @@
+{
+  "provider": "ElevenLabs",
+  "voice": "Adam - Dominant, Firm",
+  "model": "Eleven Multilingual v2",
+  "speed": 0.7,
+  "recordings": [
+    {
+      "text": "farmer",
+      "file": "shared/answer-audio/adam-grade2-grade3-20261114/farmer-v2.mp3",
+      "source": "ElevenLabs_2026-11-14T10_30_12_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "processing": "loudnorm I=-18 TP=-1.5; playback 1x",
+      "verification": "Chưa nghe xác nhận nội dung"
+    }
+  ]
+}

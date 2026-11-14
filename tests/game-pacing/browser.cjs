@@ -22,7 +22,7 @@ const out='artifacts/game-pacing';fs.mkdirSync(out,{recursive:true});
   assert.equal((await snapshot()).media.length,0);
   await p.locator('.g2-vocab-card').first().click();
   await p.waitForFunction(()=>media.some(e=>e.type==='ended'));
-  assert.equal((await snapshot()).media.find(e=>e.type==='playing').rate,.85);
+  assert.equal((await snapshot()).media.find(e=>e.type==='playing').rate,1);
   await p.getByRole('button',{name:'Trò chơi',exact:true}).click();
   await p.locator('.ll-slot').first().waitFor();
   await p.waitForFunction(()=>DanhGameFlow.stats.ready>=3);
@@ -41,7 +41,7 @@ const out='artifacts/game-pacing';fs.mkdirSync(out,{recursive:true});
    await p.getByRole('button',{name:'Kiểm tra',exact:true}).click();
    await p.waitForFunction(n=>media.slice(n).some(e=>e.type==='ended'),count);
    const events=await p.evaluate(n=>media.slice(n),count),played=events.filter(e=>e.type==='playing');
-   assert.equal(played.length,1);assert.match(played[0].src,/^blob:/);assert.equal(played[0].rate,1.15);assert(played[0].pitch);
+   assert.equal(played.length,1);assert.match(played[0].src,/^blob:/);assert.equal(played[0].rate,1);assert(played[0].pitch);
    return {name,playback:events,answerToAudioStartMs:played[0].at-clickAt,answerToEndMs:Date.now()-start};
   }
   const first=await solve();assert.equal(fetches.length,requestsBefore,'cached playback must not fetch the WAV again');
@@ -95,7 +95,7 @@ const out='artifacts/game-pacing';fs.mkdirSync(out,{recursive:true});
   assert.equal((await snapshot()).media.find(e=>e.type==='playing').rate,1.15);
   assert.match((await snapshot()).media.find(e=>e.type==='playing').src,/^blob:/);
   assert.deepEqual(errors,[]);assert.deepEqual(missing,[]);
-  const results={first,second,cachedPlaybackNoExtraRequest:true,automaticNextWaitsForAudioEnd:true,studyAudioRate:.85,gameAudioRate:1.15,noAutoplay:true,smoke,grammar:grammar.stats,room,errors,missing};
+  const results={first,second,cachedPlaybackNoExtraRequest:true,automaticNextWaitsForAudioEnd:true,studyAudioRate:1,gameAudioRate:1,noAutoplay:true,smoke,grammar:grammar.stats,room,errors,missing};
   fs.writeFileSync(out+'/browser-results.json',JSON.stringify(results,null,2));console.log('PASS cached game playback, faster rate, study rate, resume, next, tab stop, eleven other grades and grammar; no missing files or JS errors');
  }finally{await browser.close();}
 })().catch(e=>{console.error(e);process.exitCode=1;});

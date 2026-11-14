@@ -1,0 +1,872 @@
+{
+  "provider": "ElevenLabs",
+  "voice": "Bella - Professional, Bright, Warm",
+  "model": "Eleven Multilingual v2",
+  "speed": 0.7,
+  "stability": 0.69,
+  "processing": "loudnorm I=-18 LUFS TP=-1.5 dB; playback 1x",
+  "excluded": [
+    "grandmother",
+    "grandfather"
+  ],
+  "recordings": [
+    {
+      "text": "hello",
+      "file": "shared/answer-audio/grade3-bella-20261114/hello.mp3",
+      "source": "ElevenLabs_2026-11-14T09_50_52_Bella - Professional, Bright, Warm_pre_sp70_s69_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "goodbye",
+      "file": "shared/answer-audio/grade3-bella-20261114/goodbye.mp3",
+      "source": "ElevenLabs_2026-11-14T09_50_55_Bella - Professional, Bright, Warm_pre_sp70_s69_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "thank you",
+      "file": "shared/answer-audio/grade3-bella-20261114/thank-you.mp3",
+      "source": "ElevenLabs_2026-11-14T09_50_58_Bella - Professional, Bright, Warm_pre_sp70_s69_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "fine",
+      "file": "shared/answer-audio/grade3-bella-20261114/fine.mp3",
+      "source": "ElevenLabs_2026-11-14T09_51_01_Bella - Professional, Bright, Warm_pre_sp70_s69_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "name",
+      "file": "shared/answer-audio/grade3-bella-20261114/name.mp3",
+      "source": "ElevenLabs_2026-11-14T09_51_04_Bella - Professional, Bright, Warm_pre_sp70_s69_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "my",
+      "file": "shared/answer-audio/grade3-bella-20261114/my.mp3",
+      "source": "ElevenLabs_2026-11-14T09_51_07_Bella - Professional, Bright, Warm_pre_sp70_s69_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "your",
+      "file": "shared/answer-audio/grade3-bella-20261114/your.mp3",
+      "source": "ElevenLabs_2026-11-14T09_51_09_Bella - Professional, Bright, Warm_pre_sp70_s69_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "what",
+      "file": "shared/answer-audio/grade3-bella-20261114/what.mp3",
+      "source": "ElevenLabs_2026-11-14T09_51_12_Bella - Professional, Bright, Warm_pre_sp70_s69_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "friend",
+      "file": "shared/answer-audio/grade3-bella-20261114/friend.mp3",
+      "source": "ElevenLabs_2026-11-14T09_51_15_Bella - Professional, Bright, Warm_pre_sp70_s69_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "teacher",
+      "file": "shared/answer-audio/grade3-bella-20261114/teacher.mp3",
+      "source": "ElevenLabs_2026-11-14T09_51_17_Bella - Professional, Bright, Warm_pre_sp70_s69_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "boy",
+      "file": "shared/answer-audio/grade3-bella-20261114/boy.mp3",
+      "source": "ElevenLabs_2026-11-14T09_51_20_Bella - Professional, Bright, Warm_pre_sp70_s69_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "girl",
+      "file": "shared/answer-audio/grade3-bella-20261114/girl.mp3",
+      "source": "ElevenLabs_2026-11-14T09_51_23_Bella - Professional, Bright, Warm_pre_sp70_s69_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "hand",
+      "file": "shared/answer-audio/grade3-bella-20261114/hand.mp3",
+      "source": "ElevenLabs_2026-11-14T09_51_25_Bella - Professional, Bright, Warm_pre_sp70_s69_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "eye",
+      "file": "shared/answer-audio/grade3-bella-20261114/eye.mp3",
+      "source": "ElevenLabs_2026-11-14T09_51_28_Bella - Professional, Bright, Warm_pre_sp70_s69_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "ear",
+      "file": "shared/answer-audio/grade3-bella-20261114/ear.mp3",
+      "source": "ElevenLabs_2026-11-14T09_51_31_Bella - Professional, Bright, Warm_pre_sp70_s69_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "nose",
+      "file": "shared/answer-audio/grade3-bella-20261114/nose.mp3",
+      "source": "ElevenLabs_2026-11-14T09_51_39_Bella - Professional, Bright, Warm_pre_sp70_s69_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "mouth",
+      "file": "shared/answer-audio/grade3-bella-20261114/mouth.mp3",
+      "source": "ElevenLabs_2026-11-14T09_51_42_Bella - Professional, Bright, Warm_pre_sp70_s69_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "head",
+      "file": "shared/answer-audio/grade3-bella-20261114/head.mp3",
+      "source": "ElevenLabs_2026-11-14T09_51_45_Bella - Professional, Bright, Warm_pre_sp70_s69_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "singing",
+      "file": "shared/answer-audio/grade3-bella-20261114/singing.mp3",
+      "source": "ElevenLabs_2026-11-14T09_51_48_Bella - Professional, Bright, Warm_pre_sp70_s69_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "dancing",
+      "file": "shared/answer-audio/grade3-bella-20261114/dancing.mp3",
+      "source": "ElevenLabs_2026-11-14T09_51_50_Bella - Professional, Bright, Warm_pre_sp70_s69_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "drawing",
+      "file": "shared/answer-audio/grade3-bella-20261114/drawing.mp3",
+      "source": "ElevenLabs_2026-11-14T09_51_53_Bella - Professional, Bright, Warm_pre_sp70_s69_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "swimming",
+      "file": "shared/answer-audio/grade3-bella-20261114/swimming.mp3",
+      "source": "ElevenLabs_2026-11-14T09_51_56_Bella - Professional, Bright, Warm_pre_sp70_s69_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "classroom",
+      "file": "shared/answer-audio/grade3-bella-20261114/classroom.mp3",
+      "source": "ElevenLabs_2026-11-14T09_51_59_Bella - Professional, Bright, Warm_pre_sp70_s69_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "library",
+      "file": "shared/answer-audio/grade3-bella-20261114/library.mp3",
+      "source": "ElevenLabs_2026-11-14T09_52_01_Bella - Professional, Bright, Warm_pre_sp70_s69_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "playground",
+      "file": "shared/answer-audio/grade3-bella-20261114/playground.mp3",
+      "source": "ElevenLabs_2026-11-14T09_52_04_Bella - Professional, Bright, Warm_pre_sp70_s69_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "gym",
+      "file": "shared/answer-audio/grade3-bella-20261114/gym.mp3",
+      "source": "ElevenLabs_2026-11-14T09_52_07_Bella - Professional, Bright, Warm_pre_sp70_s69_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "stand up",
+      "file": "shared/answer-audio/grade3-bella-20261114/stand-up.mp3",
+      "source": "ElevenLabs_2026-11-14T09_52_09_Bella - Professional, Bright, Warm_pre_sp70_s69_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "sit down",
+      "file": "shared/answer-audio/grade3-bella-20261114/sit-down.mp3",
+      "source": "ElevenLabs_2026-11-14T09_52_12_Bella - Professional, Bright, Warm_pre_sp70_s69_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "open",
+      "file": "shared/answer-audio/grade3-bella-20261114/open.mp3",
+      "source": "ElevenLabs_2026-11-14T09_52_15_Bella - Professional, Bright, Warm_pre_sp70_s69_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "close",
+      "file": "shared/answer-audio/grade3-bella-20261114/close.mp3",
+      "source": "ElevenLabs_2026-11-14T09_52_18_Bella - Professional, Bright, Warm_pre_sp70_s69_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "school bag",
+      "file": "shared/answer-audio/grade3-bella-20261114/school-bag.mp3",
+      "source": "ElevenLabs_2026-11-14T09_52_28_Bella - Professional, Bright, Warm_pre_sp70_s69_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "book",
+      "file": "shared/answer-audio/grade3-bella-20261114/book.mp3",
+      "source": "ElevenLabs_2026-11-14T09_52_30_Bella - Professional, Bright, Warm_pre_sp70_s69_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "pen",
+      "file": "shared/answer-audio/grade3-bella-20261114/pen.mp3",
+      "source": "ElevenLabs_2026-11-14T09_52_33_Bella - Professional, Bright, Warm_pre_sp70_s69_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "pencil",
+      "file": "shared/answer-audio/grade3-bella-20261114/pencil.mp3",
+      "source": "ElevenLabs_2026-11-14T09_52_36_Bella - Professional, Bright, Warm_pre_sp70_s69_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "ruler",
+      "file": "shared/answer-audio/grade3-bella-20261114/ruler.mp3",
+      "source": "ElevenLabs_2026-11-14T09_52_39_Bella - Professional, Bright, Warm_pre_sp70_s69_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "notebook",
+      "file": "shared/answer-audio/grade3-bella-20261114/notebook.mp3",
+      "source": "ElevenLabs_2026-11-14T09_52_41_Bella - Professional, Bright, Warm_pre_sp70_s69_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "red",
+      "file": "shared/answer-audio/grade3-bella-20261114/red.mp3",
+      "source": "ElevenLabs_2026-11-14T09_52_44_Bella - Professional, Bright, Warm_pre_sp70_s69_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "blue",
+      "file": "shared/answer-audio/grade3-bella-20261114/blue.mp3",
+      "source": "ElevenLabs_2026-11-14T09_52_48_Bella - Professional, Bright, Warm_pre_sp70_s69_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "yellow",
+      "file": "shared/answer-audio/grade3-bella-20261114/yellow.mp3",
+      "source": "ElevenLabs_2026-11-14T09_52_51_Bella - Professional, Bright, Warm_pre_sp70_s69_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "green",
+      "file": "shared/answer-audio/grade3-bella-20261114/green.mp3",
+      "source": "ElevenLabs_2026-11-14T09_52_54_Bella - Professional, Bright, Warm_pre_sp70_s69_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "black",
+      "file": "shared/answer-audio/grade3-bella-20261114/black.mp3",
+      "source": "ElevenLabs_2026-11-14T09_52_58_Bella - Professional, Bright, Warm_pre_sp70_s69_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "white",
+      "file": "shared/answer-audio/grade3-bella-20261114/white.mp3",
+      "source": "ElevenLabs_2026-11-14T09_53_01_Bella - Professional, Bright, Warm_pre_sp70_s69_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "badminton",
+      "file": "shared/answer-audio/grade3-bella-20261114/badminton.mp3",
+      "source": "ElevenLabs_2026-11-14T09_53_04_Bella - Professional, Bright, Warm_pre_sp70_s69_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "football",
+      "file": "shared/answer-audio/grade3-bella-20261114/football.mp3",
+      "source": "ElevenLabs_2026-11-14T09_53_07_Bella - Professional, Bright, Warm_pre_sp70_s69_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "basketball",
+      "file": "shared/answer-audio/grade3-bella-20261114/basketball.mp3",
+      "source": "ElevenLabs_2026-11-14T09_53_09_Bella - Professional, Bright, Warm_pre_sp70_s69_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "table tennis",
+      "file": "shared/answer-audio/grade3-bella-20261114/table-tennis.mp3",
+      "source": "ElevenLabs_2026-11-14T09_53_17_Bella - Professional, Bright, Warm_pre_sp70_s69_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "father",
+      "file": "shared/answer-audio/grade3-bella-20261114/father.mp3",
+      "source": "ElevenLabs_2026-11-14T09_53_20_Bella - Professional, Bright, Warm_pre_sp70_s69_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "mother",
+      "file": "shared/answer-audio/grade3-bella-20261114/mother.mp3",
+      "source": "ElevenLabs_2026-11-14T09_53_23_Bella - Professional, Bright, Warm_pre_sp70_s69_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "brother",
+      "file": "shared/answer-audio/grade3-bella-20261114/brother.mp3",
+      "source": "ElevenLabs_2026-11-14T09_53_25_Bella - Professional, Bright, Warm_pre_sp70_s69_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "sister",
+      "file": "shared/answer-audio/grade3-bella-20261114/sister.mp3",
+      "source": "ElevenLabs_2026-11-14T09_53_28_Bella - Professional, Bright, Warm_pre_sp70_s69_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "doctor",
+      "file": "shared/answer-audio/grade3-bella-20261114/doctor.mp3",
+      "source": "ElevenLabs_2026-11-14T09_53_36_Bella - Professional, Bright, Warm_pre_sp70_s69_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "farmer",
+      "file": "shared/answer-audio/grade3-bella-20261114/farmer.mp3",
+      "source": "ElevenLabs_2026-11-14T09_53_40_Bella - Professional, Bright, Warm_pre_sp70_s69_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "driver",
+      "file": "shared/answer-audio/grade3-bella-20261114/driver.mp3",
+      "source": "ElevenLabs_2026-11-14T09_53_43_Bella - Professional, Bright, Warm_pre_sp70_s69_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "bedroom",
+      "file": "shared/answer-audio/grade3-bella-20261114/bedroom.mp3",
+      "source": "ElevenLabs_2026-11-14T09_53_46_Bella - Professional, Bright, Warm_pre_sp70_s69_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "living room",
+      "file": "shared/answer-audio/grade3-bella-20261114/living-room.mp3",
+      "source": "ElevenLabs_2026-11-14T09_53_48_Bella - Professional, Bright, Warm_pre_sp70_s69_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "kitchen",
+      "file": "shared/answer-audio/grade3-bella-20261114/kitchen.mp3",
+      "source": "ElevenLabs_2026-11-14T09_53_51_Bella - Professional, Bright, Warm_pre_sp70_s69_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "bathroom",
+      "file": "shared/answer-audio/grade3-bella-20261114/bathroom.mp3",
+      "source": "ElevenLabs_2026-11-14T09_53_56_Bella - Professional, Bright, Warm_pre_sp70_s69_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "garden",
+      "file": "shared/answer-audio/grade3-bella-20261114/garden.mp3",
+      "source": "ElevenLabs_2026-11-14T09_53_59_Bella - Professional, Bright, Warm_pre_sp70_s69_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "table",
+      "file": "shared/answer-audio/grade3-bella-20261114/table.mp3",
+      "source": "ElevenLabs_2026-11-14T09_54_12_Bella - Professional, Bright, Warm_pre_sp70_s69_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "bed",
+      "file": "shared/answer-audio/grade3-bella-20261114/bed.mp3",
+      "source": "ElevenLabs_2026-11-14T09_54_15_Bella - Professional, Bright, Warm_pre_sp70_s69_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "chair",
+      "file": "shared/answer-audio/grade3-bella-20261114/chair.mp3",
+      "source": "ElevenLabs_2026-11-14T09_54_18_Bella - Professional, Bright, Warm_pre_sp70_s69_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "box",
+      "file": "shared/answer-audio/grade3-bella-20261114/box.mp3",
+      "source": "ElevenLabs_2026-11-14T09_54_21_Bella - Professional, Bright, Warm_pre_sp70_s69_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "water",
+      "file": "shared/answer-audio/grade3-bella-20261114/water.mp3",
+      "source": "ElevenLabs_2026-11-14T09_54_23_Bella - Professional, Bright, Warm_pre_sp70_s69_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "juice",
+      "file": "shared/answer-audio/grade3-bella-20261114/juice.mp3",
+      "source": "ElevenLabs_2026-11-14T09_54_26_Bella - Professional, Bright, Warm_pre_sp70_s69_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "rice",
+      "file": "shared/answer-audio/grade3-bella-20261114/rice.mp3",
+      "source": "ElevenLabs_2026-11-14T09_54_29_Bella - Professional, Bright, Warm_pre_sp70_s69_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "bread",
+      "file": "shared/answer-audio/grade3-bella-20261114/bread.mp3",
+      "source": "ElevenLabs_2026-11-14T09_54_32_Bella - Professional, Bright, Warm_pre_sp70_s69_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "milk",
+      "file": "shared/answer-audio/grade3-bella-20261114/milk.mp3",
+      "source": "ElevenLabs_2026-11-14T09_54_34_Bella - Professional, Bright, Warm_pre_sp70_s69_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "fish",
+      "file": "shared/answer-audio/grade3-bella-20261114/fish.mp3",
+      "source": "ElevenLabs_2026-11-14T09_54_37_Bella - Professional, Bright, Warm_pre_sp70_s69_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "cat",
+      "file": "shared/answer-audio/grade3-bella-20261114/cat.mp3",
+      "source": "ElevenLabs_2026-11-14T09_54_40_Bella - Professional, Bright, Warm_pre_sp70_s69_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "dog",
+      "file": "shared/answer-audio/grade3-bella-20261114/dog.mp3",
+      "source": "ElevenLabs_2026-11-14T09_54_42_Bella - Professional, Bright, Warm_pre_sp70_s69_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "bird",
+      "file": "shared/answer-audio/grade3-bella-20261114/bird.mp3",
+      "source": "ElevenLabs_2026-11-14T09_54_45_Bella - Professional, Bright, Warm_pre_sp70_s69_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "kite",
+      "file": "shared/answer-audio/grade3-bella-20261114/kite.mp3",
+      "source": "ElevenLabs_2026-11-14T09_54_48_Bella - Professional, Bright, Warm_pre_sp70_s69_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "ball",
+      "file": "shared/answer-audio/grade3-bella-20261114/ball.mp3",
+      "source": "ElevenLabs_2026-11-14T09_54_51_Bella - Professional, Bright, Warm_pre_sp70_s69_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "doll",
+      "file": "shared/answer-audio/grade3-bella-20261114/doll.mp3",
+      "source": "ElevenLabs_2026-11-14T09_55_05_Bella - Professional, Bright, Warm_pre_sp70_s69_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "car",
+      "file": "shared/answer-audio/grade3-bella-20261114/car.mp3",
+      "source": "ElevenLabs_2026-11-14T09_55_08_Bella - Professional, Bright, Warm_pre_sp70_s69_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "reading",
+      "file": "shared/answer-audio/grade3-bella-20261114/reading.mp3",
+      "source": "ElevenLabs_2026-11-14T09_55_11_Bella - Professional, Bright, Warm_pre_sp70_s69_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "cooking",
+      "file": "shared/answer-audio/grade3-bella-20261114/cooking.mp3",
+      "source": "ElevenLabs_2026-11-14T09_55_14_Bella - Professional, Bright, Warm_pre_sp70_s69_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "running",
+      "file": "shared/answer-audio/grade3-bella-20261114/running.mp3",
+      "source": "ElevenLabs_2026-11-14T09_55_16_Bella - Professional, Bright, Warm_pre_sp70_s69_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "cycling",
+      "file": "shared/answer-audio/grade3-bella-20261114/cycling.mp3",
+      "source": "ElevenLabs_2026-11-14T09_55_20_Bella - Professional, Bright, Warm_pre_sp70_s69_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "walking",
+      "file": "shared/answer-audio/grade3-bella-20261114/walking.mp3",
+      "source": "ElevenLabs_2026-11-14T09_55_22_Bella - Professional, Bright, Warm_pre_sp70_s69_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "elephant",
+      "file": "shared/answer-audio/grade3-bella-20261114/elephant.mp3",
+      "source": "ElevenLabs_2026-11-14T09_55_25_Bella - Professional, Bright, Warm_pre_sp70_s69_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "giraffe",
+      "file": "shared/answer-audio/grade3-bella-20261114/giraffe.mp3",
+      "source": "ElevenLabs_2026-11-14T09_55_28_Bella - Professional, Bright, Warm_pre_sp70_s69_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "zebra",
+      "file": "shared/answer-audio/grade3-bella-20261114/zebra.mp3",
+      "source": "ElevenLabs_2026-11-14T09_55_31_Bella - Professional, Bright, Warm_pre_sp70_s69_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "parrot",
+      "file": "shared/answer-audio/grade3-bella-20261114/parrot.mp3",
+      "source": "ElevenLabs_2026-11-14T09_55_33_Bella - Professional, Bright, Warm_pre_sp70_s69_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "turtle",
+      "file": "shared/answer-audio/grade3-bella-20261114/turtle.mp3",
+      "source": "ElevenLabs_2026-11-14T09_55_41_Bella - Professional, Bright, Warm_pre_sp70_s69_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "monkey",
+      "file": "shared/answer-audio/grade3-bella-20261114/monkey.mp3",
+      "source": "ElevenLabs_2026-11-14T09_55_44_Bella - Professional, Bright, Warm_pre_sp70_s69_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "good morning",
+      "file": "shared/answer-audio/grade3-bella-20261114/good-morning.mp3",
+      "source": "ElevenLabs_2026-11-14T09_58_38_Bella - Professional, Bright, Warm_pre_sp70_s69_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "nice to meet you",
+      "file": "shared/answer-audio/grade3-bella-20261114/nice-to-meet-you.mp3",
+      "source": "ElevenLabs_2026-11-14T09_59_00_Bella - Professional, Bright, Warm_pre_sp70_s69_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "see you tomorrow",
+      "file": "shared/answer-audio/grade3-bella-20261114/see-you-tomorrow.mp3",
+      "source": "ElevenLabs_2026-11-14T09_59_03_Bella - Professional, Bright, Warm_pre_sp70_s69_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "first name",
+      "file": "shared/answer-audio/grade3-bella-20261114/first-name.mp3",
+      "source": "ElevenLabs_2026-11-14T09_59_06_Bella - Professional, Bright, Warm_pre_sp70_s69_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "surname",
+      "file": "shared/answer-audio/grade3-bella-20261114/surname.mp3",
+      "source": "ElevenLabs_2026-11-14T09_59_09_Bella - Professional, Bright, Warm_pre_sp70_s69_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "spell",
+      "file": "shared/answer-audio/grade3-bella-20261114/spell.mp3",
+      "source": "ElevenLabs_2026-11-14T09_59_12_Bella - Professional, Bright, Warm_pre_sp70_s69_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "classmate",
+      "file": "shared/answer-audio/grade3-bella-20261114/classmate.mp3",
+      "source": "ElevenLabs_2026-11-14T09_59_15_Bella - Professional, Bright, Warm_pre_sp70_s69_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "best friend",
+      "file": "shared/answer-audio/grade3-bella-20261114/best-friend.mp3",
+      "source": "ElevenLabs_2026-11-14T09_59_18_Bella - Professional, Bright, Warm_pre_sp70_s69_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "new student",
+      "file": "shared/answer-audio/grade3-bella-20261114/new-student.mp3",
+      "source": "ElevenLabs_2026-11-14T09_59_21_Bella - Professional, Bright, Warm_pre_sp70_s69_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "shoulder",
+      "file": "shared/answer-audio/grade3-bella-20261114/shoulder.mp3",
+      "source": "ElevenLabs_2026-11-14T09_59_23_Bella - Professional, Bright, Warm_pre_sp70_s69_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "elbow",
+      "file": "shared/answer-audio/grade3-bella-20261114/elbow.mp3",
+      "source": "ElevenLabs_2026-11-14T09_59_26_Bella - Professional, Bright, Warm_pre_sp70_s69_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "knee",
+      "file": "shared/answer-audio/grade3-bella-20261114/knee.mp3",
+      "source": "ElevenLabs_2026-11-14T09_59_29_Bella - Professional, Bright, Warm_pre_sp70_s69_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "painting",
+      "file": "shared/answer-audio/grade3-bella-20261114/painting.mp3",
+      "source": "ElevenLabs_2026-11-14T09_59_32_Bella - Professional, Bright, Warm_pre_sp70_s69_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "reading comics",
+      "file": "shared/answer-audio/grade3-bella-20261114/reading-comics.mp3",
+      "source": "ElevenLabs_2026-11-14T09_59_35_Bella - Professional, Bright, Warm_pre_sp70_s69_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "taking photos",
+      "file": "shared/answer-audio/grade3-bella-20261114/taking-photos.mp3",
+      "source": "ElevenLabs_2026-11-14T09_59_38_Bella - Professional, Bright, Warm_pre_sp70_s69_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "school gate",
+      "file": "shared/answer-audio/grade3-bella-20261114/school-gate.mp3",
+      "source": "ElevenLabs_2026-11-14T09_59_49_Bella - Professional, Bright, Warm_pre_sp70_s69_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "school hall",
+      "file": "shared/answer-audio/grade3-bella-20261114/school-hall.mp3",
+      "source": "ElevenLabs_2026-11-14T09_59_52_Bella - Professional, Bright, Warm_pre_sp70_s69_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "computer room",
+      "file": "shared/answer-audio/grade3-bella-20261114/computer-room.mp3",
+      "source": "ElevenLabs_2026-11-14T09_59_55_Bella - Professional, Bright, Warm_pre_sp70_s69_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "look at the board",
+      "file": "shared/answer-audio/grade3-bella-20261114/look-at-the-board.mp3",
+      "source": "ElevenLabs_2026-11-14T09_59_58_Bella - Professional, Bright, Warm_pre_sp70_s69_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "raise your hand",
+      "file": "shared/answer-audio/grade3-bella-20261114/raise-your-hand.mp3",
+      "source": "ElevenLabs_2026-11-14T10_00_01_Bella - Professional, Bright, Warm_pre_sp70_s69_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "work in pairs",
+      "file": "shared/answer-audio/grade3-bella-20261114/work-in-pairs.mp3",
+      "source": "ElevenLabs_2026-11-14T10_00_04_Bella - Professional, Bright, Warm_pre_sp70_s69_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "pencil case",
+      "file": "shared/answer-audio/grade3-bella-20261114/pencil-case.mp3",
+      "source": "ElevenLabs_2026-11-14T10_00_06_Bella - Professional, Bright, Warm_pre_sp70_s69_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "sharpener",
+      "file": "shared/answer-audio/grade3-bella-20261114/sharpener.mp3",
+      "source": "ElevenLabs_2026-11-14T10_00_10_Bella - Professional, Bright, Warm_pre_sp70_s69_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "glue stick",
+      "file": "shared/answer-audio/grade3-bella-20261114/glue-stick.mp3",
+      "source": "ElevenLabs_2026-11-14T10_00_12_Bella - Professional, Bright, Warm_pre_sp70_s69_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "skip rope",
+      "file": "shared/answer-audio/grade3-bella-20261114/skip-rope.mp3",
+      "source": "ElevenLabs_2026-11-14T10_00_18_Bella - Professional, Bright, Warm_pre_sp70_s69_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "play tag",
+      "file": "shared/answer-audio/grade3-bella-20261114/play-tag.mp3",
+      "source": "ElevenLabs_2026-11-14T10_00_20_Bella - Professional, Bright, Warm_pre_sp70_s69_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "take turns",
+      "file": "shared/answer-audio/grade3-bella-20261114/take-turns.mp3",
+      "source": "ElevenLabs_2026-11-14T10_00_23_Bella - Professional, Bright, Warm_pre_sp70_s69_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "cousin",
+      "file": "shared/answer-audio/grade3-bella-20261114/cousin.mp3",
+      "source": "ElevenLabs_2026-11-14T10_00_27_Bella - Professional, Bright, Warm_pre_sp70_s69_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "twins",
+      "file": "shared/answer-audio/grade3-bella-20261114/twins.mp3",
+      "source": "ElevenLabs_2026-11-14T10_00_30_Bella - Professional, Bright, Warm_pre_sp70_s69_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "family photo",
+      "file": "shared/answer-audio/grade3-bella-20261114/family-photo.mp3",
+      "source": "ElevenLabs_2026-11-14T10_00_44_Bella - Professional, Bright, Warm_pre_sp70_s69_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "nurse",
+      "file": "shared/answer-audio/grade3-bella-20261114/nurse.mp3",
+      "source": "ElevenLabs_2026-11-14T10_00_48_Bella - Professional, Bright, Warm_pre_sp70_s69_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "mechanic",
+      "file": "shared/answer-audio/grade3-bella-20261114/mechanic.mp3",
+      "source": "ElevenLabs_2026-11-14T10_00_51_Bella - Professional, Bright, Warm_pre_sp70_s69_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "bus driver",
+      "file": "shared/answer-audio/grade3-bella-20261114/bus-driver.mp3",
+      "source": "ElevenLabs_2026-11-14T10_00_54_Bella - Professional, Bright, Warm_pre_sp70_s69_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "hallway",
+      "file": "shared/answer-audio/grade3-bella-20261114/hallway.mp3",
+      "source": "ElevenLabs_2026-11-14T10_00_57_Bella - Professional, Bright, Warm_pre_sp70_s69_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "dining room",
+      "file": "shared/answer-audio/grade3-bella-20261114/dining-room.mp3",
+      "source": "ElevenLabs_2026-11-14T10_01_00_Bella - Professional, Bright, Warm_pre_sp70_s69_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "upstairs",
+      "file": "shared/answer-audio/grade3-bella-20261114/upstairs.mp3",
+      "source": "ElevenLabs_2026-11-14T10_01_03_Bella - Professional, Bright, Warm_pre_sp70_s69_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "wardrobe",
+      "file": "shared/answer-audio/grade3-bella-20261114/wardrobe.mp3",
+      "source": "ElevenLabs_2026-11-14T10_01_06_Bella - Professional, Bright, Warm_pre_sp70_s69_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "bookshelf",
+      "file": "shared/answer-audio/grade3-bella-20261114/bookshelf.mp3",
+      "source": "ElevenLabs_2026-11-14T10_01_09_Bella - Professional, Bright, Warm_pre_sp70_s69_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "desk lamp",
+      "file": "shared/answer-audio/grade3-bella-20261114/desk-lamp.mp3",
+      "source": "ElevenLabs_2026-11-14T10_01_12_Bella - Professional, Bright, Warm_pre_sp70_s69_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "chopsticks",
+      "file": "shared/answer-audio/grade3-bella-20261114/chopsticks.mp3",
+      "source": "ElevenLabs_2026-11-14T10_01_15_Bella - Professional, Bright, Warm_pre_sp70_s69_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "bowl",
+      "file": "shared/answer-audio/grade3-bella-20261114/bowl.mp3",
+      "source": "ElevenLabs_2026-11-14T10_01_17_Bella - Professional, Bright, Warm_pre_sp70_s69_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "napkin",
+      "file": "shared/answer-audio/grade3-bella-20261114/napkin.mp3",
+      "source": "ElevenLabs_2026-11-14T10_01_20_Bella - Professional, Bright, Warm_pre_sp70_s69_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "goldfish",
+      "file": "shared/answer-audio/grade3-bella-20261114/goldfish.mp3",
+      "source": "ElevenLabs_2026-11-14T10_01_23_Bella - Professional, Bright, Warm_pre_sp70_s69_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "puppy",
+      "file": "shared/answer-audio/grade3-bella-20261114/puppy.mp3",
+      "source": "ElevenLabs_2026-11-14T10_01_27_Bella - Professional, Bright, Warm_pre_sp70_s69_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "kitten",
+      "file": "shared/answer-audio/grade3-bella-20261114/kitten.mp3",
+      "source": "ElevenLabs_2026-11-14T10_01_44_Bella - Professional, Bright, Warm_pre_sp70_s69_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "building blocks",
+      "file": "shared/answer-audio/grade3-bella-20261114/building-blocks.mp3",
+      "source": "ElevenLabs_2026-11-14T10_01_47_Bella - Professional, Bright, Warm_pre_sp70_s69_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "toy train",
+      "file": "shared/answer-audio/grade3-bella-20261114/toy-train.mp3",
+      "source": "ElevenLabs_2026-11-14T10_01_50_Bella - Professional, Bright, Warm_pre_sp70_s69_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "puzzle",
+      "file": "shared/answer-audio/grade3-bella-20261114/puzzle.mp3",
+      "source": "ElevenLabs_2026-11-14T10_01_53_Bella - Professional, Bright, Warm_pre_sp70_s69_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "writing a story",
+      "file": "shared/answer-audio/grade3-bella-20261114/writing-a-story.mp3",
+      "source": "ElevenLabs_2026-11-14T10_01_56_Bella - Professional, Bright, Warm_pre_sp70_s69_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "making a model",
+      "file": "shared/answer-audio/grade3-bella-20261114/making-a-model.mp3",
+      "source": "ElevenLabs_2026-11-14T10_01_59_Bella - Professional, Bright, Warm_pre_sp70_s69_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "playing the guitar",
+      "file": "shared/answer-audio/grade3-bella-20261114/playing-the-guitar.mp3",
+      "source": "ElevenLabs_2026-11-14T10_02_02_Bella - Professional, Bright, Warm_pre_sp70_s69_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "skating",
+      "file": "shared/answer-audio/grade3-bella-20261114/skating.mp3",
+      "source": "ElevenLabs_2026-11-14T10_02_06_Bella - Professional, Bright, Warm_pre_sp70_s69_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "hiking",
+      "file": "shared/answer-audio/grade3-bella-20261114/hiking.mp3",
+      "source": "ElevenLabs_2026-11-14T10_02_09_Bella - Professional, Bright, Warm_pre_sp70_s69_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "flying a kite",
+      "file": "shared/answer-audio/grade3-bella-20261114/flying-a-kite.mp3",
+      "source": "ElevenLabs_2026-11-14T10_02_11_Bella - Professional, Bright, Warm_pre_sp70_s69_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "zookeeper",
+      "file": "shared/answer-audio/grade3-bella-20261114/zookeeper.mp3",
+      "source": "ElevenLabs_2026-11-14T10_02_14_Bella - Professional, Bright, Warm_pre_sp70_s69_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "hippo",
+      "file": "shared/answer-audio/grade3-bella-20261114/hippo.mp3",
+      "source": "ElevenLabs_2026-11-14T10_02_17_Bella - Professional, Bright, Warm_pre_sp70_s69_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    },
+    {
+      "text": "rhino",
+      "file": "shared/answer-audio/grade3-bella-20261114/rhino.mp3",
+      "source": "ElevenLabs_2026-11-14T10_02_20_Bella - Professional, Bright, Warm_pre_sp70_s69_sb75_se0_b_m2.mp3",
+      "verification": "Chưa nghe xác nhận nội dung"
+    }
+  ]
+}

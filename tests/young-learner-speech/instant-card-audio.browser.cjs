@@ -21,14 +21,14 @@ const key=text=>{let hash=2166136261;for(const c of text.replace(/[\[\]]/g,'').r
    assert.equal(await page.evaluate(()=>media.length),0,topic+' no autoplay');
    const record={topic,checks:[]};
    for(const card of [cards.first(),cards.last()]){
-    await card.scrollIntoViewIfNeeded();const term=await card.getAttribute('data-danh-card-listen'),hash=key(term);
-    await page.waitForFunction(hash=>performance.getEntriesByType('resource').some(e=>e.name.includes('/answer-audio/'+hash+'.mp3')),hash);
+    await card.scrollIntoViewIfNeeded();const term=await card.getAttribute('data-danh-card-listen'),hash=key(term); const slow=fs.existsSync('shared/answer-audio/grade2-slow/'+term.toLowerCase()+'.mp3'); const recording=slow?'grade2-slow/'+term.toLowerCase():hash;
+    await page.waitForFunction(hash=>performance.getEntriesByType('resource').some(e=>e.name.includes('/answer-audio/'+hash+'.mp3')),recording);
     await page.waitForFunction(()=>DanhGameFlow.stats.active===0 && DanhGameFlow.stats.pending===0 && audioPlayers.some(a=>a.readyState>=2));
     const before=audioRequests,index=await page.evaluate(()=>media.length);
     await card.evaluate(card=>{window.clickAt=performance.now();card.querySelector('img,svg,[data-word-audio]')?.dispatchEvent(new MouseEvent('click',{bubbles:true}));});
     await page.waitForFunction(index=>media.slice(index).some(e=>e.type==='ended'),index);
     const events=await page.evaluate(index=>media.slice(index),index),plays=events.filter(e=>e.type==='playing');
-    assert.equal(plays.length,1,topic+' one tap one reading');assert.match(plays[0].src,/^blob:/);assert.equal(plays[0].rate,.85,topic+' same study speed');assert.equal(audioRequests,before,topic+' no network request on tap');assert(plays[0].delay<250,topic+' prepared audio starts promptly');
+    assert.equal(plays.length,1,topic+' one tap one reading');assert.match(plays[0].src,/^blob:/);assert.equal(plays[0].rate,slow?1:.70,topic+' slow vocabulary speed');assert.equal(audioRequests,before,topic+' no network request on tap');assert(plays[0].delay<250,topic+' prepared audio starts promptly');
     record.checks.push({term,delayMs:plays[0].delay,rate:plays[0].rate,noFetchOnTap:true});
    }
    assert(await page.evaluate(()=>DanhGameFlow.stats.bytes<=2*1024*1024 && DanhGameFlow.stats.active<=2));

@@ -2,6 +2,14 @@
 
 Áp dụng khi dựng hoặc chỉnh sửa video cho người dùng trong dự án này. Đây là quy tắc cho sản phẩm video, không thay đổi giao diện hay thương hiệu của website trong dự án.
 
+## Phân vai A-roll và B-roll — cập nhật 27/10/2026
+
+- Với các video về sau, A-roll dùng hình ảnh thật do người dùng cung cấp. Đặt chữ phụ đề và keyword tại khu vực trung tâm màn hình; keyword nổi bật nhưng vẫn giữ ảnh sản phẩm và chữ dễ nhìn. Sắp xếp ảnh, phụ đề và keyword để không che thông tin quan trọng.
+- Các đoạn video tạo bằng Google Flow là B-roll, dùng để bổ sung ngữ cảnh cho lời kể và ảnh thật.
+- Trong cảnh học sinh dùng iPad, nội dung màn hình iPad luôn tĩnh trong suốt từng cảnh: không tự cuộn, đổi trang, đổi trạng thái hoặc phát hoạt ảnh. Có thể dùng ảnh chụp thật của website phù hợp độ tuổi; giữ đúng phối cảnh màn hình. Học sinh và môi trường có thể chuyển động tự nhiên mà màn hình vẫn tĩnh.
+- Phụ đề xuyên suốt nếu người dùng yêu cầu; dùng font hỗ trợ đầy đủ dấu tiếng Việt. Chỉ dẫn trực tiếp này được ưu tiên khi khác với mặc định cũ bên dưới. Với video iPad lần này, phụ đề xuyên suốt, giọng Adam tone cao, video dọc.
+- Giữ khả năng thay thế hoặc bổ sung ảnh thật do người dùng cung cấp; không tự xem video sinh bằng AI là ảnh thật.
+
 ## Duyệt hình trước khi dựng video
 
 - Ngoại lệ cho bài City Animals: người dùng yêu cầu trực tiếp “Không cần tôi duyệt hình, bạn tự kiểm tra lại hình và làm video”. Tự kiểm tra và sửa lỗi hình trước khi dựng, không chờ xác nhận duyệt cho bài này; ghi kết quả kiểm tra trong tài liệu bài. Các yêu cầu khác như không đánh số góc phải phía trên vẫn áp dụng.
@@ -28,7 +36,7 @@
 
 - Video dọc 9:16, 1080 × 1920, 30 fps.
 - Với chuỗi hiện tại, giọng đọc 1,2× so với file gốc, giữ cao độ; hướng dẫn mới của người dùng được ưu tiên.
-- Không có heading cố định hoặc footer cố định. Nội dung chính và logo được giữ rõ ràng. Không có phụ đề.
+- Không có heading cố định hoặc footer cố định. Nội dung chính và logo được giữ rõ ràng. Phụ đề làm theo yêu cầu trực tiếp của từng video.
 - Không bao giờ đặt số thứ tự, số câu, số bài hoặc bộ đếm tiến trình ở góc trên bên phải video (ví dụ “01 / 05”). Áp dụng cho mọi video dựng hoặc chỉnh sửa từ nay, kể cả khi dùng lại mẫu cũ.
 - Dùng logo chính thức của thương hiệu người dùng chọn, cố định ở góc video và xuyên suốt. Logo không chạy theo camera zoom.
 - Giữ camera, nền, khung câu hỏi, các dòng không phải keyword và các ô đáp án đứng yên. Không zoom toàn giao diện, không pan/drift, không lắc hoặc bật nảy các lựa chọn.

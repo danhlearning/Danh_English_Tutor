@@ -12,14 +12,11 @@
   // Tranh sao chép từ thẻ đã gắn nghe không được mang vùng nghe con vào nút mới.
   button.querySelectorAll('[data-danh-picture-listen]').forEach(n=>{for(const attr of ['data-danh-picture-listen','role','tabindex','aria-label'])n.removeAttribute(attr);n.setAttribute('aria-hidden','true');});
   button.querySelectorAll('img').forEach(n=>{n.alt='';n.draggable=false;n.decoding='async';n.loading=lazy?'lazy':'eager';});button.querySelectorAll('svg').forEach(n=>n.setAttribute('aria-hidden','true'));
-  button.onclick=event=>{event.preventDefault();event.stopPropagation();window.DanhAnswerSpeech.listen(word.name);};return button;
+  button.onclick=event=>{event.preventDefault();event.stopPropagation();window.DanhAnswerSpeech.listen(word.name,{vocabulary:true});};return button;
  }
  function wire(grid,words){
   if(!grid||!enabled())return;grid.classList.add('picture-word-grid');
-  const names=new Map(words.map(word=>{
-   const name=word.cardName || word.name;
-   return [name.toLowerCase().trim().replace(/\s+/g,' '),word.cardName ? {...word,name} : word];
-  }));
+  const names=new Map(words.map(w=>[(w.cardName||w.name).toLowerCase().trim().replace(/\s+/g,' '),w.cardName?{...w,name:w.cardName}:w]));
   const sync=()=>{[...grid.children].forEach((card,i)=>{const title=card.querySelector('.word-title,h3')?.textContent.toLowerCase().trim().replace(/\s+/g,' '),word=title?names.get(title):words[i];if(!word)return;card.classList.add('picture-word-card');
    const old=[...card.children].find(n=>n.matches('[role=img],.g2-vocab-image,.real-obj-wrapper,.number-badge-wrapper,.emoji-display,.image-badge-wrapper')||n.querySelector('svg,img'))||card.firstElementChild;
    if(!old)return;if(!old.matches('[data-word-audio]')||old.dataset.wordAudio!==word.id)old.replaceWith(make(word,{html:old.innerHTML,conceal:false,lazy:true}));
