@@ -153,8 +153,6 @@ body.tg-playing .tg-panel{overflow-y:auto!important;overflow-x:hidden!important;
 body.tg-playing .tg-panel :is(.item-display-box,#spelling-preview,#count-items-container,.learning-card){max-height:none!important;overflow:visible!important}
 body.tg-playing .tg-panel :is(.learning-panel,.learning-stage,.letter-ladder,.g6-stage,.gg-question-card,.task){min-width:0;overflow-wrap:anywhere}
 
-/* A taller Return row and a small Backspace target reduce accidental deletion. */
-
 /* Larger game controls on the 9.7-inch and 13-inch iPad layouts. */
 body.tg-large .tg-panel{padding-top:20px!important;padding-bottom:20px!important}
 body.tg-large .tg-panel :is(.learning-panel,.learning-stage,.letter-ladder,.g6-stage,.gg-question-card,.task){max-width:1040px;padding:16px 20px!important;margin-inline:auto!important}
@@ -190,7 +188,6 @@ body.tg-playing .tg-picker-icon{font-size:22px}body.tg-playing .tg-picker-arrow{
 body.tg-playing .tg-nav-menu .tg-nav-link{width:100%;min-height:44px;flex-direction:row;justify-content:flex-start;gap:10px;font-size:16px;padding:8px 12px}
 body.tg-playing .tg-tools{order:3}
 @media(max-width:599px){body.tg-playing .tg-back-text{display:none}body.tg-playing .tg-bar .tg-back{width:44px;justify-content:center;padding:6px}}
-/* Every keyboard row has the same share of the dock, including Return and Space. */
 /* The renderer's illustration node is moved, never cloned or separated from an answer option. */
 body.gl-tablet .gl-picture-stage[data-gl-picture]{gap:0!important;min-width:0}
 body.gl-tablet .gl-picture-stage[data-gl-picture]>:not(.gl-task-picture){min-width:0;grid-row:auto!important}

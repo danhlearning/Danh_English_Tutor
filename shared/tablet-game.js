@@ -100,7 +100,6 @@
   bar=element('nav',null,'tg-bar');bar.setAttribute('aria-label','Khung chơi');
   const back=makeButton('← Hoạt động',leave,'Quay về chọn hoạt động');back.className='tg-back';back.replaceChildren(element('span','←'),element('span','Hoạt động','tg-back-text'));bar.append(back);addNavigation();addGamePicker();
   const tools=element('div',null,'tg-tools');tools.hidden=true;bar.querySelector('.tg-nav-links').append(tools);
-  const show=makeButton('Hiện bàn phím',()=>{keyboardDismissed=false;keyboardRequested=true;schedule();});show.className='tg-show-keyboard';show.hidden=true;tools.append(show);
   const expand=makeButton('Xem đầy đủ',()=>{const reading=panel.classList.toggle('tg-reading');if(!reading)panel.scrollTop=0;expand.textContent=reading?'Về khung chơi':'Xem đầy đủ';});expand.className='tg-expand';expand.hidden=true;tools.append(expand);
   document.body.append(backdrop,bar,gameDialog);
   frameObserver?.observe(bar);frameObserver?.observe(panel);

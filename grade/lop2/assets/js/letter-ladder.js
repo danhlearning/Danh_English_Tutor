@@ -23,11 +23,10 @@
     const ready=!canceled&&visible()&&next.isConnected&&stage.contains(next)&&game.state.active===round&&game.entry()===task&&task.result&&task.result!=='seen';
     cleanup();if(ready){
      next.click();
-     // Let the tablet controller configure the new field before focusing it,
-     // so external typing continues without opening the system keyboard.
+     // Keep the next answer ready for learners using an external keyboard.
      if(window.DanhTabletGame?.active)requestAnimationFrame(()=>requestAnimationFrame(()=>{
       if(document.hidden||!window.DanhTabletGame?.active)return;
-      const field=[...document.querySelectorAll('.tg-panel .letter-ladder .ll-input:not(:disabled)')].find(n=>n.closest('.letter-ladder').dataset.letterStorage===game.key&&n.getAttribute('inputmode')==='none'&&n.getClientRects().length);
+      const field=[...document.querySelectorAll('.tg-panel .letter-ladder .ll-input:not(:disabled)')].find(n=>n.closest('.letter-ladder').dataset.letterStorage===game.key&&n.getClientRects().length);
       field?.focus({preventScroll:true});
      }));
     }
