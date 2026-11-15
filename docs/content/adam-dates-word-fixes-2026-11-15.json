@@ -1,0 +1,759 @@
+{
+  "provider": "ElevenLabs",
+  "voice": "Adam - Dominant, Firm",
+  "model": "Eleven Multilingual v2",
+  "language": "English (US)",
+  "generationSpeed": 0.7,
+  "playbackRate": 1,
+  "verificationMethod": "Decoded MP3 and local Whisper transcript compared with lesson text",
+  "recordings": [
+    {
+      "text": "knee",
+      "input": "knee",
+      "file": "shared/answer-audio/adam-dates-word-fixes-20261115/knee.mp3",
+      "source": "ElevenLabs_2026-11-15T12_19_37_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": {
+        "transcript": "Knee.",
+        "durationSeconds": 0.967,
+        "peak": 0.769
+      }
+    },
+    {
+      "text": "Monday",
+      "input": "Monday",
+      "file": "shared/answer-audio/adam-dates-word-fixes-20261115/monday.mp3",
+      "source": "ElevenLabs_2026-11-15T12_21_46_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": {
+        "transcript": "Monday",
+        "durationSeconds": 1.385,
+        "peak": 0.785
+      }
+    },
+    {
+      "text": "Tuesday",
+      "input": "Tuesday",
+      "file": "shared/answer-audio/adam-dates-word-fixes-20261115/tuesday.mp3",
+      "source": "ElevenLabs_2026-11-15T12_21_49_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": {
+        "transcript": "Tuesday.",
+        "durationSeconds": 1.567,
+        "peak": 0.837
+      }
+    },
+    {
+      "text": "Wednesday",
+      "input": "Wednesday",
+      "file": "shared/answer-audio/adam-dates-word-fixes-20261115/wednesday.mp3",
+      "source": "ElevenLabs_2026-11-15T12_21_52_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": {
+        "transcript": "Wednesday",
+        "durationSeconds": 1.332,
+        "peak": 0.776
+      }
+    },
+    {
+      "text": "Thursday",
+      "input": "Thursday",
+      "file": "shared/answer-audio/adam-dates-word-fixes-20261115/thursday.mp3",
+      "source": "ElevenLabs_2026-11-15T12_21_55_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": {
+        "transcript": "Thursday.",
+        "durationSeconds": 1.254,
+        "peak": 0.897
+      }
+    },
+    {
+      "text": "Friday",
+      "input": "Friday",
+      "file": "shared/answer-audio/adam-dates-word-fixes-20261115/friday.mp3",
+      "source": "ElevenLabs_2026-11-15T12_21_57_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": {
+        "transcript": "Friday.",
+        "durationSeconds": 1.515,
+        "peak": 0.829
+      }
+    },
+    {
+      "text": "Saturday",
+      "input": "Saturday",
+      "file": "shared/answer-audio/adam-dates-word-fixes-20261115/saturday.mp3",
+      "source": "ElevenLabs_2026-11-15T12_22_01_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": {
+        "transcript": "Saturday.",
+        "durationSeconds": 1.515,
+        "peak": 0.919
+      }
+    },
+    {
+      "text": "Sunday",
+      "input": "Sunday",
+      "file": "shared/answer-audio/adam-dates-word-fixes-20261115/sunday.mp3",
+      "source": "ElevenLabs_2026-11-15T12_22_04_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": {
+        "transcript": "Sunday.",
+        "durationSeconds": 1.437,
+        "peak": 0.841
+      }
+    },
+    {
+      "text": "January",
+      "input": "January",
+      "file": "shared/answer-audio/adam-dates-word-fixes-20261115/january.mp3",
+      "source": "ElevenLabs_2026-11-15T12_22_17_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": {
+        "transcript": "January.",
+        "durationSeconds": 1.254,
+        "peak": 0.768
+      }
+    },
+    {
+      "text": "February",
+      "input": "February",
+      "file": "shared/answer-audio/adam-dates-word-fixes-20261115/february.mp3",
+      "source": "ElevenLabs_2026-11-15T12_22_20_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": {
+        "transcript": "February.",
+        "durationSeconds": 1.985,
+        "peak": 0.82
+      }
+    },
+    {
+      "text": "March",
+      "input": "March",
+      "file": "shared/answer-audio/adam-dates-word-fixes-20261115/march.mp3",
+      "source": "ElevenLabs_2026-11-15T12_22_23_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": {
+        "transcript": "March.",
+        "durationSeconds": 1.097,
+        "peak": 0.777
+      }
+    },
+    {
+      "text": "April",
+      "input": "April",
+      "file": "shared/answer-audio/adam-dates-word-fixes-20261115/april.mp3",
+      "source": "ElevenLabs_2026-11-15T12_22_27_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": {
+        "transcript": "April",
+        "durationSeconds": 0.967,
+        "peak": 0.912
+      }
+    },
+    {
+      "text": "May",
+      "input": "May",
+      "file": "shared/answer-audio/adam-dates-word-fixes-20261115/may.mp3",
+      "source": "ElevenLabs_2026-11-15T12_22_30_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": {
+        "transcript": "May",
+        "durationSeconds": 1.202,
+        "peak": 0.836
+      }
+    },
+    {
+      "text": "June",
+      "input": "June",
+      "file": "shared/answer-audio/adam-dates-word-fixes-20261115/june.mp3",
+      "source": "ElevenLabs_2026-11-15T12_22_34_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": {
+        "transcript": "June",
+        "durationSeconds": 1.489,
+        "peak": 0.768
+      }
+    },
+    {
+      "text": "July",
+      "input": "July",
+      "file": "shared/answer-audio/adam-dates-word-fixes-20261115/july.mp3",
+      "source": "ElevenLabs_2026-11-15T12_22_37_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": {
+        "transcript": "July",
+        "durationSeconds": 1.097,
+        "peak": 0.814
+      }
+    },
+    {
+      "text": "August",
+      "input": "August",
+      "file": "shared/answer-audio/adam-dates-word-fixes-20261115/august.mp3",
+      "source": "ElevenLabs_2026-11-15T12_22_41_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": {
+        "transcript": "August.",
+        "durationSeconds": 1.149,
+        "peak": 0.285
+      }
+    },
+    {
+      "text": "September",
+      "input": "September",
+      "file": "shared/answer-audio/adam-dates-word-fixes-20261115/september.mp3",
+      "source": "ElevenLabs_2026-11-15T12_22_44_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": {
+        "transcript": "SEPTEMBER",
+        "durationSeconds": 1.698,
+        "peak": 0.788
+      }
+    },
+    {
+      "text": "October",
+      "input": "October",
+      "file": "shared/answer-audio/adam-dates-word-fixes-20261115/october.mp3",
+      "source": "ElevenLabs_2026-11-15T12_22_48_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": {
+        "transcript": "October.",
+        "durationSeconds": 1.332,
+        "peak": 0.891
+      }
+    },
+    {
+      "text": "November",
+      "input": "November",
+      "file": "shared/answer-audio/adam-dates-word-fixes-20261115/november.mp3",
+      "source": "ElevenLabs_2026-11-15T12_22_51_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": {
+        "transcript": "November",
+        "durationSeconds": 1.672,
+        "peak": 0.738
+      }
+    },
+    {
+      "text": "December",
+      "input": "December",
+      "file": "shared/answer-audio/adam-dates-word-fixes-20261115/december.mp3",
+      "source": "ElevenLabs_2026-11-15T12_22_54_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": {
+        "transcript": "December.",
+        "durationSeconds": 1.489,
+        "peak": 0.638
+      }
+    },
+    {
+      "text": "What day is it today?",
+      "input": "What day is it today?",
+      "file": "shared/answer-audio/adam-dates-word-fixes-20261115/what-day-is-it-today.mp3",
+      "source": "ElevenLabs_2026-11-15T12_24_09_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": {
+        "transcript": "What day is it today?",
+        "durationSeconds": 1.855,
+        "peak": 0.817
+      }
+    },
+    {
+      "text": "It is Friday!",
+      "input": "It is Friday!",
+      "file": "shared/answer-audio/adam-dates-word-fixes-20261115/it-is-friday.mp3",
+      "source": "ElevenLabs_2026-11-15T12_24_12_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": {
+        "transcript": "It is Friday.",
+        "durationSeconds": 1.515,
+        "peak": 0.943
+      }
+    },
+    {
+      "text": "What is the date today?",
+      "input": "What is the date today?",
+      "file": "shared/answer-audio/adam-dates-word-fixes-20261115/what-is-the-date-today.mp3",
+      "source": "ElevenLabs_2026-11-15T12_24_17_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": {
+        "transcript": "What is the date today?",
+        "durationSeconds": 2.038,
+        "peak": 0.834
+      }
+    },
+    {
+      "text": "It is May 1st.",
+      "input": "It is May 1st.",
+      "file": "shared/answer-audio/adam-dates-word-fixes-20261115/it-is-may-1st.mp3",
+      "source": "ElevenLabs_2026-11-15T12_24_21_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": {
+        "transcript": "It is May 1st.",
+        "durationSeconds": 1.802,
+        "peak": 0.807
+      }
+    },
+    {
+      "text": "When is your birthday?",
+      "input": "When is your birthday?",
+      "file": "shared/answer-audio/adam-dates-word-fixes-20261115/when-is-your-birthday.mp3",
+      "source": "ElevenLabs_2026-11-15T12_24_24_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": {
+        "transcript": "When is your birthday?",
+        "durationSeconds": 1.802,
+        "peak": 0.836
+      }
+    },
+    {
+      "text": "It is on August 15th.",
+      "input": "It is on August 15th.",
+      "file": "shared/answer-audio/adam-dates-word-fixes-20261115/it-is-on-august-15th.mp3",
+      "source": "ElevenLabs_2026-11-15T12_24_28_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": {
+        "transcript": "It is on August 15th.",
+        "durationSeconds": 2.273,
+        "peak": 0.896
+      }
+    },
+    {
+      "text": "It is Monday",
+      "input": "It is Monday",
+      "file": "shared/answer-audio/adam-dates-word-fixes-20261115/it-is-monday.mp3",
+      "source": "ElevenLabs_2026-11-15T12_24_32_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": {
+        "transcript": "It is Monday.",
+        "durationSeconds": 1.75,
+        "peak": 0.781
+      }
+    },
+    {
+      "text": "It is Tuesday",
+      "input": "It is Tuesday",
+      "file": "shared/answer-audio/adam-dates-word-fixes-20261115/it-is-tuesday.mp3",
+      "source": "ElevenLabs_2026-11-15T12_24_36_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": {
+        "transcript": "It is Tuesday.",
+        "durationSeconds": 1.933,
+        "peak": 0.848
+      }
+    },
+    {
+      "text": "It is Wednesday",
+      "input": "It is Wednesday",
+      "file": "shared/answer-audio/adam-dates-word-fixes-20261115/it-is-wednesday.mp3",
+      "source": "ElevenLabs_2026-11-15T12_24_39_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": {
+        "transcript": "It is Wednesday.",
+        "durationSeconds": 1.802,
+        "peak": 0.862
+      }
+    },
+    {
+      "text": "It is Thursday",
+      "input": "It is Thursday",
+      "file": "shared/answer-audio/adam-dates-word-fixes-20261115/it-is-thursday.mp3",
+      "source": "ElevenLabs_2026-11-15T12_24_43_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": {
+        "transcript": "It is Thursday.",
+        "durationSeconds": 1.907,
+        "peak": 0.838
+      }
+    },
+    {
+      "text": "It is Saturday",
+      "input": "It is Saturday",
+      "file": "shared/answer-audio/adam-dates-word-fixes-20261115/it-is-saturday.mp3",
+      "source": "ElevenLabs_2026-11-15T12_24_46_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": {
+        "transcript": "It is Saturday.",
+        "durationSeconds": 1.985,
+        "peak": 0.833
+      }
+    },
+    {
+      "text": "It is Sunday",
+      "input": "It is Sunday",
+      "file": "shared/answer-audio/adam-dates-word-fixes-20261115/it-is-sunday.mp3",
+      "source": "ElevenLabs_2026-11-15T12_24_50_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": {
+        "transcript": "It is Sunday.",
+        "durationSeconds": 1.802,
+        "peak": 0.768
+      }
+    },
+    {
+      "text": "Kite",
+      "input": "Kite",
+      "file": "shared/answer-audio/adam-dates-word-fixes-20261115/kite.mp3",
+      "source": "ElevenLabs_2026-11-15T12_27_33_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": {
+        "transcript": "Kite.",
+        "durationSeconds": 0.862,
+        "peak": 0.923
+      }
+    },
+    {
+      "text": "It is January 1st",
+      "input": "It is January 1st",
+      "file": "shared/answer-audio/adam-dates-word-fixes-20261115/it-is-january-1st.mp3",
+      "source": "ElevenLabs_2026-11-15T12_26_26_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": {
+        "transcript": "It is January 1st.",
+        "durationSeconds": 2.116,
+        "peak": 0.856
+      }
+    },
+    {
+      "text": "It is February 14th",
+      "input": "It is February 14th",
+      "file": "shared/answer-audio/adam-dates-word-fixes-20261115/it-is-february-14th.mp3",
+      "source": "ElevenLabs_2026-11-15T12_26_30_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": {
+        "transcript": "It is February 14th.",
+        "durationSeconds": 2.403,
+        "peak": 0.867
+      }
+    },
+    {
+      "text": "It is March 8th",
+      "input": "It is March 8th",
+      "file": "shared/answer-audio/adam-dates-word-fixes-20261115/it-is-march-8th.mp3",
+      "source": "ElevenLabs_2026-11-15T12_26_35_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": {
+        "transcript": "It is March 8th.",
+        "durationSeconds": 2.22,
+        "peak": 0.844
+      }
+    },
+    {
+      "text": "It is April 30th",
+      "input": "It is April 30th",
+      "file": "shared/answer-audio/adam-dates-word-fixes-20261115/it-is-april-30th.mp3",
+      "source": "ElevenLabs_2026-11-15T12_26_40_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": {
+        "transcript": "It is April 30th.",
+        "durationSeconds": 2.273,
+        "peak": 0.88
+      }
+    },
+    {
+      "text": "It is June 1st",
+      "input": "It is June 1st",
+      "file": "shared/answer-audio/adam-dates-word-fixes-20261115/it-is-june-1st.mp3",
+      "source": "ElevenLabs_2026-11-15T12_26_44_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": {
+        "transcript": "It is June 1st.",
+        "durationSeconds": 2.09,
+        "peak": 0.861
+      }
+    },
+    {
+      "text": "It is July 4th",
+      "input": "It is July 4th",
+      "file": "shared/answer-audio/adam-dates-word-fixes-20261115/it-is-july-4th.mp3",
+      "source": "ElevenLabs_2026-11-15T12_26_49_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": {
+        "transcript": "It is July 4th.",
+        "durationSeconds": 2.09,
+        "peak": 0.809
+      }
+    },
+    {
+      "text": "It is August 15th",
+      "input": "It is August 15th",
+      "file": "shared/answer-audio/adam-dates-word-fixes-20261115/it-is-august-15th.mp3",
+      "source": "ElevenLabs_2026-11-15T12_26_55_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": {
+        "transcript": "It is August 15th.",
+        "durationSeconds": 2.22,
+        "peak": 0.827
+      }
+    },
+    {
+      "text": "It is September 2nd",
+      "input": "It is September 2nd",
+      "file": "shared/answer-audio/adam-dates-word-fixes-20261115/it-is-september-2nd.mp3",
+      "source": "ElevenLabs_2026-11-15T12_27_00_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": {
+        "transcript": "It is September 2nd.",
+        "durationSeconds": 2.22,
+        "peak": 0.77
+      }
+    },
+    {
+      "text": "It is October 20th",
+      "input": "It is October 20th",
+      "file": "shared/answer-audio/adam-dates-word-fixes-20261115/it-is-october-20th.mp3",
+      "source": "ElevenLabs_2026-11-15T12_27_04_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": {
+        "transcript": "It is October 20th.",
+        "durationSeconds": 2.09,
+        "peak": 0.861
+      }
+    },
+    {
+      "text": "It is November 20th",
+      "input": "It is November 20th",
+      "file": "shared/answer-audio/adam-dates-word-fixes-20261115/it-is-november-20th.mp3",
+      "source": "ElevenLabs_2026-11-15T12_27_09_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": {
+        "transcript": "It is November 20th.",
+        "durationSeconds": 2.403,
+        "peak": 0.855
+      }
+    },
+    {
+      "text": "It is December 25th",
+      "input": "It is December 25th",
+      "file": "shared/answer-audio/adam-dates-word-fixes-20261115/it-is-december-25th.mp3",
+      "source": "ElevenLabs_2026-11-15T12_27_13_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": {
+        "transcript": "It is December 25th.",
+        "durationSeconds": 2.351,
+        "peak": 0.77
+      }
+    },
+    {
+      "text": "It is January 2nd",
+      "input": "It is January 2nd",
+      "file": "shared/answer-audio/adam-dates-word-fixes-20261115/it-is-january-2nd.mp3",
+      "source": "ElevenLabs_2026-11-15T12_27_17_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": {
+        "transcript": "It is January 2nd.",
+        "durationSeconds": 2.273,
+        "peak": 0.868
+      }
+    },
+    {
+      "text": "It is February 3rd",
+      "input": "It is February 3rd",
+      "file": "shared/answer-audio/adam-dates-word-fixes-20261115/it-is-february-3rd.mp3",
+      "source": "ElevenLabs_2026-11-15T12_27_36_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": {
+        "transcript": "It is February 3rd.",
+        "durationSeconds": 2.534,
+        "peak": 0.882
+      }
+    },
+    {
+      "text": "It is March 4th",
+      "input": "It is March 4th",
+      "file": "shared/answer-audio/adam-dates-word-fixes-20261115/it-is-march-4th.mp3",
+      "source": "ElevenLabs_2026-11-15T12_27_40_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": {
+        "transcript": "It is March 4th.",
+        "durationSeconds": 1.75,
+        "peak": 0.872
+      }
+    },
+    {
+      "text": "It is April 5th",
+      "input": "It is April 5th",
+      "file": "shared/answer-audio/adam-dates-word-fixes-20261115/it-is-april-5th.mp3",
+      "source": "ElevenLabs_2026-11-15T12_27_44_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": {
+        "transcript": "It is April 5th.",
+        "durationSeconds": 2.273,
+        "peak": 0.887
+      }
+    },
+    {
+      "text": "It is May 10th",
+      "input": "It is May 10th",
+      "file": "shared/answer-audio/adam-dates-word-fixes-20261115/it-is-may-10th.mp3",
+      "source": "ElevenLabs_2026-11-15T12_27_47_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": {
+        "transcript": "It is May 10th.",
+        "durationSeconds": 1.75,
+        "peak": 0.868
+      }
+    },
+    {
+      "text": "It is July 21st",
+      "input": "It is July 21st",
+      "file": "shared/answer-audio/adam-dates-word-fixes-20261115/it-is-july-21st.mp3",
+      "source": "ElevenLabs_2026-11-15T12_27_55_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": {
+        "transcript": "It is July 21st.",
+        "durationSeconds": 2.638,
+        "peak": 0.907
+      }
+    },
+    {
+      "text": "It is August 22nd",
+      "input": "It is August 22nd",
+      "file": "shared/answer-audio/adam-dates-word-fixes-20261115/it-is-august-22nd.mp3",
+      "source": "ElevenLabs_2026-11-15T12_27_58_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": {
+        "transcript": "It is August 22nd.",
+        "durationSeconds": 2.351,
+        "peak": 0.788
+      }
+    },
+    {
+      "text": "It is September 23rd",
+      "input": "It is September 23rd",
+      "file": "shared/answer-audio/adam-dates-word-fixes-20261115/it-is-september-23rd.mp3",
+      "source": "ElevenLabs_2026-11-15T12_28_02_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": {
+        "transcript": "It is September 23rd.",
+        "durationSeconds": 2.821,
+        "peak": 0.881
+      }
+    },
+    {
+      "text": "It is November 11th",
+      "input": "It is November 11th",
+      "file": "shared/answer-audio/adam-dates-word-fixes-20261115/it-is-november-11th.mp3",
+      "source": "ElevenLabs_2026-11-15T12_28_09_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": {
+        "transcript": "It is November 11th.",
+        "durationSeconds": 1.933,
+        "peak": 0.848
+      }
+    },
+    {
+      "text": "It is December 31st",
+      "input": "It is December 31st",
+      "file": "shared/answer-audio/adam-dates-word-fixes-20261115/it-is-december-31st.mp3",
+      "source": "ElevenLabs_2026-11-15T12_28_12_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": {
+        "transcript": "It is December 31st.",
+        "durationSeconds": 2.691,
+        "peak": 0.808
+      }
+    },
+    {
+      "text": "It is January 5th",
+      "input": "It is January 5th",
+      "file": "shared/answer-audio/adam-dates-word-fixes-20261115/it-is-january-5th.mp3",
+      "source": "ElevenLabs_2026-11-15T12_28_33_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": {
+        "transcript": "It is January 5th.",
+        "durationSeconds": 2.09,
+        "peak": 0.823
+      }
+    },
+    {
+      "text": "It is February 10th",
+      "input": "It is February 10th",
+      "file": "shared/answer-audio/adam-dates-word-fixes-20261115/it-is-february-10th.mp3",
+      "source": "ElevenLabs_2026-11-15T12_28_36_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": {
+        "transcript": "It is February 10th.",
+        "durationSeconds": 2.116,
+        "peak": 0.851
+      }
+    },
+    {
+      "text": "It is March 15th",
+      "input": "It is March 15th",
+      "file": "shared/answer-audio/adam-dates-word-fixes-20261115/it-is-march-15th.mp3",
+      "source": "ElevenLabs_2026-11-15T12_28_40_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": {
+        "transcript": "It is March 15th.",
+        "durationSeconds": 2.22,
+        "peak": 0.838
+      }
+    },
+    {
+      "text": "It is April 18th",
+      "input": "It is April 18th",
+      "file": "shared/answer-audio/adam-dates-word-fixes-20261115/it-is-april-18th.mp3",
+      "source": "ElevenLabs_2026-11-15T12_28_43_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": {
+        "transcript": "It is April 18th.",
+        "durationSeconds": 2.09,
+        "peak": 0.852
+      }
+    },
+    {
+      "text": "It is May 19th",
+      "input": "It is May 19th",
+      "file": "shared/answer-audio/adam-dates-word-fixes-20261115/it-is-may-19th.mp3",
+      "source": "ElevenLabs_2026-11-15T12_28_47_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": {
+        "transcript": "It is May 19th.",
+        "durationSeconds": 1.907,
+        "peak": 0.873
+      }
+    },
+    {
+      "text": "It is June 20th",
+      "input": "It is June 20th",
+      "file": "shared/answer-audio/adam-dates-word-fixes-20261115/it-is-june-20th.mp3",
+      "source": "ElevenLabs_2026-11-15T12_28_50_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": {
+        "transcript": "It is June 20th.",
+        "durationSeconds": 2.273,
+        "peak": 0.857
+      }
+    },
+    {
+      "text": "It is July 27th",
+      "input": "It is July 27th",
+      "file": "shared/answer-audio/adam-dates-word-fixes-20261115/it-is-july-27th.mp3",
+      "source": "ElevenLabs_2026-11-15T12_28_54_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": {
+        "transcript": "It is July 27th.",
+        "durationSeconds": 2.821,
+        "peak": 0.854
+      }
+    },
+    {
+      "text": "It is August 8th",
+      "input": "It is August 8th",
+      "file": "shared/answer-audio/adam-dates-word-fixes-20261115/it-is-august-8th.mp3",
+      "source": "ElevenLabs_2026-11-15T12_28_58_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": {
+        "transcript": "It is August 8th.",
+        "durationSeconds": 1.907,
+        "peak": 0.767
+      }
+    },
+    {
+      "text": "It is September 9th",
+      "input": "It is September 9th",
+      "file": "shared/answer-audio/adam-dates-word-fixes-20261115/it-is-september-9th.mp3",
+      "source": "ElevenLabs_2026-11-15T12_29_01_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": {
+        "transcript": "It is September 9th.",
+        "durationSeconds": 2.116,
+        "peak": 0.834
+      }
+    },
+    {
+      "text": "It is October 10th",
+      "input": "It is October 10th",
+      "file": "shared/answer-audio/adam-dates-word-fixes-20261115/it-is-october-10th.mp3",
+      "source": "ElevenLabs_2026-11-15T12_29_05_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": {
+        "transcript": "It is October 10th.",
+        "durationSeconds": 2.09,
+        "peak": 0.84
+      }
+    },
+    {
+      "text": "It is November 15th",
+      "input": "It is November 15th",
+      "file": "shared/answer-audio/adam-dates-word-fixes-20261115/it-is-november-15th.mp3",
+      "source": "ElevenLabs_2026-11-15T12_29_08_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": {
+        "transcript": "It is November 15th.",
+        "durationSeconds": 2.273,
+        "peak": 0.959
+      }
+    },
+    {
+      "text": "It is December 24th",
+      "input": "It is December 24th",
+      "file": "shared/answer-audio/adam-dates-word-fixes-20261115/it-is-december-24th.mp3",
+      "source": "ElevenLabs_2026-11-15T12_29_14_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": {
+        "transcript": "It is December 24th.",
+        "durationSeconds": 2.168,
+        "peak": 0.887
+      }
+    },
+    {
+      "text": "It is June 12th",
+      "input": "It is June twelfth.",
+      "file": "shared/answer-audio/adam-dates-word-fixes-20261115/it-is-june-12th.mp3",
+      "source": "ElevenLabs_2026-11-15T12_30_51_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": {
+        "transcript": "It is June 12th.",
+        "durationSeconds": 1.933,
+        "peak": 0.829
+      }
+    },
+    {
+      "text": "It is October 31st",
+      "input": "It is October thirty-first.",
+      "file": "shared/answer-audio/adam-dates-word-fixes-20261115/it-is-october-31st.mp3",
+      "source": "ElevenLabs_2026-11-15T12_30_54_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "verification": {
+        "transcript": "It is October 31st.",
+        "durationSeconds": 2.273,
+        "peak": 0.763
+      }
+    }
+  ]
+}

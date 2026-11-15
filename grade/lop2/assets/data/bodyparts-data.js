@@ -978,6 +978,7 @@ window.bodyPartsLesson.wordRecordings = Object.fromEntries(
   ])
 );
 Object.assign(window.bodyPartsLesson.wordRecordings, {
+  knee: 'shared/answer-audio/adam-dates-word-fixes-20261115/knee.mp3',
   ankle: 'shared/answer-audio/bodyparts-adam-20261114/ankle-v2.mp3',
   heel: 'shared/answer-audio/bodyparts-adam-20261114/heel-v2.mp3'
 });
