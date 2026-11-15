@@ -1,31 +1,12 @@
 /* Scoped to the active tablet game; desktop, phones and lesson lists keep their layout. */
 .tg-backdrop{position:fixed;inset:0;z-index:100100;background:#fffaf0}
 .tg-bar{position:fixed;top:var(--tg-top,0px);left:0;right:0;z-index:100103;display:flex!important;align-items:center;gap:14px;width:100%!important;max-width:none!important;box-sizing:border-box;height:56px;padding:6px max(16px,env(safe-area-inset-left));margin:0!important;background:#f3ecd9;border-bottom:1px solid #cfbea0;font:800 16px 'Danh Nunito',Nunito,sans-serif;color:#34584c}
-.tg-bar button,.tg-keyboard button{font:800 18px 'Danh Nunito',Nunito,sans-serif;min-height:44px;border:1px solid #bfae8b;border-radius:10px;background:#fffdf6;color:#34584c;padding:5px 12px;touch-action:manipulation;cursor:pointer}
-.tg-bar .tg-title{flex:1;text-align:center}.tg-bar [hidden],.tg-keyboard[hidden]{display:none!important}
+.tg-bar button{font:800 18px 'Danh Nunito',Nunito,sans-serif;min-height:44px;border:1px solid #bfae8b;border-radius:10px;background:#fffdf6;color:#34584c;padding:5px 12px;touch-action:manipulation;cursor:pointer}
+.tg-bar .tg-title{flex:1;text-align:center}.tg-bar [hidden]{display:none!important}
 body.tg-playing .tg-panel{position:fixed!important;z-index:100102;top:calc(var(--tg-top,0px) + 56px)!important;left:0!important;right:0!important;bottom:auto!important;width:100%!important;max-width:none!important;height:calc(var(--tg-height,100dvh) - 56px)!important;max-height:none!important;margin:0!important;padding:12px 24px!important;border:0!important;border-radius:0!important;box-shadow:none!important;background:#fffaf0!important;overflow:hidden!important;overscroll-behavior:none;animation:none!important;transform:none!important;box-sizing:border-box;touch-action:pinch-zoom}
-body.tg-typing .tg-panel{height:calc(var(--tg-height,100dvh) - 56px - var(--tg-keyboard-size,224px) - env(safe-area-inset-bottom,0px))!important}
 body.tg-playing .tg-panel.tg-reading{overflow-y:auto!important;touch-action:pan-y pinch-zoom}
 body.tg-playing .tg-panel.tg-reading :is(.item-display-box,#spelling-preview){max-height:none!important;overflow:visible}
-.tg-keyboard{position:fixed;z-index:100104;left:0;right:0;top:calc(var(--tg-top,0px) + var(--tg-height,100dvh) - var(--tg-keyboard-size,224px) - env(safe-area-inset-bottom,0px));height:calc(var(--tg-keyboard-size,224px) + env(safe-area-inset-bottom,0px));box-sizing:border-box;padding:7px max(16px,env(safe-area-inset-left)) calc(7px + env(safe-area-inset-bottom,0px));background:#e8e2d3;border-top:1px solid #bfae8b;display:flex;flex-direction:column;gap:6px;touch-action:manipulation}
-.tg-key-row{display:flex;justify-content:center;gap:7px;flex:1;min-height:44px;max-width:1000px;width:100%;margin:auto}
-.tg-key-row button{flex:1;min-width:0;max-width:86px;padding:4px;font-size:22px;box-shadow:0 2px 0 #c4b79b}
-.tg-key-actions button{font-size:16px;max-width:none}.tg-key-actions [data-action=space]{flex:4}.tg-key-actions [data-action=submit]{flex:2;background:#377d65;color:white;border-color:#28654e}.tg-keyboard button:disabled{opacity:.5}.tg-keyboard button:active{background:#dbe9d4}.tg-keyboard button:focus-visible,.tg-bar button:focus-visible{outline:3px solid #176d8a;outline-offset:1px}
-/* English keyboard layout; its height follows the available tablet viewport. */
-.tg-keyboard{padding-left:max(10px,env(safe-area-inset-left));padding-right:max(10px,env(safe-area-inset-right));background:rgba(211,215,221,.97);border-top:1px solid #b9bec6;color:#181a1f}
-.tg-key-row{max-width:1200px;gap:7px;align-items:stretch}
-.tg-keyboard button{position:relative;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;font-weight:400;color:#111318;background:#fff;border:0;border-radius:7px;box-shadow:0 1px 0 #8d949e;line-height:1.1;max-width:none;flex:1;padding:4px 6px;font-size:24px;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
-.tg-key-primary{display:block;line-height:1.1}.tg-key-alt{position:absolute;top:3px;right:7px;font-size:11px;font-weight:400;color:#777f88;line-height:1}.tg-key-alt:empty{display:none}
-.tg-keyboard .tg-key-special{background:#b8bec8;font-size:22px}
-.tg-keyboard [data-action=delete]{flex:1.5;font-size:27px}
-.tg-keyboard [data-action=shift]{flex:1.25;font-size:29px}
-.tg-keyboard [data-action=shift][aria-pressed=true]{background:#fff;color:#111;box-shadow:inset 0 -3px 0 #454c55,0 1px 0 #8d949e}
-.tg-keyboard [data-action=submit]{flex:2;display:flex;align-items:center;justify-content:space-between;gap:5px;background:#007aff;color:white;font-size:17px;padding-inline:12px}
-.tg-return-symbol{font-size:24px}.tg-key-spacer{flex:.5;pointer-events:none}
-.tg-key-actions [data-action=symbols],.tg-key-actions [data-action=hide]{flex:1.5;font-size:18px}
-.tg-key-actions [data-action=space]{flex:7;font-size:17px;background:#fff}
-.tg-keyboard button:active{background:#e9edf2;box-shadow:0 1px 0 #8d949e}
-.tg-keyboard [data-action=submit]:active{background:#0063d1}
+.tg-bar button:focus-visible{outline:3px solid #176d8a;outline-offset:1px}
 body.tg-playing .tg-panel :is(.learning-panel,.learning-stage,.letter-ladder,.g6-stage,.gg-question-card,.task){padding:10px!important;margin:0 auto!important;max-width:980px;width:100%;box-sizing:border-box;box-shadow:none!important}
 body.tg-playing .tg-panel :is(h2,h3){font-size:24px!important;line-height:1.3!important;margin:4px 0 8px!important}
 body.tg-playing .tg-panel p{margin-top:5px;margin-bottom:7px;line-height:1.4}
@@ -68,15 +49,12 @@ body.tg-playing .tg-panel .g2-translation-prompt::before{margin-bottom:4px;font-
 /* Measure the actual chrome instead of assuming a single 56px control row. */
 body.tg-playing .tg-bar{height:auto;min-height:56px;flex-wrap:wrap;gap:6px 10px;padding-top:max(6px,env(safe-area-inset-top));padding-right:max(12px,env(safe-area-inset-right));padding-left:max(12px,env(safe-area-inset-left));padding-bottom:6px}
 .tg-bar>*{min-width:0;max-width:100%;box-sizing:border-box}
-body.tg-playing .tg-panel{top:calc(var(--tg-top,0px) + var(--tg-bar-height,56px))!important;height:max(0px,calc(var(--tg-height,100dvh) - var(--tg-bar-height,56px) - var(--tg-keyboard-height,0px)))!important;min-height:0!important;padding-left:max(12px,env(safe-area-inset-left))!important;padding-right:max(12px,env(safe-area-inset-right))!important;padding-bottom:max(12px,env(safe-area-inset-bottom))!important}
+body.tg-playing .tg-panel{top:calc(var(--tg-top,0px) + var(--tg-bar-height,56px))!important;height:max(0px,calc(var(--tg-height,100dvh) - var(--tg-bar-height,56px)))!important;min-height:0!important;padding-left:max(12px,env(safe-area-inset-left))!important;padding-right:max(12px,env(safe-area-inset-right))!important;padding-bottom:max(12px,env(safe-area-inset-bottom))!important}
 body.tg-playing .tg-panel .ll-slot{width:44px;min-width:44px;flex-shrink:0}
 body.tg-playing .tg-panel .ll-prompt{min-width:0}
 body.tg-playing .tg-panel .ll-meaning{min-width:0;overflow-wrap:anywhere}
 @media(max-width:900px){.tg-bar .tg-title{display:none}.tg-bar .tg-game-picker{flex:1;max-width:170px}.tg-bar button{font-size:16px;padding-inline:9px}}
 @media(max-width:599px){
- .tg-keyboard{padding-inline:max(4px,env(safe-area-inset-left));padding-right:max(4px,env(safe-area-inset-right));gap:5px}
- .tg-key-row{gap:4px}.tg-keyboard button{padding-inline:2px;font-size:20px}.tg-key-alt{right:3px;font-size:9px}
- .tg-keyboard [data-action=submit]{font-size:13px;padding-inline:4px}.tg-return-symbol{display:none}
  body.tg-playing .tg-panel :is(.learning-panel,.learning-stage,.letter-ladder){padding:8px!important}
  body.tg-playing .tg-panel .spelling-input-group input{min-width:0;flex-basis:100%}
 }
@@ -94,21 +72,17 @@ body.tg-roomy .tg-panel .ll-tile{font-size:calc(27px * var(--tg-scale))}
 body.tg-roomy .tg-panel :is(.ll-slots,.ll-bank){margin:calc(12px * var(--tg-scale)) 0!important;gap:calc(10px * var(--tg-scale))}
 body.tg-roomy .tg-panel :is(.ll-actions,.learning-controls,.practice-actions){gap:calc(10px * var(--tg-scale));margin:calc(10px * var(--tg-scale)) 0!important}
 body.tg-roomy .tg-panel :is(.ll-head,.ll-input-label,.ll-status,.learning-feedback){font-size:calc(17px * var(--tg-scale))}
-body.tg-roomy .tg-keyboard button{font-size:clamp(24px,2.5vw,31px)}
-body.tg-roomy .tg-keyboard :is([data-action=submit],[data-action=space],[data-action=symbols],[data-action=hide]){font-size:20px}
 body.tg-roomy .tg-panel#game-count{padding-top:8px!important;padding-bottom:8px!important}
 body.tg-roomy .tg-panel .g2-practice-hint{margin:3px 0;padding:4px 8px}
-body.tg-roomy .tg-word-input #stage{display:grid;grid-template-columns:minmax(100px,150px) minmax(0,1fr);column-gap:20px;align-items:center}
-body.tg-roomy .tg-word-input #stage>*{grid-column:1 / -1}
-body.tg-roomy .tg-word-input #stage>h2{grid-column:2;grid-row:1;text-align:left}
-body.tg-roomy .tg-word-input #stage>.word-image{grid-column:1;grid-row:1}
+body.tg-roomy #stage:has(#word-answer){display:grid;grid-template-columns:minmax(100px,150px) minmax(0,1fr);column-gap:20px;align-items:center}
+body.tg-roomy #stage:has(#word-answer)>*{grid-column:1 / -1}
+body.tg-roomy #stage:has(#word-answer)>h2{grid-column:2;grid-row:1;text-align:left}
+body.tg-roomy #stage:has(#word-answer)>.word-image{grid-column:1;grid-row:1}
 /* Balanced entry targets: readable text with more room around the task. */
 body.tg-roomy .tg-panel :is(input:not([type=checkbox]):not([type=radio]),textarea){height:clamp(66px,calc(60px * var(--tg-scale)),90px);min-height:clamp(66px,calc(60px * var(--tg-scale)),90px);font-size:clamp(27px,calc(24px * var(--tg-scale)),36px);font-weight:800;line-height:1.3;padding:10px 16px}
 body.tg-roomy .tg-panel :is(.ll-slot,.ll-tile){min-width:clamp(56px,calc(48px * var(--tg-scale)),76px);width:clamp(56px,calc(48px * var(--tg-scale)),76px)}
 body.tg-roomy .tg-panel .ll-slot{height:clamp(60px,calc(56px * var(--tg-scale)),84px)!important;min-height:clamp(60px,calc(56px * var(--tg-scale)),84px)!important}
 body.tg-roomy .tg-panel :is(.ll-fixed,.ll-slot){font-size:clamp(34px,calc(31px * var(--tg-scale)),47px)!important}
-body.tg-roomy .tg-keyboard [data-action=submit]{flex:2.8;font-size:clamp(21px,2.3vw,26px);font-weight:600;padding-inline:16px;border-radius:10px}
-body.tg-roomy .tg-keyboard .tg-return-symbol{font-size:30px}
 body.tg-roomy .tg-panel #spelling-stage{display:grid;grid-template-columns:minmax(100px,150px) minmax(0,1fr);gap:6px 18px;align-items:center}
 body.tg-roomy .tg-panel #spelling-stage>*{grid-column:1 / -1}
 body.tg-roomy .tg-panel #spelling-stage>.g6-card-position{grid-column:1;grid-row:1}
@@ -120,10 +94,6 @@ body.tg-roomy .tg-panel #sentence-stage>.g2-practice-count{grid-column:1 / -1}
 body.tg-roomy .tg-panel #sentence-stage>.g2-practice-image{grid-column:1;grid-row:2 / span 2}
 body.tg-roomy .tg-panel #sentence-stage>.g2-practice-meaning{grid-column:2;grid-row:2}
 body.tg-roomy .tg-panel #sentence-stage>.g2-practice-hint{grid-column:2;grid-row:3}
-body.tg-roomy .tg-word-input #stage>form{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px 12px;align-items:stretch}
-body.tg-roomy .tg-word-input #stage>form>label{grid-column:1 / -1}
-body.tg-roomy .tg-word-input #stage>form>input{grid-column:1;min-width:0}
-body.tg-roomy .tg-word-input #stage>form>button{grid-column:2;font-size:22px;padding-inline:16px}
 body.tg-roomy .tg-panel :is(.practice-actions,.help-actions){display:inline-flex!important;vertical-align:top;max-width:100%}
 body.tg-playing .tg-panel .timer-message:empty{display:none}
 /* Paper navigation and a large, touch-friendly game chooser. */
@@ -148,7 +118,7 @@ body.tg-roomy .tg-panel :is(.question-label,#instruction,#cue){margin:3px 0}
 @media(max-width:900px){.tg-nav-link{width:50px;min-height:50px}.tg-nav-text{font-size:11px}.tg-nav-links{gap:4px}.tg-bar .tg-back{padding-inline:9px;font-size:15px}body.tg-playing .tg-bar .tg-game-picker{min-width:190px;max-width:300px}.tg-picker-copy strong{font-size:21px}}
 @media(max-width:599px){body.tg-playing .tg-bar{gap:6px;padding-inline:8px}.tg-nav-link{width:44px;min-height:44px}.tg-nav-text{display:none}.tg-nav-icon{font-size:21px}.tg-bar .tg-back{min-height:44px;font-size:14px;padding-inline:7px}body.tg-playing .tg-bar .tg-game-picker{min-width:170px;max-width:none;min-height:52px}.tg-picker-copy strong{font-size:19px}.tg-picker-icon{font-size:25px}.tg-game-dialog{padding:16px}.tg-game-dialog h2{font-size:23px}.tg-game-grid{grid-template-columns:1fr;gap:12px}.tg-game-card{min-height:104px;padding:20px 16px}.tg-game-copy strong{font-size:22px}}
 
-/* Keep the complete task visible on a 9.7-inch iPad, including browser chrome. */
+/* Compact game controls on 11-inch iPads. */
 body.tg-compact .tg-panel{padding-top:8px!important;padding-bottom:8px!important}
 body.tg-compact .tg-panel :is(.learning-panel,.learning-stage,.letter-ladder,.g6-stage,.gg-question-card,.task){max-width:940px;padding:8px 10px!important}
 body.tg-compact .tg-panel :is(h2,h3){font-size:24px!important;line-height:1.3!important;margin:4px 0 6px!important}
@@ -171,11 +141,6 @@ body.tg-compact .tg-panel .play-heading{margin:0 0 6px;gap:8px}
 body.tg-compact .tg-panel .g2-translation-prompt{font-size:24px!important;padding:6px 10px!important}
 body.tg-compact .tg-panel .g2-practice-hint{font-size:16px;margin:3px 0;padding:3px 6px}
 body.tg-compact .tg-panel :is(#spelling-stage,#sentence-stage){grid-template-columns:96px minmax(0,1fr);gap:4px 12px}
-body.tg-compact .tg-word-input #stage>form>button{font-size:18px;padding-inline:12px}
-body.tg-compact .tg-keyboard button{font-size:22px}
-body.tg-compact .tg-keyboard :is([data-action=space],[data-action=symbols],[data-action=hide]){font-size:17px}
-body.tg-compact .tg-keyboard [data-action=submit]{flex:2.4;font-size:20px;padding-inline:12px}
-body.tg-compact .tg-keyboard .tg-return-symbol{font-size:26px}
 body.tg-compact .tg-bar{min-height:56px;padding-top:max(4px,env(safe-area-inset-top));padding-bottom:4px;gap:6px}
 body.tg-compact .tg-bar .tg-back{min-height:44px;font-size:15px;padding:6px 10px}
 body.tg-compact .tg-nav-link{min-height:46px;width:56px;font-size:12px}
@@ -183,17 +148,14 @@ body.tg-compact .tg-nav-icon{font-size:20px}
 body.tg-compact .tg-bar .tg-game-picker{min-height:48px;max-width:320px;gap:8px;padding:5px 10px}
 body.tg-compact .tg-picker-copy strong{font-size:18px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 body.tg-compact .tg-picker-icon{font-size:24px}
-/* Long review tasks scroll naturally inside the game, above the docked keyboard. */
+/* Long tasks scroll within the visual viewport. */
 body.tg-playing .tg-panel{overflow-y:auto!important;overflow-x:hidden!important;touch-action:pan-y pinch-zoom!important;overscroll-behavior-y:contain;-webkit-overflow-scrolling:touch;scroll-padding-block:12px}
 body.tg-playing .tg-panel :is(.item-display-box,#spelling-preview,#count-items-container,.learning-card){max-height:none!important;overflow:visible!important}
 body.tg-playing .tg-panel :is(.learning-panel,.learning-stage,.letter-ladder,.g6-stage,.gg-question-card,.task){min-width:0;overflow-wrap:anywhere}
 
 /* A taller Return row and a small Backspace target reduce accidental deletion. */
-.tg-keyboard .tg-key-row-2{flex:1.45}
-.tg-keyboard [data-action=delete]{flex:.8;min-width:44px;max-width:60px;height:44px;min-height:44px;align-self:center;font-size:23px;margin-inline:4px}
-body.tg-roomy .tg-keyboard [data-action=submit]{min-height:64px}
 
-/* A measured reading area for 13-inch iPads; avoid stretching controls to the screen. */
+/* Larger game controls on the 9.7-inch and 13-inch iPad layouts. */
 body.tg-large .tg-panel{padding-top:20px!important;padding-bottom:20px!important}
 body.tg-large .tg-panel :is(.learning-panel,.learning-stage,.letter-ladder,.g6-stage,.gg-question-card,.task){max-width:1040px;padding:16px 20px!important;margin-inline:auto!important}
 body.tg-large .tg-panel :is(h2,h3){font-size:28px!important;line-height:1.35!important}
@@ -210,10 +172,6 @@ body.tg-large .tg-panel :is(.ll-head,.ll-input-label,.ll-status,.learning-feedba
 body.tg-large .tg-panel #quiz-stage{max-width:1040px!important}
 body.tg-large .tg-panel #choices{max-width:960px}
 body.tg-large .tg-panel .g2-translation-prompt{font-size:28px!important}
-body.tg-large .tg-keyboard button{font-size:26px}
-body.tg-large .tg-keyboard [data-action=submit]{font-size:23px;flex:2.8}
-body.tg-large .tg-keyboard :is([data-action=space],[data-action=symbols],[data-action=hide]){font-size:18px}
-body.tg-large .tg-keyboard [data-action=delete]{font-size:23px}
 body.tg-large .tg-panel .ll-announcement{position:static!important;width:auto!important;height:auto!important;padding:0!important;margin:5px 0!important;overflow:visible!important;clip-path:none!important;white-space:normal!important;font-size:18px;color:#28654d}
 @media(orientation:portrait){body.tg-large .tg-panel .ll-prompt .word-picture{width:136px!important;height:136px!important}}
 
@@ -233,9 +191,6 @@ body.tg-playing .tg-nav-menu .tg-nav-link{width:100%;min-height:44px;flex-direct
 body.tg-playing .tg-tools{order:3}
 @media(max-width:599px){body.tg-playing .tg-back-text{display:none}body.tg-playing .tg-bar .tg-back{width:44px;justify-content:center;padding:6px}}
 /* Every keyboard row has the same share of the dock, including Return and Space. */
-body.tg-playing .tg-keyboard .tg-key-row{flex:1 1 0;min-height:44px}
-body.tg-playing .tg-keyboard [data-action=submit]{min-height:44px}
-body.tg-playing .tg-keyboard [data-action=delete]{height:auto;min-height:44px;align-self:stretch;max-width:60px}
 /* The renderer's illustration node is moved, never cloned or separated from an answer option. */
 body.gl-tablet .gl-picture-stage[data-gl-picture]{gap:0!important;min-width:0}
 body.gl-tablet .gl-picture-stage[data-gl-picture]>:not(.gl-task-picture){min-width:0;grid-row:auto!important}
@@ -277,12 +232,45 @@ body.gl-tablet .gl-picture-stage[data-gl-picture] :is(.ll-prompt,#sentence-stage
 
 body.tg-playing .tg-nav-menu .tg-tools{margin:0;width:100%;display:flex;flex-direction:column;align-items:stretch;gap:6px}
 body.tg-playing .tg-nav-menu .tg-tools button{width:100%;min-height:44px}
-.tg-nav-menu>.tg-nav-links{max-height:max(88px,calc(var(--tg-height,100dvh) - var(--tg-bar-height,52px) - var(--tg-keyboard-height,0px) - 16px));overflow-y:auto;overscroll-behavior:contain;touch-action:pan-y pinch-zoom}
+.tg-nav-menu>.tg-nav-links{max-height:max(88px,calc(var(--tg-height,100dvh) - var(--tg-bar-height,52px) - 16px));overflow-y:auto;overscroll-behavior:contain;touch-action:pan-y pinch-zoom}
 
 /* Enlarge question art for word games only. Sentence practice is deliberately excluded. */
 body.gl-tablet{--gl-game-art-size:176px}
-@media(orientation:portrait){body.gl-tablet.tg-large{--gl-game-art-size:224px}}
 @media(orientation:landscape){body.gl-tablet{--gl-game-art-size:clamp(200px,24vw,304px)}}
 body.gl-tablet .gl-picture-stage[data-gl-picture]:is(.letter-ladder,.learning-stage,#spelling-stage,#quiz-stage,#stage:has(#word-answer))>.gl-task-picture>:is(.word-picture,.learning-visual,.word-image,.g6-flash-visual,[data-danh-picture-listen]){width:min(100%,var(--gl-game-art-size))!important;height:auto!important;min-width:0!important;min-height:0!important;aspect-ratio:1;box-sizing:border-box}
 
 body.gl-tablet .gl-picture-stage[data-gl-picture]:is(.letter-ladder,.learning-stage,#spelling-stage,#quiz-stage,#stage:has(#word-answer))>.gl-task-picture{width:100%;box-sizing:border-box}
+
+/* Word and sentence entry use the same input row and action sizes. */
+body.tg-playing .tg-panel :is(#stage:has(#word-answer)>form,.g2-practice-controls,.spelling-input-group:has(#count-sentence-input),.gg-rewrite-form){
+ display:grid!important;
+ grid-template-columns:minmax(0,1fr) auto;
+ align-items:stretch;
+ width:100%;
+ max-width:900px;
+ gap:8px 12px!important;
+ margin-inline:auto!important;
+ padding-inline:0!important;
+ box-sizing:border-box;
+}
+body.tg-playing .tg-panel :is(#stage:has(#word-answer)>form,.g2-practice-controls,.spelling-input-group:has(#count-sentence-input),.gg-rewrite-form)>:is(input,textarea,.gg-exam-answer){
+ min-width:0;
+ max-width:none;
+ width:100%!important;
+ grid-column:1;
+}
+body.tg-playing .tg-panel :is(#stage:has(#word-answer)>form,.gg-rewrite-form)>:is(label,small){grid-column:1 / -1}
+body.tg-playing .tg-panel .gg-rewrite-form button{grid-column:2;grid-row:2}
+body.tg-playing .tg-panel .gg-rewrite-form:has(>.gg-exam-answer) button{grid-row:1}
+body.tg-playing .tg-panel .gg-rewrite-form :is(.gg-exam-answer,textarea){height:auto}
+body.tg-playing .tg-panel .gg-rewrite-form textarea{display:block;min-height:3.5em}
+body.tg-playing .tg-panel :is(.g2-practice-controls,.spelling-input-group:has(#count-sentence-input))>button:last-child{grid-column:1 / -1;justify-self:end}
+body.tg-playing .tg-panel#game-count .g2-practice{max-width:900px}
+body.tg-large .tg-panel :is(.question,#question-prompt,#count-items-container,.g2-practice-meaning){font-size:28px!important}
+body.tg-compact .tg-panel :is(.question,#question-prompt,#count-items-container,.g2-practice-meaning){font-size:22px!important}
+body.gl-tablet.tg-large{--gl-game-art-size:224px}
+body.gl-tablet.tg-compact{--gl-game-art-size:160px}
+@media(max-width:599px){
+ body.tg-playing .tg-panel :is(#stage:has(#word-answer)>form,.g2-practice-controls,.spelling-input-group:has(#count-sentence-input),.gg-rewrite-form){grid-template-columns:minmax(0,1fr)}
+ body.tg-playing .tg-panel .gg-rewrite-form button{grid-column:1;grid-row:auto}
+}

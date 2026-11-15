@@ -13,7 +13,7 @@
 
 ## Nội dung và giao diện
 
-- **Khung chơi iPad, ngày 28/10/2026:** trên máy tính bảng cảm ứng, game dùng khung cố định để tránh cuộn/trượt trang ngoài ý muốn. Game điền/gõ dùng bàn phím tiếng Anh trong vùng riêng, không che đề/ô nhập/phản hồi, không tự mở bàn phím hệ thống; vẫn hỗ trợ bàn phím ngoài và sửa tại con trỏ. Giữ game DOM, nháp, chấm điểm và lượt đang học. Có lối quay về chọn hoạt động và chủ động xem nội dung quá dài; dọc/ngang đều phải được kiểm tra. Dùng chung `shared/tablet-game.js` / `.css`, không gắn bàn phím lên ô tìm kiếm hoặc hồ sơ ngoài game.
+- **Khung chơi iPad, cập nhật ngày 15/11/2026:** giữ khung chơi cố định và dùng bàn phím hệ thống cho ô điền từ, gõ và viết câu. Khung chơi theo vùng hiển thị còn lại khi bàn phím mở để giữ ô đang nhập trong tầm nhìn. Giữ bàn phím ngoài, sửa tại con trỏ, game DOM, nháp, chấm điểm và lượt đang học. Dùng bố cục nhập chung cho viết câu và điền từ, tăng cỡ giao diện game trên iPad 9,7 inch và dùng bố cục gọn hơn trên iPad 11 inch. Giữ lối quay về chọn hoạt động và cuộn phần nội dung dài. Kiểm tra dọc và ngang. Dùng chung `shared/tablet-game.js` / `.css`.
 
 - **Tải trực tuyến và giọng lớp 2, ngày 28/10/2026:** bỏ tải kho offline và tải trước trang; không đăng ký service worker cho người dùng mới. Giữ `sw.js` chỉ để gỡ worker/cache offline cũ, không xóa hồ sơ hoặc tiến độ. Ảnh và MP3 được chuẩn bị theo nhóm thẻ đang xem/sắp xem, dùng lại khi chạm, giới hạn bộ nhớ/hàng đợi và không tự đọc. Lớp 2 thống nhất tốc độ MP3 0.85× khi học từ/mẫu câu và 1.15× trong game; giọng thiết bị tương ứng 0.82/0.95, giữ cao độ. Không dựng lại `offline-catalog.js` hay `offline-packs/`.
 
