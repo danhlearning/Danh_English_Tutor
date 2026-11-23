@@ -8,7 +8,7 @@
  // while an iPad keeps its game frame in Split View and Stage Manager.
  const tablet=()=>navigator.maxTouchPoints>0 && Math.min(screen.width||innerWidth,screen.height||innerHeight)>=600 && innerWidth>=320;
  const selectors='.tab-content.active[id^="game-"],#play:not([hidden]),#practice:not([hidden]),#letter-review:not([hidden]),[data-danh-game-surface]';
- let panel,saved,bar,backdrop,gameDialog,scheduled=false,suppressed=null;
+ let panel,saved,bar,backdrop,gameDialog,scheduled=false,suppressed=null,revealField=false;
  const visible=node=>node?.isConnected && !node.closest('[hidden],.tab-content:not(.active)') && node.getClientRects().length>0;
  const textInput=node=>node?.matches('textarea,input:not([type]),input[type=text],input[type=number],input[type=tel],input[type=url],input[type=email]');
  function findPanel(){
@@ -38,7 +38,8 @@
   const field=document.activeElement;
   if(!panel?.contains(field)||!textInput(field))return;
   const frame=panel.getBoundingClientRect(),bounds=field.getBoundingClientRect(),padding=12;
-  if(bounds.bottom>frame.bottom-padding)panel.scrollTop+=bounds.bottom-frame.bottom+padding;
+  if(bounds.height>frame.height-2*padding)panel.scrollTop+=bounds.top-frame.top-padding;
+  else if(bounds.bottom>frame.bottom-padding)panel.scrollTop+=bounds.bottom-frame.bottom+padding;
   else if(bounds.top<frame.top+padding)panel.scrollTop+=bounds.top-frame.top-padding;
  }
  function leave(){
@@ -118,24 +119,27 @@
   scheduled=false;
   const next=tablet()?findPanel():null;
   if(next!==suppressed)suppressed=null;
-  if(!next || next===suppressed){close();return;}
+  if(!next || next===suppressed){revealField=false;close();return;}
   if(next!==panel){
    close();panel=next;saved={x:scrollX,y:scrollY,htmlOverflow:document.documentElement.style.overflow,style:{}};
    for(const key of ['position','top','left','width','overflow','overscrollBehavior'])saved.style[key]=document.body.style[key];
-   Object.assign(document.body.style,{position:'fixed',top:`-${saved.y}px`,left:'0',width:'100%',overflow:'hidden',overscrollBehavior:'none'});document.documentElement.style.overflow='hidden';document.body.classList.add('tg-playing');panel.classList.add('tg-panel');mount();
+   Object.assign(document.body.style,{position:'fixed',top:`-${saved.y}px`,left:'0',width:'100%',overflow:'hidden',overscrollBehavior:'none'});document.documentElement.style.overflow='hidden';document.body.classList.add('tg-playing');panel.classList.add('tg-panel');mount();revealField=true;
   }
   viewport();
   document.documentElement.style.setProperty('--tg-bar-height',`${bar.getBoundingClientRect().height}px`);
   const available=(window.visualViewport?.height||innerHeight)-bar.getBoundingClientRect().height;
   document.documentElement.style.setProperty('--tg-scale',String(Math.max(1,Math.min(1.5,available/400))));
-  requestAnimationFrame(()=>{if(!panel||!bar)return;keepFieldVisible();const expand=bar.querySelector('.tg-expand');const overflow=panel.classList.contains('tg-reading')||panel.scrollHeight>panel.clientHeight+4||[...panel.querySelectorAll('.item-display-box,#spelling-preview')].some(node=>node.clientHeight>0&&node.scrollHeight>node.clientHeight+4);if(expand.hidden===overflow)expand.hidden=!overflow;updateTools();});
+  // Reveal on focus or viewport changes so unrelated updates don't undo manual scrolling.
+  if(revealField){revealField=false;keepFieldVisible();}
+  requestAnimationFrame(()=>{if(!panel||!bar)return;const expand=bar.querySelector('.tg-expand');const overflow=panel.classList.contains('tg-reading')||panel.scrollHeight>panel.clientHeight+4||[...panel.querySelectorAll('.item-display-box,#spelling-preview')].some(node=>node.clientHeight>0&&node.scrollHeight>node.clientHeight+4);if(expand.hidden===overflow)expand.hidden=!overflow;updateTools();});
  }
  function schedule(){if(!scheduled){scheduled=true;requestAnimationFrame(sync);}}
  const frameObserver=typeof ResizeObserver==='function'?new ResizeObserver(schedule):null;
- document.addEventListener('focusin',event=>{if(panel?.contains(event.target)&&textInput(event.target))schedule();});
+ function scheduleReveal(){revealField=true;schedule();}
+ document.addEventListener('focusin',event=>{if(panel?.contains(event.target)&&textInput(event.target))scheduleReveal();});
  document.addEventListener('touchmove',event=>{if(panel && event.touches.length===1 && !event.target.closest('.tg-panel,.tg-bar,dialog,[role=dialog]') && !textInput(event.target))event.preventDefault();},{passive:false});
  document.addEventListener('pointerdown',event=>{const menu=bar?.querySelector('.tg-nav-menu[open]');if(menu&&!menu.contains(event.target))menu.open=false;});
- window.addEventListener('resize',schedule);window.visualViewport?.addEventListener('resize',schedule);window.visualViewport?.addEventListener('scroll',schedule);
+ window.addEventListener('resize',scheduleReveal);window.visualViewport?.addEventListener('resize',scheduleReveal);window.visualViewport?.addEventListener('scroll',schedule);
  window.addEventListener('pagehide',close);
  document.fonts?.ready.then(schedule);
  const start=()=>{new MutationObserver(records=>{if(records.some(r=>!r.target.closest?.('.tg-bar,.ll-bank,.ll-slots')))schedule();}).observe(document.body,{subtree:true,childList:true,attributes:true,attributeFilter:['hidden','class','disabled','readonly','data-letter-auto']});schedule();};
