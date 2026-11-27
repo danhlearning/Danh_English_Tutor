@@ -9,10 +9,26 @@
   const normal=s=>String(s).toLowerCase().replace(/[’‘]/g,"'").replace(/[.,?!]/g,'').replace(/\s+/g,' ').trim();
   const roundKey=`danh-g${grade}-${unit.id}-write-sentence-v1`,tabKey=`danh-g${grade}-${unit.id}-template-tab-v1`;
   let round,tab='vocab',started=0,revealTimer;
-  function valid(r){return r?.version===1&&Array.isArray(r.tasks)&&r.tasks.length===unit.patterns.length&&new Set(r.tasks.map(t=>t?.id)).size===r.tasks.length&&r.tasks.every(t=>Number.isInteger(t.id)&&unit.patterns[t.id]&&typeof t.draft==='string'&&Number.isInteger(t.errors)&&t.errors>=0&&Number.isFinite(t.wait)&&t.wait>=0&&[null,'first','retry','revealed'].includes(t.result))&&Number.isInteger(r.index)&&r.index>=0&&r.index<=r.tasks.length&&r.tasks.every((t,i)=>i>=r.index||t.result!==null);}
+  function valid(r){return r?.version===1&&Array.isArray(r.tasks)&&r.tasks.length>0&&r.tasks.length<=unit.patterns.length&&new Set(r.tasks.map(t=>t?.id)).size===r.tasks.length&&r.tasks.every(t=>Number.isInteger(t.id)&&unit.patterns[t.id]&&typeof t.draft==='string'&&Number.isInteger(t.errors)&&t.errors>=0&&Number.isFinite(t.wait)&&t.wait>=0&&[null,'first','retry','revealed'].includes(t.result))&&Number.isInteger(r.index)&&r.index>=0&&r.index<=r.tasks.length&&r.tasks.every((t,i)=>i>=r.index||t.result!==null);}
   try{const saved=JSON.parse(storage.getItem(roundKey));if(valid(saved))round=saved;}catch{}
   function save(){try{storage.setItem(roundKey,JSON.stringify(round));}catch{}}
-  function fresh(){round={version:1,index:0,tasks:unit.patterns.map((p,id)=>({id,draft:'',errors:0,wait:0,result:null}))};save();}
+  function fresh(ids=[...unit.patterns.keys()]){round={version:1,index:0,tasks:ids.map(id=>({id,draft:'',errors:0,wait:0,result:null}))};save();}
+  const patternsByWord=new Map();
+  for(const word of unit.words){
+    const escaped=word.name.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');
+    const match=new RegExp('\\b'+escaped+'\\b','i');
+    const ids=unit.patterns.flatMap((pattern,index)=>match.test(pattern.question)?[index]:[]);
+    if(ids.length)patternsByWord.set(word,ids);
+  }
+  if(patternsByWord.size){
+    el('sentence-score').before(window.DanhWordPicker.button({
+      words:[...patternsByWord.keys()],
+      onStart:words=>{
+        const ids=[...new Set(words.flatMap(word=>patternsByWord.get(word)))].sort((a,b)=>a-b);
+        pause();fresh(ids);render();fx.feedback('start');
+      }
+    }));
+  }
   const current=()=>round?.tasks[round.index];
   function pause(){clearTimeout(revealTimer);const q=current();if(q&&started){q.wait+=Math.max(0,performance.now()-started);save();}started=0;fx.stop();}
   function waitReveal(){clearTimeout(revealTimer);const q=current(),button=el('sentence-reveal');button.hidden=true;delete button.dataset.revealReady;started=0;if(tab!=='game-count'||document.hidden||!q||q.result)return;started=performance.now();const show=()=>{if(current()===q&&!q.result&&tab==='game-count'&&!document.hidden){button.hidden=false;button.disabled=false;button.dataset.revealReady='true';}};if(q.wait>=10000)show();else revealTimer=setTimeout(show,10000-q.wait);}

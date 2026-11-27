@@ -47,6 +47,10 @@
   else connectTablists();
 
   function flashcards({card,words,previous,next,illustration,picture}) {
+    const bank=words;
+    const addPicker=restart=>card.before(window.DanhWordPicker.button({
+      words:bank,onStart:chosen=>{words=chosen;restart();}
+    }));
     if(picture){
       let index=0,flipped=false;
       card.classList.add('g6-picture-flash');
@@ -60,7 +64,8 @@
         card.append(flip);
       };
       const move=direction=>{index=(index+direction+words.length)%words.length;flipped=false;render();feedback('next',card);};
-      previous.addEventListener('click',()=>move(-1));next.addEventListener('click',()=>move(1));render();
+      previous.addEventListener('click',()=>move(-1));next.addEventListener('click',()=>move(1));
+      addPicker(()=>{index=0;flipped=false;render();});render();
       return {current:()=>words[index]};
     }
     if(card.tagName==='BUTTON'){
@@ -95,7 +100,8 @@
       locked=!reduced();if(locked)timer=setTimeout(()=>{locked=false;},560);
     });
     const move=direction=>{index=(index+direction+words.length)%words.length;render();feedback('next',card);};
-    previous.addEventListener('click',()=>move(-1));next.addEventListener('click',()=>move(1));render();
+    previous.addEventListener('click',()=>move(-1));next.addEventListener('click',()=>move(1));
+    addPicker(()=>{index=0;render();});render();
     return {current:()=>words[index]};
   }
 
@@ -118,16 +124,21 @@
     const valid = round => round && Array.isArray(round.items) && round.items.length>0 && round.items.length<=length && new Set(round.items).size===round.items.length && round.items.every(id=>byKey.has(id)) && Number.isInteger(round.index) && round.index>=0 && round.index<=round.items.length && Array.isArray(round.results) && round.results.length===round.index && round.results.every((result,index)=>result && ['first','corrected','seen'].includes(result.outcome) && result.key===round.items[index]) && Array.isArray(round.wrong) && new Set(round.wrong).size===round.wrong.length && round.wrong.every(id=>byKey.has(id)) && Number.isInteger(round.attempts) && round.attempts>=0 && typeof round.solved==='boolean' && (!round.solved || ['first','corrected','seen'].includes(round.outcome)) && (!round.options || Array.isArray(round.options) && round.options.length===4 && new Set(round.options).size===4 && round.options.every(id=>byKey.has(id)) && round.options.includes(round.items[round.index]));
     if(valid(saved.active))state.active=saved.active;
     const persist=()=>write(key,state);
-    const eligible = target => {
+    const distractors = (target, pool) => {
       const seen=new Set([normal(target.term)]);
-      return shuffle(all).filter(word=>{
-        if(normal(word.meaning)===normal(target.meaning)||seen.has(normal(word.term)))return false;
-        seen.add(normal(word.term));return true;
-      });
+      const meaning=normal(target.meaning),choices=[];
+      for(const word of pool){
+        const term=normal(word.term);
+        if(normal(word.meaning)===meaning||seen.has(term))continue;
+        seen.add(term);choices.push(word);
+        if(choices.length===3)break;
+      }
+      return choices;
     };
+    const canAsk = word => distractors(word,all).length===3;
     const select = pool => {
       const unique=new Set();
-      const candidates=shuffle(pool).filter(word=>{const id=`${normal(word.term)}|${normal(word.meaning)}`;if(unique.has(id))return false;unique.add(id);return eligible(word).length>=3;});
+      const candidates=shuffle(pool).filter(word=>{const id=`${normal(word.term)}|${normal(word.meaning)}`;if(unique.has(id))return false;unique.add(id);return canAsk(word);});
       candidates.sort((a,b)=>{
         const rank=w=>state.history[w.key]?.last==='first'?2:state.history[w.key]?0:1;
         return rank(a)-rank(b);
@@ -136,9 +147,15 @@
       const picked=units.map(unit=>candidates.find(word=>(word.unit || 0)===unit)).filter(Boolean).slice(0,length);
       return shuffle([...picked,...candidates.filter(word=>!picked.includes(word)).slice(0,length-picked.length)]).map(word=>word.key);
     };
-    const begin = (pool=all) => {
+    const pickWords = () => window.DanhWordPicker.button({
+      words: () => all.filter(canAsk), max:length,
+      onStart: words => begin(words, true)
+    });
+    const begin = (pool=all, chosen=false) => {
       const items=select(pool);if(!items.length){stage.replaceChildren(el('p','Chưa đủ từ khác nhau để tạo lượt trắc nghiệm.'));return;}
-      state.active={id:globalThis.crypto?.randomUUID?.()||String(Date.now()),items,index:0,results:[],attempts:0,wrong:[],solved:false,options:null};persist();render();focusQuestion();feedback('start',stage);
+      state.active={id:globalThis.crypto?.randomUUID?.()||String(Date.now()),items,index:0,results:[],attempts:0,wrong:[],solved:false,options:null};
+      if(chosen)state.active.chosen=true;
+      persist();render();focusQuestion();feedback('start',stage);
     };
     const current = () => byKey.get(state.active.items[state.active.index]);
     const finish = outcome => {
@@ -164,7 +181,7 @@
       stage.replaceChildren();
       const card=el('div',undefined,'vg-welcome');card.append(el('span','🐱','vg-mascot'),el('h3',scope.startsWith('term')?'Thử thách từ vựng học kỳ':'Sẵn sàng gom sao?'),el('p',`Đọc nghĩa tiếng Việt, chọn một trong 4 từ tiếng Anh. Mỗi lượt ${Math.min(length,all.length)} câu${integrateLetters?' và chặng ghép chữ tối đa 8 từ, từ dễ đến khó':''}. Đúng ngay: 10 sao · tự sửa: 5 sao · xem đáp án: 0 sao.`));
       if(state.active)card.append(button(state.active.index===state.active.items.length?'Xem tổng kết lượt trước':'Tiếp tục lượt dở',()=>{render();focusQuestion();}));
-      card.append(button(state.active?'Chơi lượt mới':'Bắt đầu chơi',()=>begin(),state.active?'g6-secondary':'g6-primary'));stage.append(card);
+      card.append(pickWords(),button(state.active?'Chơi lượt mới':'Bắt đầu chơi',()=>begin(),state.active?'g6-secondary':'g6-primary'));stage.append(card);
     }
     function render() {
       const round=state.active;if(!round){welcome();return;}
@@ -175,7 +192,8 @@
         const back=button('← Chọn lượt ôn',()=>{window.DanhAnswerSpeech.stop();welcome();},'g6-secondary');back.dataset.action='leave';
         stage.replaceChildren(back,el('h3','Chặng ghép chữ · Ôn tổng hợp'),letterStage);
         if(!round.id){round.id='saved-'+Date.now();persist();}
-        window.DanhSiteLetters.mount({stage:letterStage,words,grade,scope,roundId:round.id,onComplete:result=>{if(state.active!==round||round.letterDone)return;round.letterDone=true;round.letterResult=result;persist();render();focusQuestion();}}).render();return;
+        const targets=round.chosen?round.items.map(id=>byKey.get(id)):undefined;
+        window.DanhSiteLetters.mount({stage:letterStage,words,targets,grade,scope,roundId:round.id,onComplete:result=>{if(state.active!==round||round.letterDone)return;round.letterDone=true;round.letterResult=result;persist();render();focusQuestion();}}).render();return;
        }
       }
       stage.replaceChildren();
@@ -185,11 +203,11 @@
         const weak=round.results.filter(result=>result.outcome!=='first').map(result=>byKey.get(result.key));
         if(weak.length){stage.append(el('p',`Cần ôn: ${weak.map(word=>word.term).join(', ')}`),button('Ôn lại từ cần luyện',()=>begin(weak)));}
         if(integrateLetters&&round.letterDone)stage.append(el('p','Đã hoàn thành chặng ghép chữ. Kết quả ghép được lưu riêng để chọn từ ôn tiếp.'));
-        stage.append(button('Chơi lượt mới',()=>begin(),'g6-secondary'));return;
+        stage.append(pickWords(),button('Chơi lượt mới',()=>begin(),'g6-secondary'));return;
       }
       const word=current();
       window.DanhGameFlow?.prepare(round.items.slice(round.index,round.index+3).map(id=>byKey.get(id)),stage);
-      if(!round.options){round.options=shuffle([word,...eligible(word).slice(0,3)]).map(choice=>choice.key);persist();}
+      if(!round.options){round.options=shuffle([word,...distractors(word,shuffle(all))]).map(choice=>choice.key);persist();}
       const head=el('div',undefined,'vg-round-head');head.append(el('span',`Câu ${round.index+1}/${round.items.length}`),el('strong',`⭐ ${points(round.results)+(round.solved?points([{outcome:round.outcome}]):0)} sao`));
       const streak=el('span',`🔥 ${streakLength(round)} câu đúng liên tiếp`,'vg-streak');streak.dataset.streak=String(streakLength(round));head.append(streak);
       const progress=el('progress');progress.max=round.items.length;progress.value=round.index;progress.setAttribute('aria-label','Tiến trình lượt');
@@ -207,7 +225,7 @@
         choices.append(option);
       });
       if(integrateLetters){const back=button('← Chọn lượt ôn',()=>{window.DanhAnswerSpeech.stop();welcome();},'g6-secondary');back.dataset.action='leave';stage.append(back);}
-      stage.append(head,progress,question,choices,status);
+      stage.append(pickWords(),head,progress,question,choices,status);
       if(round.solved){
         status.textContent=round.outcome==='seen'?`Đáp án: ${word.term}. Em hãy ôn lại từ này.`:round.outcome==='first'?`+10 sao. ${word.term} = ${word.meaning}.`:`Tự sửa đúng rồi, xịn đó! +5 sao. ${word.term} = ${word.meaning}.`;
         status.classList.add(round.outcome==='seen'?'vg-help':'vg-good');

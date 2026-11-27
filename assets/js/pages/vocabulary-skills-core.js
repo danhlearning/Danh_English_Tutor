@@ -14,13 +14,13 @@
   function save(){try{storage.setItem(KEY,JSON.stringify(state));return true;}catch{warning='Chưa lưu được. Giữ tab này mở để chơi tiếp nha.';return false;}}
   const recordKey=(k,mode)=>mode+'|'+k;
   function due(w,mode){const r=state.records[recordKey(w.key,mode)];return r&&Number.isFinite(r.due)&&r.due<=now();}
-  function start(pool,mode){
+  function start(pool,mode,choices=pool){
    if(!modes.includes(mode))throw Error('Kiểu chơi chưa hợp lệ');
-   const seen=new Set();const available=shuffle(pool).sort((a,b)=>Number(!!due(b,mode))-Number(!!due(a,mode))).filter(w=>{const n=normal(w.term);if(seen.has(n)||!byKey.has(w.key)||(mode==='context'&&context(w)===null))return false;if(mode!=='spelling'&&!pool.some(x=>normal(x.term)!==n&&normal(x.meaning)!==normal(w.meaning)))return false;seen.add(n);return true;});
+   const seen=new Set();const available=shuffle(pool).sort((a,b)=>Number(!!due(b,mode))-Number(!!due(a,mode))).filter(w=>{const n=normal(w.term);if(seen.has(n)||!byKey.has(w.key)||(mode==='context'&&context(w)===null))return false;if(mode!=='spelling'&&!choices.some(x=>normal(x.term)!==n&&normal(x.meaning)!==normal(w.meaning)))return false;seen.add(n);return true;});
    available.sort((a,b)=>Number(!!due(b,mode))-Number(!!due(a,mode)));
    if(!available.length)return false;
    const picked=available.slice(0,8),entries={};
-   for(const w of picked){const terms=new Set([normal(w.term)]),meanings=new Set([normal(w.meaning)]);const distractors=shuffle(pool).filter(x=>{if(x.key===w.key||terms.has(normal(x.term))||meanings.has(normal(x.meaning)))return false;terms.add(normal(x.term));meanings.add(normal(x.meaning));return true;}).slice(0,3);entries[w.key]={draft:'',attempts:0,hinted:false,outcome:null,wrong:[],options:shuffle([w,...distractors]).map(x=>x.key)};}
+   for(const w of picked){const terms=new Set([normal(w.term)]),meanings=new Set([normal(w.meaning)]);const distractors=shuffle(choices).filter(x=>{if(x.key===w.key||terms.has(normal(x.term))||meanings.has(normal(x.meaning)))return false;terms.add(normal(x.term));meanings.add(normal(x.meaning));return true;}).slice(0,3);entries[w.key]={draft:'',attempts:0,hinted:false,outcome:null,wrong:[],options:shuffle([w,...distractors]).map(x=>x.key)};}
    state.active={version:1,mode,order:picked.map(w=>w.key),position:0,entries,started:now()};save();return true;
   }
   const current=()=>{const r=state.active;return r&&r.position<r.order.length?byKey.get(r.order[r.position]):null;};

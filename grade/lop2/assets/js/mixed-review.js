@@ -227,10 +227,18 @@
     el('result-encouragement').textContent=totals.retry?`🌱 Em đã tự sửa được ${totals.retry} câu. Những câu còn khó luôn có thể chơi lại.`:totals.first?'⭐ Mỗi câu em tự làm được là một bước tiến. Em có thể ôn lại hoặc chọn chuyến đi khác.':'🌱 Em đã thử một chuyến đi. Chơi lại vài câu với gợi ý để quen hơn nhé!';
     el('result-title').focus({preventScroll:true});
   }
-  el('start').addEventListener('click',()=>{
+  function start(wordKeys){
     if(model.round&&model.round.index<model.round.tasks.length&&!window.confirm('Bắt đầu lượt mới sẽ thay lượt đang dở. Em muốn bắt đầu lượt mới chứ?'))return;
-    model.start();play(true);effects.feedback('start',el('question'));
-  });
+    if(model.start(undefined,wordKeys)){play(true);effects.feedback('start',el('question'));}
+  }
+  el('start').addEventListener('click',()=>start());
+  el('start').after(window.DanhWordPicker.button({
+    words:()=>{
+      const keys=new Set(model.catalog().map(record=>record.key));
+      return model.pool().filter(word=>keys.has(word.key));
+    },
+    max:8,onStart:words=>start(words.map(word=>word.key))
+  }));
   el('resume').addEventListener('click',()=>play(true));el('leave').addEventListener('click',()=>{setup();el('pick-units').focus();});
   el('choose-again').addEventListener('click',()=>{setup();el('pick-units').focus();});
   el('retry').addEventListener('click',()=>{const tasks=model.needsReview();if(!tasks.length)return;model.start(tasks);play(true);effects.feedback('start',el('question'));});

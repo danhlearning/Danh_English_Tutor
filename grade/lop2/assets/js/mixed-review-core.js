@@ -90,23 +90,30 @@
       }
       t.tokenOrder=shuffle(this.tokens(t).map((_,i)=>i),this.random);return t;
     }
-    start(reviewTasks){
+    start(reviewTasks,wordKeys){
       let tasks,ids=reviewTasks?.length?[...this.round.units]:[...this.state.selected];
+      const targets=reviewTasks?.length&&this.round.wordKeys
+        ? [...new Set(reviewTasks.map(t=>t.key))]
+        : wordKeys && [...new Set(wordKeys)];
       if(reviewTasks?.length)tasks=reviewTasks.map(t=>({...t,options:[...t.options],tokenOrder:[...t.tokenOrder]}));
       else{
-        const catalog=this.catalog(),types=[...this.state.selectedModes],unitOrder=shuffle(ids,this.random),used=new Set(),recent=new Set(this.state.recent);tasks=[];
-        for(let i=0;i<this.roundLength();i++){
+        const catalog=this.catalog().filter(r=>!targets||targets.includes(r.key)),types=[...this.state.selectedModes],unitOrder=shuffle(ids,this.random),used=new Set(),usedWords=new Set(),recent=new Set(this.state.recent);tasks=[];
+        const limit=targets?targets.length:this.roundLength();
+        for(let i=0;i<limit;i++){
           const mode=types[(i+this.state.history.length)%types.length],unitId=unitOrder[i%unitOrder.length];
-          let candidates=catalog.filter(r=>r.mode===mode&&r.unitId===unitId&&!used.has(r.family));
-          if(!candidates.length)candidates=catalog.filter(r=>r.unitId===unitId&&!used.has(r.family));
-          if(!candidates.length)candidates=catalog.filter(r=>!used.has(r.family));
+          const available=catalog.filter(r=>!used.has(r.family)&&(!targets||!usedWords.has(r.key)));
+          let candidates=available.filter(r=>r.mode===mode&&r.unitId===unitId);
+          if(!candidates.length)candidates=available.filter(r=>r.unitId===unitId);
+          if(!candidates.length)candidates=available;
           if(!candidates.length)break;
           const candidatesShuffled=shuffle(candidates,this.random).sort((a,b)=>Number(recent.has(a.family))-Number(recent.has(b.family)));
-          const r=candidatesShuffled[0];used.add(r.family);tasks.push(this.makeTask(r,ids));
+          const r=candidatesShuffled[0];used.add(r.family);usedWords.add(r.key);tasks.push(this.makeTask(r,ids));
         }
+        if(!tasks.length)return null;
         this.state.recent=[...this.state.recent,...tasks.map(t=>this.record(t).family)].slice(-200);
       }
       this.state.active={id:globalThis.crypto?.randomUUID?.()||`${Date.now()}-${Math.random()}`,units:ids,tasks,index:0,answers:tasks.map(()=>({mistakes:0,hint:false,draft:'',parts:[],wrongChoices:[],lastAttempt:'',outcome:null}))};
+      if(targets)this.state.active.wordKeys=[...new Set(tasks.map(t=>t.key))];
       this.save();return this.round;
     }
     get round(){return this.state.active;}get task(){return this.round?.tasks[this.round.index];}get answer(){return this.round?.answers[this.round.index];}

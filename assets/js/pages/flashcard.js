@@ -356,4 +356,8 @@
         // RUN ENGINE
         boostDatabase();
         loadUserData();
+        document.getElementById('btn-shuffle').after(window.DanhWordPicker.button({
+            words: () => database[currentCategory].map(card => ({term: card.word, meaning: card.meanVi, card})),
+            onStart: chosen => { flashcards = chosen.map(item => item.card); resetGame(); }
+        }));
         switchCategory('elementary');

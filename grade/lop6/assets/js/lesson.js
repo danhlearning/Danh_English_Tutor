@@ -62,16 +62,23 @@
 
   let spellingOrder = randomOrder(), spellingPosition = 0, spellingScore = 0, spellingStreak = 0;
   const spellingStage = $('#spelling-stage');
+  function startSpelling(order = randomOrder()) {
+    spellingOrder = order; spellingPosition = 0; spellingScore = 0; spellingStreak = 0;
+    renderSpelling(); window.DanhVocabularyGame.feedback('start',spellingStage);
+  }
+  const pickSpelling = window.DanhWordPicker.button({
+    words:unit.words,onStart:words=>startSpelling(words.map(word=>unit.words.indexOf(word)))
+  });
   function renderSpelling() {
-    spellingStage.replaceChildren();
+    spellingStage.replaceChildren(pickSpelling);
     if (spellingPosition >= spellingOrder.length) {
-      const heading = document.createElement('h3'); heading.textContent = `Hoàn thành: ${spellingScore}/${unit.words.length} câu đúng ngay lần đầu`;
-      spellingStage.append(heading, button('Luyện lại', () => { spellingOrder = randomOrder(); spellingPosition = 0; spellingScore = 0; spellingStreak = 0; renderSpelling(); window.DanhVocabularyGame.feedback('start',spellingStage); }, 'g6-primary'));
+      const heading = document.createElement('h3'); heading.textContent = `Hoàn thành: ${spellingScore}/${spellingOrder.length} câu đúng ngay lần đầu`;
+      spellingStage.append(heading, button('Luyện lại', () => startSpelling(), 'g6-primary'));
       return;
     }
     const word = unit.words[spellingOrder[spellingPosition]];
     window.DanhGameFlow?.prepare(spellingOrder.slice(spellingPosition,spellingPosition+3).map(i=>unit.words[i]),spellingStage);
-    const position = document.createElement('p'); position.className = 'g6-card-position'; position.textContent = `Câu ${spellingPosition + 1}/${unit.words.length}`;
+    const position = document.createElement('p'); position.className = 'g6-card-position'; position.textContent = `Câu ${spellingPosition + 1}/${spellingOrder.length}`;
     const streak = document.createElement('p'); streak.className='vg-streak'; streak.textContent=`🔥 ${spellingStreak} câu đúng liên tiếp`;
     const question = document.createElement('h3'); question.textContent = `Gõ tiếng Anh cho: ${word.meaning}`;
     const form = document.createElement('form'); form.className = 'g6-answer';

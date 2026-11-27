@@ -63,7 +63,7 @@
           !Array.isArray(round.answers) || round.answers.length !== round.deck.length) return false;
       return round.answers.every((answer, index) => answer && typeof answer.solved === 'boolean' &&
         Number.isInteger(answer.mistakes) && answer.mistakes >= 0 && Number.isFinite(answer.solvedAt) &&
-        Array.isArray(answer.wrongChoices) && answer.wrongChoices.every(id => round.deck.includes(id)) &&
+        Array.isArray(answer.wrongChoices) && answer.wrongChoices.every(id => this.ids.includes(id)) &&
         (index >= round.index || answer.solved) && (index <= round.index || !answer.solved));
     }
     save() {
@@ -307,10 +307,20 @@
       </div>`;
       section.querySelector('.learning-pick').addEventListener('click', openPicker);
     }
+    const sentenceStage = el('game-count') || el('game-context');
+    if (sentenceStage && onSelectionChange) {
+      const toolbar = document.createElement('div');
+      toolbar.className = 'learning-toolbar';
+      const pick = button('Chọn từ luyện tập', openPicker, 'learning-pick');
+      pick.setAttribute('aria-haspopup', 'dialog');
+      toolbar.append(pick);
+      sentenceStage.prepend(toolbar);
+    }
     const dialog = document.createElement('dialog');
     dialog.className = 'learning-picker';
-    dialog.innerHTML = `<form method="dialog"><h2>Chọn từ luyện tập</h2>
-      <p>Bộ từ này dùng chung cho Game ${onSelectionChange ? '1–4' : '1–3'}. Game 2 cần ít nhất 2 từ.</p>
+    dialog.setAttribute('aria-labelledby', 'learning-picker-title');
+    dialog.innerHTML = `<form method="dialog"><h2 id="learning-picker-title" tabindex="-1">Chọn từ luyện tập</h2>
+      <p>Áp dụng bộ từ sẽ bắt đầu lượt mới trong các game dùng chung bộ này.</p>
       <label>Tìm từ tiếng Anh hoặc tiếng Việt <input class="learning-search" type="search" autocomplete="off"></label>
       <div class="learning-picker-actions"><button type="button" class="learning-all">Chọn tất cả</button>
         <button type="button" class="learning-none">Bỏ chọn</button></div>
@@ -324,6 +334,7 @@
     dialog.querySelector('.learning-cancel').addEventListener('click', () => dialog.close());
     dialog.querySelector('.learning-apply').addEventListener('click', () => {
       const ids = words.filter(word => draft.has(word.id)).map(word => word.id);
+      if (learning.sameSelection(ids)) { dialog.close(); return; }
       if (!learning.select(ids)) return;
       onSelectionChange?.([...learning.state.selected], true);
       cancel(); stopSpeech(); dialog.close();
@@ -333,7 +344,7 @@
     function openPicker() {
       cancel(); stopSpeech(); draft = new Set(learning.state.selected);
       dialog.querySelector('.learning-search').value = '';
-      renderPicker(); dialog.showModal(); dialog.querySelector('.learning-search').focus();
+      renderPicker(); dialog.showModal(); dialog.querySelector('h2').focus();
     }
     function renderPicker() {
       const query = searchText(dialog.querySelector('.learning-search').value.trim());
@@ -352,8 +363,7 @@
     }
     function pickerCount() {
       dialog.querySelector('.learning-apply').disabled = draft.size === 0;
-      dialog.querySelector('.learning-picker-hint').textContent = draft.size === 1
-        ? 'Bộ 1 từ dùng được ở Game 1 và 3.' : 'Game 2 hiển thị tối đa 4 lựa chọn từ bộ đã chọn.';
+      dialog.querySelector('.learning-picker-hint').textContent = `Đã chọn ${draft.size}/${words.length} từ`;
     }
     function panel() { return el(active).querySelector('.learning-panel'); }
     function feedback(message = '', kind = '') {
@@ -504,10 +514,6 @@
       const stage = panel().querySelector('.learning-stage'); stage.replaceChildren();
       if(game==='spelling'&&ladder&&(ladder.hasFull()||ladder.game.state.active?.phase!==4)){ladder.render(stage,ladder.hasFull());return;}
       stage.classList.remove('letter-ladder');
-      if (game === 'mcq' && learning.state.selected.length < 2) {
-        stage.append(progress('Game 2 cần ít nhất 2 từ. Hãy chọn thêm một từ.'));
-        feedback('Bộ một từ vẫn dùng được ở Game 1 và 3.'); return;
-      }
       const round = learning.round(game);
       if (round.index >= round.deck.length) {
         const totals = learning.totals(round);
@@ -538,10 +544,11 @@
         instruction.textContent = 'Chọn tranh đúng.';
         stage.append(instruction, button(pictureMode?'Phát âm':'🔊 Nghe từ', () => pictureMode?window.DanhAnswerSpeech.listen(word.name):speakWord(word)));
       }
-      if (!Array.isArray(answer.options) || answer.options.length !== Math.min(4, round.deck.length) ||
+      const optionsBank = round.deck.length === 1 ? learning.ids : round.deck;
+      if (!Array.isArray(answer.options) || answer.options.length !== Math.min(4, optionsBank.length) ||
           !answer.options.includes(word.id) || new Set(answer.options).size !== answer.options.length ||
-          answer.options.some(id => !round.deck.includes(id))) {
-        answer.options = shuffle([word.id, ...shuffle(round.deck.filter(id => id !== word.id)).slice(0, 3)]);
+          answer.options.some(id => !optionsBank.includes(id))) {
+        answer.options = shuffle([word.id, ...shuffle(optionsBank.filter(id => id !== word.id)).slice(0, 3)]);
         learning.save();
       }
       const choices = answer.options;

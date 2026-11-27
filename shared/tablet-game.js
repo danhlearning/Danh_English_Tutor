@@ -3,7 +3,7 @@
  'use strict';
  if(window.DanhTabletGame)return;
  const root=new URL('../',document.currentScript.src);
- const sheet=document.createElement('link');sheet.rel='stylesheet';sheet.href=new URL('shared/tablet-game.css?v=native-ipad-keyboard-20261115',root).href;document.head.append(sheet);
+ const sheet=document.createElement('link');sheet.rel='stylesheet';sheet.href=new URL('shared/tablet-game.css?v=word-picker-20261127',root).href;document.head.append(sheet);
  // Use the physical screen's short edge: phones remain phones when rotated,
  // while an iPad keeps its game frame in Split View and Stage Manager.
  const tablet=()=>navigator.maxTouchPoints>0 && Math.min(screen.width||innerWidth,screen.height||innerHeight)>=600 && innerWidth>=320;
@@ -100,10 +100,15 @@
   backdrop=element('div',null,'tg-backdrop');backdrop.setAttribute('aria-hidden','true');
   bar=element('nav',null,'tg-bar');bar.setAttribute('aria-label','Khung chơi');
   const back=makeButton('← Hoạt động',leave,'Quay về chọn hoạt động');back.className='tg-back';back.replaceChildren(element('span','←'),element('span','Hoạt động','tg-back-text'));bar.append(back);addNavigation();addGamePicker();
+  const words=makeButton('Chọn từ',()=>wordPicker()?.click(),'Chọn từ luyện tập');
+  words.className='tg-word-picker';words.hidden=true;words.setAttribute('aria-haspopup','dialog');bar.append(words);
   const tools=element('div',null,'tg-tools');tools.hidden=true;bar.querySelector('.tg-nav-links').append(tools);
   const expand=makeButton('Xem đầy đủ',()=>{const reading=panel.classList.toggle('tg-reading');if(!reading)panel.scrollTop=0;expand.textContent=reading?'Về khung chơi':'Xem đầy đủ';});expand.className='tg-expand';expand.hidden=true;tools.append(expand);
   document.body.append(backdrop,bar,gameDialog);
   frameObserver?.observe(bar);frameObserver?.observe(panel);
+ }
+ function wordPicker(){
+  return panel?.querySelector('.learning-pick,[data-word-picker]:not([hidden]):not(:disabled)');
  }
  function updateTools(){const tools=bar?.querySelector('.tg-tools');if(tools)tools.hidden=[...tools.children].every(node=>node.hidden);}
  function close(){
@@ -125,6 +130,8 @@
    for(const key of ['position','top','left','width','overflow','overscrollBehavior'])saved.style[key]=document.body.style[key];
    Object.assign(document.body.style,{position:'fixed',top:`-${saved.y}px`,left:'0',width:'100%',overflow:'hidden',overscrollBehavior:'none'});document.documentElement.style.overflow='hidden';document.body.classList.add('tg-playing');panel.classList.add('tg-panel');mount();revealField=true;
   }
+  const words=bar.querySelector('.tg-word-picker'),showWords=!!wordPicker();
+  if(words.hidden===showWords)words.hidden=!showWords;
   viewport();
   document.documentElement.style.setProperty('--tg-bar-height',`${bar.getBoundingClientRect().height}px`);
   const available=(window.visualViewport?.height||innerHeight)-bar.getBoundingClientRect().height;

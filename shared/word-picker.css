@@ -1,0 +1,66 @@
+.danh-word-picker {
+  box-sizing: border-box;
+  width: min(94vw, 42rem);
+  max-height: min(92dvh, 44rem);
+  padding: clamp(12px, 3vw, 24px);
+  border: 2px solid #917e59;
+  border-radius: 20px 16px 18px 15px;
+  background: #fffcf2;
+  color: #234039;
+  font: 600 1rem/1.4 'Danh Nunito', Nunito, sans-serif;
+  overscroll-behavior: contain;
+}
+.danh-word-picker[open] { display: grid; gap: 8px; }
+.danh-word-picker::backdrop { background: #20383388; }
+.danh-word-picker h2, .danh-word-picker p { margin: 0; }
+.danh-word-picker input[type="search"] {
+  display: block;
+  box-sizing: border-box;
+  width: 100%;
+  min-height: 44px;
+  margin-top: 4px;
+  padding: 6px 10px;
+  border: 1px solid #917e59;
+  border-radius: 10px;
+  font: inherit;
+}
+.danh-word-options {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
+  gap: 6px;
+  min-height: 54px;
+  max-height: 46dvh;
+  overflow: auto;
+  overscroll-behavior: contain;
+}
+.danh-word-options label {
+  display: flex;
+  align-items: center;
+  text-align: start;
+  gap: 8px;
+  min-height: 44px;
+  padding: 5px 8px;
+  background: #fff;
+  border: 1px solid #c7b893;
+  border-radius: 10px;
+  overflow-wrap: anywhere;
+  cursor: pointer;
+}
+.danh-word-options label:has(input:checked) { background: #daefdf; border-color: #56866c; }
+.danh-word-options input { flex: none; margin: 0; width: 20px; height: 20px; accent-color: #35664d; }
+.danh-word-options small { display: block; font-size: .875rem; }
+.danh-word-actions { display: flex; flex-wrap: wrap; gap: 8px; }
+button.danh-word-pick, .danh-word-picker button {
+  min-height: 44px;
+  padding: 6px 12px;
+  border: 1px solid #917e59;
+  border-radius: 11px 9px 10px 9px;
+  background: #fff8e6;
+  color: #234039;
+  font-family: inherit;
+  font-weight: 800;
+  cursor: pointer;
+}
+.danh-word-actions .danh-word-start { background: #35664d; color: #fff; }
+.danh-word-actions button:disabled { opacity: .6; cursor: default; }
+.danh-word-picker :focus-visible, button.danh-word-pick:focus-visible { outline: 3px solid #176d8a; outline-offset: -2px; }

@@ -2,6 +2,25 @@
 const fs=require('node:fs'),path=require('node:path');
 const root=path.resolve(__dirname,'..'),primary=require('./lib/primary-letter-pages.cjs');
 const version='site-letters-20261025';
+const pickerVersion='word-picker-20261127';
+function installWordPicker(html,file){
+ const entry=/<script\b[^>]*src="[^"]*\/(?:vocabulary-game|site-letter-games|vocabulary-skills|primary-game|mixed-review|primary-grade2-lesson|primary-template-recall|flashcard)\.js(?:\?[^"]*)?"[^>]*><\/script>/;
+ const needsPicker=entry.test(html);
+ if(!needsPicker&&!html.includes('/learning-core.js'))return html;
+ const prefix=file==='templates/vocabulary-skills.html'?'.':path.posix.relative(path.posix.dirname(file),'.')||'.';
+ if(needsPicker&&!html.includes('/word-picker.js')){
+  const newline=html.includes('\r\n')?'\r\n':'\n';
+  html=html.replace(entry,`<script src="${prefix}/shared/word-picker.js?v=${pickerVersion}"></script>${newline}$&`);
+  html=html.replace('</head>',`<link rel="stylesheet" href="${prefix}/shared/word-picker.css?v=${pickerVersion}">${newline}</head>`);
+ }
+ const grade=Number(file.match(/^grade\/lop(\d+)\//)?.[1]);
+ const secondaryLesson=grade>=6&&html.includes('shared/vocabulary-game.js');
+ const updated=['word-picker','site-letter-games','vocabulary-game','vocabulary-skills','vocabulary-skills-core','primary-game','mixed-review','mixed-review-core','letter-review','primary-grade2-lesson','primary-template-recall','learning-core','learner-profile','flashcard'];
+ if(secondaryLesson)updated.push('lesson','spelling-game');
+ if(file==='grade/lop2/animals.html')updated.push('animals');
+ const asset=new RegExp(`(src="[^"\\s]+/(?:${updated.join('|')})\\.js)(?:\\?[^"]*)?"`,'g');
+ return html.replace(asset,`$1?v=${pickerVersion}"`);
+}
 function dependencies(html,prefix,before){
  const styles=['grade/lop2/assets/css/letter-ladder.css','grade/lop2/assets/css/picture-audio.css'];
  const scripts=['grade/lop2/assets/js/letter-ladder-core.js','grade/lop2/assets/js/letter-ladder.js','grade/lop2/assets/js/picture-audio.js','shared/site-letter-games.js'];
@@ -9,7 +28,7 @@ function dependencies(html,prefix,before){
  const tags=scripts.filter(file=>file.endsWith('/picture-audio.js')?!html.includes('src="'+prefix+file):!html.includes(file.split('/').pop()+'?')&&!html.includes('src="'+prefix+file+'"')).map(file=>`<script src="${prefix+file}?v=${version}"></script>`).join('\n');
  if(tags)html=html.replace(before,tags+'\n$&');return html;
 }
-function transform(html,file){
+function letterTransform(html,file){
  const grade=Number(file.match(/^grade\/lop(\d+)\//)?.[1]);
  if(file==='grade/lop2/animals.html'){
   const before=/<script[^>]*src="[^"\n]*topics\/animals\.js[^>]*><\/script>/;
@@ -32,10 +51,11 @@ function transform(html,file){
  }
  return html.replace(/((?:src|href)=["'][^"'\s<>]*\/(?:site-letter-games|contact-footer|vocabulary-library|vocabulary-game|vocabulary-skills|letter-ladder(?:-core)?|learning-core|learning-effects|animals)\.(?:js|css))(?:\?[^"'\s<>]*)?/g,(_,asset)=>asset+'?v='+(/\/vocabulary-game\.css$/.test(asset)?'review-scroll-20261101':/\/(?:site-letter-games|vocabulary-game|letter-ladder(?:-core)?)\.(?:js|css)$/.test(asset)?'review-letters-20261031':/\/(?:letter-ladder|learning-effects)\.(?:js|css)$/.test(asset)?'ipad-balanced-20261031':/\/animals\.js$/.test(asset)?'pencil-20261114':/\/contact-footer\.js$/.test(asset)?'online-audio-20261028':/\/learning-effects\.js$/.test(asset)?'loading-smooth-20261028':/\/vocabulary-library\.js$/.test(asset)?'online-audio-20261028':/\/topics\/animals\.css$/.test(asset)&&html.includes('animals-shared.js')?'animals-pencil-20261029':version)).replace(/(picture-audio\.js)\?v=[^" ]+/g,file === 'grade/lop2/dates.html' ? '$1?v=calendar-cues-20261108' : '$1?v=loading-smooth-20261028');
 }
+function transform(html,file){return installWordPicker(letterTransform(html,file),file);}
 function run(){
  const files=[];for(const folder of ['grade','templates']){const walk=dir=>{for(const e of fs.readdirSync(path.join(root,dir),{withFileTypes:true})){const f=path.posix.join(dir,e.name);if(e.isDirectory())walk(f);else if(f.endsWith('.html'))files.push(f);}};walk(folder);}
  files.push(...fs.readdirSync(root).filter(f=>f.endsWith('.html')));
  let count=0;for(const file of files){const full=path.join(root,file),before=fs.readFileSync(full,'utf8'),after=transform(before,file);if(after!==before){fs.writeFileSync(full,after);count++;}}
  console.log('Integrated shared letter game into '+count+' pages/templates.');
 }
-module.exports={transform,run};if(require.main===module)run();
+module.exports={transform,installWordPicker,run};if(require.main===module)run();

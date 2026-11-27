@@ -16,8 +16,9 @@
     function pause(){clearTimeout(timer);if(openedAt!==null&&q()&&!q().result){q().elapsed+=Math.max(0,performance.now()-openedAt);save();}openedAt=null;}
     function arm(){pause();if(!active||document.hidden||!q()||q().result)return;openedAt=performance.now();const remaining=Math.max(0,10000-q().elapsed);if(revealButton)revealButton.hidden=remaining>0;timer=setTimeout(()=>{pause();if(revealButton&&active&&!document.hidden&&!q().result)revealButton.hidden=false;},remaining);}
     function start(ids){pause();round={version:1,index:0,tasks:shuffle(ids||words.map(w=>w.key||w.id)).map(id=>({id,errors:0,draft:'',elapsed:0,result:null}))};save();render();}
+    const pickWords=window.DanhWordPicker.button({words,max:8,onStart:chosen=>start(chosen.map(word=>word.key||word.id))});
     function render(){
-      pause();stage.replaceChildren();
+      pause();stage.replaceChildren(pickWords);
       if(!round){start();return;}
       if(round.index===round.tasks.length){
         stage.append(el('h3','Hoàn thành lượt '+(context?'dùng từ!':'ôn!')));

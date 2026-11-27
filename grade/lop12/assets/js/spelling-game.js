@@ -30,8 +30,9 @@ window.DanhGrade12Spelling = function ({stage, words, unitId}) {
   const button = (label,run,cls='g6-secondary') => {const b=el('button',label,cls);b.type='button';b.addEventListener('click',run);return b;};
   const effect = name => window.DanhVocabularyGame.feedback(name,stage);
   function start(ids) {state=fresh(ids);save();render();effect('start');}
+  const pickWords = window.DanhWordPicker.button({words,onStart:chosen=>start(chosen.map(word=>word.id))});
   function render(focus=false) {
-    stage.replaceChildren();
+    stage.replaceChildren(pickWords);
     if (state.position >= state.order.length) {
       const values=state.order.map(id=>state.entries[id]);
       stage.append(el('h3','Hoàn thành lượt gõ từ!'),el('p',`Đúng ngay: ${values.filter(e=>e.outcome==='first').length} · Tự sửa: ${values.filter(e=>e.outcome==='corrected').length} · Có gợi ý: ${values.filter(e=>e.outcome==='hinted').length} · Đã xem: ${values.filter(e=>e.outcome==='seen').length}`,'g12-result-counts'));

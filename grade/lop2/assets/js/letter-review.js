@@ -8,11 +8,22 @@
   const $=id=>document.getElementById(id),words=catalog(units),instances=new Map();let current,round,label='';
   const render=()=>{if(!current)return;current.render($('letter-review-stage'),current.game.state.active?.phase===4);$('letter-review-title').textContent='Chặng ghép chữ'+label;};
   function launch(active){
-   round=active;const ids=round.units,name=scope(ids,units,termSplit),pool=words.filter(w=>w.unitIds.some(id=>ids.includes(id))).map(w=>w.id);if(!pool.length){complete();return;}
+   round=active;const ids=round.units,name=scope(ids,units,termSplit);
+   const targets=Array.isArray(round.wordKeys)?new Set(round.wordKeys.map(key=>{
+    const [unitId,wordId]=key.split(':'),word=units.find(unit=>unit.id===unitId)?.words.find(word=>String(word.id)===wordId);
+    return word&&normal(word.name)+'|'+normal(word.meaning);
+   })):null;
+   const pool=words.filter(w=>w.unitIds.some(id=>ids.includes(id))&&(!targets||targets.has(normal(w.name)+'|'+normal(w.meaning)))).map(w=>w.id);
+   if(!pool.length){complete();return;}
    label=name==='review-term1'?' · Học kỳ 1':name==='review-term2'?' · Học kỳ 2':'';
-   if(!instances.has(name))instances.set(name,root.DanhLetterLadder.mount({topic:name,words,storage:root.DanhLearners.storage,selected:()=>pool,effects:root.DanhLearningEffects,allowStandalone:false,grade:Number(document.body.dataset.grade)||2,
-    chooseGroup:ranked=>root.DanhLetterLadderCore.reviewGroup(ranked,current.game.state.history),goSpelling:render,rerender:render,onComplete:result=>complete(result)}));
-   current=instances.get(name);const game=current.game,a=game.state.active;
+   if(!instances.has(name)){
+    const instance={};
+    instance.ladder=root.DanhLetterLadder.mount({topic:name,words,storage:root.DanhLearners.storage,selected:()=>instance.pool,effects:root.DanhLearningEffects,allowStandalone:false,grade:Number(document.body.dataset.grade)||2,
+     chooseGroup:ranked=>instance.custom?ranked:root.DanhLetterLadderCore.reviewGroup(ranked,instance.ladder.game.state.history),goSpelling:render,rerender:render,onComplete:result=>complete(result)});
+    instances.set(name,instance);
+   }
+   const instance=instances.get(name);instance.pool=pool;instance.custom=!!targets;
+   current=instance.ladder;const game=current.game,a=game.state.active;
    if(a?.integratedRound!==round.id){if(a?.integratedRound||a?.phase===4&&a.index===a.tasks.length)game.start(pool);}
    open();render();game.state.active.integratedRound=round.id;game.save();$('letter-review-title').focus({preventScroll:true});
   }

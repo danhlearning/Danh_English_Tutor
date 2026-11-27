@@ -325,10 +325,11 @@ const speechTimeoutMs = window.DanhYoungSpeech.timeoutFor();
   let countIdx = 0;
   let countTimer = null;
   let countList = [];
+  let countPool = countGameQuestions;
   let countCorrectCount = 0;
 
   function initCountGame() {
-    countList = shuffleArray(countGameQuestions);
+    countList = shuffleArray(countPool);
     countIdx = 0;
     countCorrectCount = 0;
     updateCountScore();
@@ -414,6 +415,17 @@ const speechTimeoutMs = window.DanhYoungSpeech.timeoutFor();
   }
 
   document.addEventListener('DOMContentLoaded', () => {
+    const choices = countGameQuestions.map(question => {
+      const word = animalsList.find(word => word.name.toLowerCase() === question.itemSingular);
+      return {term: question.itemSingular, meaning: word?.meaning, question};
+    });
+    document.getElementById('count-counter-text').before(window.DanhWordPicker.button({
+      words: choices,
+      onStart: chosen => {
+        countPool = chosen.map(word => word.question);
+        initCountGame();
+      }
+    }));
     document.getElementById('count-sentence-input').addEventListener('keydown', event => {
       if (event.key === 'Enter' && !event.repeat && !event.isComposing) {
         event.preventDefault(); checkCountSentence();
