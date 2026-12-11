@@ -64,7 +64,8 @@
     { name: 'Water', emoji: '💧', ipa: '/ˈwɔːtər/', meaning: 'Nước Lọc', sentence: 'I drink water.', hex: '#42A5F5' },
     { name: 'Juice', emoji: '🧃', ipa: '/dʒuːs/', meaning: 'Nước Ép Trái Cây', sentence: 'I drink juice.', hex: '#FF9800' },
     { name: 'Tea', emoji: '🍵', ipa: '/tiː/', meaning: 'Trà', sentence: 'I drink tea.', hex: '#4CAF50' },
-    { name: 'Cookie', emoji: '🍪', ipa: '/ˈkʊki/', meaning: 'Bánh Quy', sentence: 'I want a cookie.', hex: '#8D6E63' }
+    { name: 'Cookie', emoji: '🍪', ipa: '/ˈkʊki/', meaning: 'Bánh Quy', sentence: 'I want a cookie.', hex: '#8D6E63' },
+    { name: "Peas", meaning: "đậu Hà Lan", ipa: "/piːz/", sentence: "I like peas.", hex: "#508789", emoji: "🫛" },
   ];
   window.DanhAdamVocabulary = foodVocabulary;
   window.DanhPencil?.apply('fooddrinks', foodVocabulary);
@@ -91,7 +92,8 @@
     { emoji: '🥗', vietnamese: 'Tôi ăn salad.', hint: 'Tôi + ăn + [Món ăn]', answer: 'I eat salad' },
     { emoji: '🍵', vietnamese: 'Tôi uống trà.', hint: 'Tôi + uống + [Đồ uống]', answer: 'I drink tea' },
     { emoji: '🍪', vietnamese: 'Tôi muốn một chiếc bánh quy.', hint: 'Tôi + muốn + [Một chiếc bánh]', answer: 'I want a cookie' },
-    { emoji: '🥪', vietnamese: 'Tôi ăn một chiếc bánh kẹp.', hint: 'Tôi + ăn + [Một chiếc bánh]', answer: 'I eat a sandwich' }
+    { emoji: '🥪', vietnamese: 'Tôi ăn một chiếc bánh kẹp.', hint: 'Tôi + ăn + [Một chiếc bánh]', answer: 'I eat a sandwich' },
+    { target: "peas", prompt: "Tôi thích đậu Hà Lan.", vietnamese: "Tôi thích đậu Hà Lan.", hint: "I like + món ăn", answer: "I like peas." },
   ];
   window.DanhPencil?.questions('fooddrinks', sentenceQuestions, foodVocabulary);
 

@@ -132,7 +132,8 @@
         <ellipse cx="70" cy="58" rx="10" ry="18" fill="#81D4FA" stroke="#0288D1" stroke-width="2" transform="rotate(120 70 58)"/>
         <rect x="46" y="45" width="8" height="45" fill="#455A64"/>
         <ellipse cx="50" cy="92" rx="20" ry="5" fill="#607D8B"/>
-      </svg>`, ipa: '/fæn/', meaning: 'Quạt máy', sentence: "Turn on the fan, it's hot.", hex: '#4FC3F7' }
+      </svg>`, ipa: '/fæn/', meaning: 'Quạt máy', sentence: "Turn on the fan, it's hot.", hex: '#4FC3F7' },
+    { name: "Doormat", meaning: "thảm chùi chân", ipa: "/ˈdɔːr.mæt/", sentence: "The doormat is by the door.", hex: "#508789", svg: "🚪" },
   ];
   window.DanhPencil?.apply('householditems', vocabList);
 
@@ -154,7 +155,8 @@
     { svg: vocabList[12].svg, vietnamese: 'Mẹ đang nấu ăn trên bếp.', hint: 'Mẹ + đang nấu ăn + trên + bếp', answer: 'Mom is cooking on the stove' },
     { svg: vocabList[13].svg, vietnamese: 'Quần áo của tôi ở trong tủ.', hint: 'Quần áo của tôi + thì + ở trong + tủ', answer: 'My clothes are in the wardrobe' },
     { svg: vocabList[14].svg, vietnamese: 'Điện thoại đang reo.', hint: 'Điện thoại + đang + reo', answer: 'The telephone is ringing' },
-    { svg: vocabList[15].svg, vietnamese: 'Hãy bật quạt lên, trời nóng quá.', hint: "Bật + quạt + trời nóng quá", answer: "Turn on the fan it's hot" }
+    { svg: vocabList[15].svg, vietnamese: 'Hãy bật quạt lên, trời nóng quá.', hint: "Bật + quạt + trời nóng quá", answer: "Turn on the fan it's hot" },
+    { target: "doormat", prompt: "Tấm thảm chùi chân ở trước cửa.", vietnamese: "Tấm thảm chùi chân ở trước cửa.", hint: "The + đồ vật + is by the door", answer: "The doormat is by the door." },
   ];
   window.DanhPencil?.questions('householditems', sentenceQuestions, vocabList);
 

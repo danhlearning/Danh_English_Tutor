@@ -138,7 +138,8 @@ window.DanhDatesRecording = text => {
     { num: 'Sep', name: 'September', ipa: '/sɛpˈtɛmbə/', meaning: 'Tháng 9', hex: '#3182CE', category: 'month' },
     { num: 'Oct', name: 'October', ipa: '/ɒkˈtəʊbə/', meaning: 'Tháng 10', hex: '#ED8936', category: 'month' },
     { num: 'Nov', name: 'November', ipa: '/nəʊˈvɛmbə/', meaning: 'Tháng 11', hex: '#38A169', category: 'month' },
-    { num: 'Dec', name: 'December', ipa: '/dɪˈsɛmbə/', meaning: 'Tháng 12', hex: '#9F7AEA', category: 'month' }
+    { num: 'Dec', name: 'December', ipa: '/dɪˈsɛmbə/', meaning: 'Tháng 12', hex: '#9F7AEA', category: 'month' },
+    { num: "T7–CN", name: "Weekend", ipa: "/ˈwiːk.end/", meaning: "Cuối tuần", hex: "#508789", category: "period", sentence: "I play on the weekend." },
   ];
 
 
@@ -194,7 +195,8 @@ window.DanhDatesRecording = text => {
     { main: '09/09', sub: 'Ngày 9 tháng 9', target: 'September 9th', answer: 'It is September 9th' },
     { main: '10/10', sub: 'Ngày 10 tháng 10', target: 'October 10th', answer: 'It is October 10th' },
     { main: '15/11', sub: 'Ngày 15 tháng 11', target: 'November 15th', answer: 'It is November 15th' },
-    { main: '24/12', sub: 'Ngày 24 tháng 12', target: 'December 24th', answer: 'It is December 24th' }
+    { main: '24/12', sub: 'Ngày 24 tháng 12', target: 'December 24th', answer: 'It is December 24th' },
+    { main: "T7–CN", sub: "Bây giờ là cuối tuần.", target: "the weekend", answer: "It is the weekend" },
   ];
 
 
@@ -221,7 +223,7 @@ window.DanhDatesRecording = text => {
         <div class="phonetic">${item.ipa}</div>
         <div class="meaning">${item.meaning}</div>
         <div class="example-box">
-          <b>Ví dụ:</b> <i>"${item.category === 'day' ? 'See you on ' + item.name : 'My birthday is in ' + item.name}."</i>
+          <b>Ví dụ:</b> <i>"${item.sentence || (item.category === 'day' ? 'See you on ' + item.name : 'My birthday is in ' + item.name) + '.'}"</i>
         </div>
         <button class="audio-btn" onclick="speak('${item.name}')">🔊</button>
       `;

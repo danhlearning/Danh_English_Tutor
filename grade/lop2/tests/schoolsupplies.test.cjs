@@ -14,10 +14,10 @@ const words = array('schoolSupplies'), questions = array('countGameQuestions');
 const ids = words.map(w => w.name.toLowerCase());
 const key = 'danh.learning.schoolsupplies.v1', archive = 'danh.learning.schoolsupplies.before-short-words.v1';
 const retired = ['eraser', 'pencil case', 'calculator', 'paperclip', 'dictionary', 'highlighter', 'protractor'];
-test('18 short words retain their names and counting uses only active pictures', () => {
-  assert.deepEqual(ids, ['pencil','pen','ruler','book','school bag','scissors','glue','crayon','chair','blackboard','paper','folder','globe','compass','paintbrush','palette','stapler','backpack']);
+test('19 words retain their names and counting uses only active pictures', () => {
+  assert.deepEqual(ids, ['pencil','pen','ruler','book','school bag','scissors','glue','crayon','chair','blackboard','paper','folder','globe','compass','paintbrush','palette','stapler','backpack','clipboard']);
   assert(!ids.some(id => retired.includes(id)));
-  assert.equal(questions.length, 13);
+  assert.equal(questions.length, 14);
   assert(questions.every(q => ids.includes(q.itemSingular)));
 });
 test('Changing a saved selection archives its full original and keeps surviving IDs', () => {

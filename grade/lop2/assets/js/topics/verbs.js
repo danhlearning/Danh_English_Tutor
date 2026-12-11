@@ -64,7 +64,17 @@
     { name: 'Sit', emoji: '🪑', ipa: '/sɪt/', meaning: 'Ngồi', sentence: 'Please sit down.', hex: '#FDCB6E' },
     { name: 'Stand', emoji: '🧍', ipa: '/stænd/', meaning: 'Đứng', sentence: 'Stand up, please.', hex: '#4A90E2' },
     { name: 'Ride', emoji: '🚲', ipa: '/raɪd/', meaning: 'Đi (xe đạp)', sentence: 'I ride my bike to school.', hex: '#00B894' },
-    { name: 'Fly', emoji: '🪁', ipa: '/flaɪ/', meaning: 'Bay', sentence: 'The kite flies high in the sky.', hex: '#4ECDC4' }
+    { name: 'Fly', emoji: '🪁', ipa: '/flaɪ/', meaning: 'Bay', sentence: 'The kite flies high in the sky.', hex: '#4ECDC4' },
+    { name: "Clap", meaning: "vỗ tay", ipa: "/klæp/", sentence: "I can clap.", hex: "#508789" },
+    { name: "Wave", meaning: "vẫy tay", ipa: "/weɪv/", sentence: "I can wave to say hello.", hex: "#508789" },
+    { name: "Push", meaning: "đẩy", ipa: "/pʊʃ/", sentence: "I push the shopping cart.", hex: "#508789" },
+    { name: "Pull", meaning: "kéo", ipa: "/pʊl/", sentence: "I can pull the toy wagon.", hex: "#508789" },
+    { name: "Carry", meaning: "mang, bê", ipa: "/ˈkær.i/", sentence: "I carry the books.", hex: "#508789" },
+    { name: "Catch", meaning: "bắt, đón lấy", ipa: "/kætʃ/", sentence: "I can catch the ball.", hex: "#508789" },
+    { name: "Throw", meaning: "ném", ipa: "/θroʊ/", sentence: "I can throw the ball.", hex: "#508789" },
+    { name: "Kick", meaning: "đá", ipa: "/kɪk/", sentence: "I kick the ball.", hex: "#508789" },
+    { name: "Wash", meaning: "rửa", ipa: "/wɑːʃ/", sentence: "I wash my hands.", hex: "#508789" },
+    { name: "Sweep", meaning: "quét", ipa: "/swiːp/", sentence: "I sweep the floor.", hex: "#508789" },
   ];
   window.DanhPencil?.apply('verbs', verbVocabulary);
 
@@ -100,7 +110,17 @@
     { target: 'listen command', emoji: '🎧', prompt: 'Hãy lắng nghe cô giáo. (Câu mệnh lệnh)', answer: 'Listen to the teacher', altAnswer: 'listen to the teacher.' },
     { target: 'stand negative', emoji: '🧍', prompt: 'Đừng đứng lên. (Câu mệnh lệnh phủ định)', answer: `Don't stand up`, altAnswer: 'do not stand up' },
     { target: 'like to play', emoji: '⚽', prompt: 'Tôi thích chơi bóng đá. (Dùng "I like to...")', answer: 'I like to play football', altAnswer: 'i like playing football' },
-    { target: 'dance well', emoji: '💃', prompt: 'Cô ấy có thể nhảy múa giỏi. (Dùng "She can...")', answer: 'She can dance well', altAnswer: 'she can dance well.' }
+    { target: 'dance well', emoji: '💃', prompt: 'Cô ấy có thể nhảy múa giỏi. (Dùng "She can...")', answer: 'She can dance well', altAnswer: 'she can dance well.' },
+    { target: "clap", prompt: "Tôi có thể vỗ tay.", answer: "I can clap.", altAnswer: "I can clap." },
+    { target: "wave", prompt: "Tôi có thể vẫy tay chào.", answer: "I can wave to say hello.", altAnswer: "I can wave to say hello." },
+    { target: "push", prompt: "Tôi đẩy xe mua hàng.", answer: "I push the shopping cart.", altAnswer: "I push the shopping cart." },
+    { target: "pull", prompt: "Tôi có thể kéo xe đồ chơi.", answer: "I can pull the toy wagon.", altAnswer: "I can pull the toy wagon." },
+    { target: "carry", prompt: "Tôi bê sách.", answer: "I carry the books.", altAnswer: "I carry the books." },
+    { target: "catch", prompt: "Tôi có thể bắt bóng.", answer: "I can catch the ball.", altAnswer: "I can catch the ball." },
+    { target: "throw", prompt: "Tôi có thể ném bóng.", answer: "I can throw the ball.", altAnswer: "I can throw the ball." },
+    { target: "kick", prompt: "Tôi đá bóng.", answer: "I kick the ball.", altAnswer: "I kick the ball." },
+    { target: "wash", prompt: "Tôi rửa tay.", answer: "I wash my hands.", altAnswer: "I wash my hands." },
+    { target: "sweep", prompt: "Tôi quét sàn nhà.", answer: "I sweep the floor.", altAnswer: "I sweep the floor." },
   ];
   window.DanhPencil?.questions('verbs', sentenceQuestions, verbVocabulary);
 

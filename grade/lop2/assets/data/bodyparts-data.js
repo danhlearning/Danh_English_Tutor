@@ -547,7 +547,9 @@ window.bodyPartsLesson = {
       ],
       "number": "singular",
       "imageDescription": "Gót chân"
-    }
+    },
+    {"id": "bottom", "name": "Bottom", "meaning": "Mông", "ipa": "/ˈbɑː.t̬əm/", "sentence": "This is my bottom.", "hex": "#508789", "svg": null, "singular": "bottom", "plural": "bottoms", "forms": ["bottom", "bottoms"], "number": "singular", "imageDescription": "Mông"},
+    {"id": "thigh", "name": "Thigh", "meaning": "Đùi", "ipa": "/θaɪ/", "sentence": "This is my thigh.", "hex": "#508789", "svg": null, "singular": "thigh", "plural": "thighs", "forms": ["thigh", "thighs"], "number": "singular", "imageDescription": "Đùi"}
   ],
   "questions": [
     {
@@ -967,12 +969,14 @@ window.bodyPartsLesson = {
       "acceptedAnswers": [
         "This is my heel"
       ]
-    }
+    },
+    {"id": "body-bottom", "vietnamese": "Đây là mông của tôi.", "hint": "This is my + bộ phận cơ thể", "answer": "This is my bottom", "imageWordId": "bottom", "targetWordIds": ["bottom"], "acceptedAnswers": ["This is my bottom"]},
+    {"id": "body-thigh", "vietnamese": "Đây là đùi của tôi.", "hint": "This is my + bộ phận cơ thể", "answer": "This is my thigh", "imageWordId": "thigh", "targetWordIds": ["thigh"], "acceptedAnswers": ["This is my thigh"]}
   ]
 };
 
 window.bodyPartsLesson.wordRecordings = Object.fromEntries(
-  window.bodyPartsLesson.vocabulary.map(({ name, id }) => [
+  window.bodyPartsLesson.vocabulary.filter(({ id }) => !['bottom', 'thigh'].includes(id)).map(({ name, id }) => [
     name.toLowerCase(),
     `shared/answer-audio/bodyparts-adam-20261114/${id}.mp3`
   ])

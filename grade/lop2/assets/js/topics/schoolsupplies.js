@@ -62,7 +62,8 @@
     { num: 18, name: 'Paintbrush', ipa: '/ˈpeɪntˌbrʌʃ/', meaning: 'Cọ vẽ', emoji: '🖌️', hex: '#ED8936' },
     { num: 19, name: 'Palette', ipa: '/ˈpælɪt/', meaning: 'Khay pha màu', emoji: '🎨', hex: '#ECC94B' },
     { num: 21, name: 'Stapler', ipa: '/ˈsteɪplər/', meaning: 'Cái dập ghim', emoji: '📌', hex: '#3182CE' },
-    { num: 25, name: 'Backpack', ipa: '/ˈbækˌpæk/', meaning: 'Balo học sinh', emoji: '🎒', hex: '#DD6B20' }
+    { num: 25, name: 'Backpack', ipa: '/ˈbækˌpæk/', meaning: 'Balo học sinh', emoji: '🎒', hex: '#DD6B20' },
+    { name: "Clipboard", meaning: "bảng kẹp giấy", ipa: "/ˈklɪp.bɔːrd/", sentence: "I use a clipboard.", hex: "#508789", emoji: "📋", num: 26 },
   ];
   window.DanhPencil?.apply('schoolsupplies', schoolSupplies);
 
@@ -81,7 +82,8 @@
     { count: 2, itemSingular: 'globe', itemPlural: 'globes', emoji: '🌐' },
     { count: 4, itemSingular: 'paintbrush', itemPlural: 'paintbrushes', emoji: '🖌️' },
     { count: 6, itemSingular: 'folder', itemPlural: 'folders', emoji: '📁' },
-    { count: 5, itemSingular: 'chair', itemPlural: 'chairs', emoji: '🪑' }
+    { count: 5, itemSingular: 'chair', itemPlural: 'chairs', emoji: '🪑' },
+    { count: 1, itemSingular: "clipboard", itemPlural: "clipboards", emoji: "📋" },
   ];
   window.DanhPencil?.questions('schoolsupplies', countGameQuestions, schoolSupplies);
 

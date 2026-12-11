@@ -1,4 +1,4 @@
-/* Slow study reading and a livelier game voice, both at natural pitch. */
+/* Young-learner speech at natural pitch. Game rates come from the current lesson. */
 (() => {
   'use strict';
   const rate = 0.82;

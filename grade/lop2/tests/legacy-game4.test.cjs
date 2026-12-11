@@ -19,21 +19,24 @@ function element() {
   };
 }
 
-test('Game 4 cũ: sai, sửa đúng, xem đáp án, tổng kết và chơi lại', () => {
+test('Game 4 cũ: sai, nghe câu đã sửa đúng rồi tự chuyển, xem đáp án và chơi lại', async () => {
   const nodes = Object.fromEntries(
     ['count-sentence-input', 'count-feedback', 'count-score', 'count-counter-text'].map(id => [id, element()])
   );
   const controls = { check: element(), reveal: element() };
   nodes['count-sentence-input'].parentElement = element();
   nodes['game-count'] = {
+    classList: { contains: value => value === 'active' },
     querySelector(selector) { return selector.includes('checkCountSentence') ? controls.check : controls.reveal; }
   };
   const document = {
     getElementById(id) { return nodes[id]; },
-    createElement() { return element(); }
+    createElement() { return element(); },
+    addEventListener() {}
   };
   const window = { speechSynthesis: { cancel() {} } };
-  vm.runInNewContext(script, { document, window });
+  let allowAdvance, finishSpeech;
+  vm.runInNewContext(script, { document, window, setTimeout: fn => { allowAdvance = fn; } });
   let index = 0;
   const questions = [{ answer: 'The cat is happy.' }, { answer: 'The dog is happy.' }];
   const game = window.DanhLegacyGame4.create({
@@ -48,7 +51,7 @@ test('Game 4 cũ: sai, sửa đúng, xem đáp án, tổng kết và chơi lại
     },
     answers: item => [item.answer],
     primary: item => item.answer,
-    speak() {},
+    speak() { return new Promise(resolve => { finishSpeech = resolve; }); },
     sound() {}
   });
   game.open();
@@ -62,7 +65,12 @@ test('Game 4 cũ: sai, sửa đúng, xem đáp án, tổng kết và chơi lại
   game.check();
   assert.match(nodes['count-score'].textContent, /Sửa đúng 1/);
   const next = nodes['count-sentence-input'].parentElement.children[0];
-  next.handlers.click();
+  assert.equal(next.hidden, true);
+  allowAdvance();
+  await Promise.resolve();
+  assert.equal(index, 0);
+  finishSpeech();
+  await new Promise(resolve => setImmediate(resolve));
   assert.equal(index, 1);
   game.reveal();
   game.reveal();

@@ -4,7 +4,7 @@
 
 ## Kết quả cần đạt
 
-Mỗi thẻ từ phát đúng từ hoặc cụm từ tiếng Anh hiển thị trên thẻ bằng giọng **Adam – Dominant, Firm** của ElevenLabs, tốc độ tạo **0,7×**. Mỗi từ hoặc cụm từ có tệp MP3 riêng. Khi được yêu cầu làm mẫu câu, mỗi câu cũng có tệp riêng.
+Mỗi thẻ từ phát đúng từ hoặc cụm từ tiếng Anh hiển thị trên thẻ bằng giọng **Adam – Dominant, Firm** của ElevenLabs với phát âm tiếng Anh Mỹ, tốc độ tạo **0,7×**. Mỗi từ hoặc cụm từ có tệp MP3 riêng. Khi được yêu cầu làm mẫu câu, mỗi câu cũng có tệp riêng.
 
 Ghi nhận nguồn và kết quả kiểm tra của từng tệp. Giữ URL, nội dung, bố cục, tiến độ và lượt học đang dở theo phạm vi yêu cầu. Dùng chung cơ chế thẻ, phát âm và tải trước đang có trong dự án.
 
@@ -26,11 +26,11 @@ Ghi nhận nguồn và kết quả kiểm tra của từng tệp. Giữ URL, n�
 
 ## 3. Tạo từng bản thu trên ElevenLabs
 
-1. Mở Text to Speech bằng phiên được phép sử dụng. Chọn giọng **Adam – Dominant, Firm**. Đợt trước đã dùng **Eleven Multilingual v2**.
+1. Mở Text to Speech bằng phiên được phép sử dụng. Chọn giọng **Adam – Dominant, Firm**. Dùng **Eleven Turbo v2**, model chỉ hỗ trợ tiếng Anh.
 2. Chọn tốc độ **0,7×** trong ElevenLabs trước khi tạo. Sau thao tác, kiểm tra giá trị hiển thị và tên tệp tải về. Đợt trước tên tệp có `sp70`. Nếu tệp thể hiện tốc độ khác, kiểm tra cài đặt và tạo lại mục đó.
-3. Với từ vựng, dùng mô hình hỗ trợ nhập IPA (ví dụ Eleven Flash v2 với thẻ `phoneme`) và nhập phiên âm đích của **một từ hoặc một cụm từ** theo dữ liệu trên thẻ. Tạo và tải MP3 riêng cho từng mục. Với mẫu câu, nhập và tạo từng câu riêng. Không ghép nhiều mục trong một lượt tạo.
+3. Nhập nguyên văn **một từ hoặc một cụm từ tiếng Anh** trên thẻ, tạo và tải một MP3 cho mục đó. Với mẫu câu, nhập và tạo từng câu riêng. Không nhập IPA để tạo giọng.
 4. Ghi ngay từ đích, nội dung đã nhập, thời điểm hoặc tên tệp nguồn, giọng, model và tốc độ. Đối chiếu tệp vừa tải với đúng lượt vừa tạo trước khi chuyển sang mục tiếp theo.
-5. Trường hợp phát âm sai hoặc tên ngắn dễ nhầm, tạo lại mục đó và kiểm tra. Nếu dùng cách viết đồng âm để gợi đúng âm, chỉ dùng khi phát âm thực sự trùng trong ngữ cảnh, ghi rõ chữ đã nhập và từ đích trong danh mục, và yêu cầu người nghe kiểm tra khi chưa xác minh được. Ví dụ thử nghiệm trước đây dùng “Thai” để tạo âm /taɪ/ cho **tie** nghĩa là cà vạt. Trường hợp này cần kiểm tra nghe, vì kết quả nhận dạng từ đồng âm không tự xác nhận được ý nghĩa.
+5. Khi phát hiện bản thu đọc sai, tạo lại từ nguyên văn tiếng Anh và kiểm tra tệp mới.
 
 Trước khi dùng công cụ tạo âm hoặc tự động hóa trình duyệt, kiểm tra đúng tài khoản, giọng và mức credit đang có. Làm theo các quy tắc cấp phép và công cụ áp dụng trong phiên làm việc.
 
@@ -54,7 +54,7 @@ Trước khi dùng công cụ tạo âm hoặc tự động hóa trình duyệt,
 
 ## 6. Nghiệm thu trước khi báo hoàn thành
 
-- **Nội dung âm**. Mỗi MP3 giải mã được, không im lặng hoặc méo và không bị cắt. Nghe từng tệp cuối để đối chiếu từng âm vị, trọng âm chính/phụ và biến thể giọng với IPA trên thẻ. Ghi IPA đích và kết quả nghe trong danh mục. Nhận dạng đúng chữ và IPA đã nhập vào công cụ chỉ là thông tin bổ trợ. Giữ bản chưa nghe xác minh hoặc có kết quả mâu thuẫn ở trạng thái chờ duyệt trước khi gắn vào website.
+- **Nội dung âm**. Kiểm tra MP3 giải mã được, có tiếng, đọc rõ đúng từng chữ, đủ âm tiết và tự nhiên theo giọng Anh Mỹ. Ghi những bước đã xác minh và phần cần nghe kiểm tra thêm trong danh mục.
 - **Đường phát thực tế**. Đối chiếu từng thẻ với đúng tên và URL tệp, kiểm tra tốc độ phát thực tế. Khi thay tệp, kiểm tra nội dung được trả về là tệp mới, kể cả khi có cache.
 - **Thao tác thẻ**. Thử ít nhất thẻ đầu và cuối, vùng ảnh, chữ và khoảng trống, chuột hoặc chạm và Enter/Space. Xác nhận một thao tác phát một lần, không cộng điểm, lật thẻ hoặc chuyển câu.
 - **Vòng học và âm thanh**. Kiểm tra trả lời đúng, tự sửa đúng và câu kế tiếp khi thuộc phạm vi công việc. Kiểm tra không tự đọc khi mở hoặc khôi phục, tải trước im lặng, tắt âm, thao tác lặp, đổi hoặc ẩn tab và lỗi mạng. Với màn hình máy tính bảng có thay đổi liên quan, kiểm tra cả dọc và ngang.

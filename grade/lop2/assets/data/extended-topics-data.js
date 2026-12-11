@@ -2,6 +2,8 @@
 (() => {
   'use strict';
   const svg = (body, background = '#f1f8ff') => `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" aria-hidden="true"><rect x="3" y="3" width="114" height="114" rx="20" fill="${background}"/>${body}</svg>`;
+  const art = path => svg(`<image href="${path}" x="7" y="7" width="106" height="106"/>`);
+  const pencil = (id, version = 'v1') => art(`./assets/images/pencil/${id}-${version}.webp`);
   const photoVisual = path => `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" aria-hidden="true"><image href="./assets/images/approved/${path}-photo-v1.webp" width="120" height="120"/></svg>`;
   const circle = (x, y, r, fill, extra = '') => `<circle cx="${x}" cy="${y}" r="${r}" fill="${fill}" ${extra}/>`;
   const rect = (x, y, w, h, fill, rx = 4, extra = '') => `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${rx}" fill="${fill}" ${extra}/>`;
@@ -119,15 +121,17 @@
     ['Old','cũ','/əʊld/',adjectiveVisual('old')], ['New','mới','/njuː/',adjectiveVisual('new')],
     ['Clean','sạch','/kliːn/',adjectiveVisual('clean')], ['Dirty','bẩn','/ˈdɜːti/',adjectiveVisual('dirty')],
     ['Hot','nóng','/hɒt/',adjectiveVisual('hot')], ['Cold','lạnh','/kəʊld/',adjectiveVisual('cold')],
-    ['Fast','nhanh','/fɑːst/',adjectiveVisual('fast')], ['Slow','chậm','/sləʊ/',adjectiveVisual('slow')]
+    ['Fast','nhanh','/fɑːst/',adjectiveVisual('fast')], ['Slow','chậm','/sləʊ/',adjectiveVisual('slow')],
+    ["Heavy", "nặng", "/ˈhev.i/", pencil("adjectives/heavy", "pencil-20261210")],
   ];
-  const adjectiveNouns = { big:['ball','Quả bóng to.'], small:['ball','Quả bóng nhỏ.'], long:['pencil','Bút chì dài.'], short:['pencil','Bút chì ngắn.'], old:['box','Chiếc hộp cũ.'], new:['box','Chiếc hộp mới.'], clean:['box','Chiếc hộp sạch.'], dirty:['box','Chiếc hộp bẩn.'], hot:['tea','Trà nóng.'], cold:['water','Nước lạnh.'], fast:['car','Chiếc xe chạy nhanh.'], slow:['car','Chiếc xe chạy chậm.'] };
+  const adjectiveNouns = { big:['ball','Quả bóng to.'], small:['ball','Quả bóng nhỏ.'], long:['pencil','Bút chì dài.'], short:['pencil','Bút chì ngắn.'], old:['box','Chiếc hộp cũ.'], new:['box','Chiếc hộp mới.'], clean:['box','Chiếc hộp sạch.'], dirty:['box','Chiếc hộp bẩn.'], hot:['tea','Trà nóng.'], cold:['water','Nước lạnh.'], fast:['car','Chiếc xe chạy nhanh.'], slow:['car','Chiếc xe chạy chậm.'], heavy:['book','Quyển sách này nặng.'] };
   const adjectiveSentences = Object.entries(adjectiveNouns).map(([id, [noun, vietnamese]]) => [id, vietnamese, `The ${noun} is ${id}.`]);
   const shapes = [
     ['Circle','hình tròn','/ˈsɜːkəl/',shapeVisual('circle')], ['Square','hình vuông','/skweə/',shapeVisual('square')],
     ['Triangle','hình tam giác','/ˈtraɪæŋɡəl/',shapeVisual('triangle')], ['Rectangle','hình chữ nhật','/ˈrek.tæŋ.ɡəl/',shapeVisual('rectangle')],
     ['Oval','hình bầu dục','/ˈəʊvəl/',shapeVisual('oval')], ['Star','hình ngôi sao','/stɑː/',shapeVisual('star')],
-    ['Heart','hình trái tim','/hɑːt/',shapeVisual('heart')], ['Diamond','hình thoi','/ˈdaɪəmənd/',shapeVisual('diamond')]
+    ['Heart','hình trái tim','/hɑːt/',shapeVisual('heart')], ['Diamond','hình thoi','/ˈdaɪəmənd/',shapeVisual('diamond')],
+    ["Hexagon", "hình lục giác", "/ˈhek.sə.ɡɑːn/", svg('<polygon points="34,16 86,16 110,60 86,104 34,104 10,60" fill="#b3cf92" stroke="#57744d" stroke-width="4"/>')],
   ];
   const toys = [
     ['Ball','quả bóng','/bɔːl/',toyVisual('ball')], ['Doll','búp bê','/dɒl/',toyVisual('doll')],
@@ -135,19 +139,22 @@
     ['Robot','người máy đồ chơi','/ˈrəʊ.bɒt/',toyVisual('robot')], ['Toy car','ô tô đồ chơi','/tɔɪ kɑː/',toyVisual('toy-car')],
     ['Train','tàu hỏa đồ chơi','/treɪn/',toyVisual('train')], ['Yo-yo','con quay yo-yo','/ˈjəʊ.jəʊ/',toyVisual('yo-yo')],
     ['Puzzle','trò ghép hình','/ˈpʌz.əl/',toyVisual('puzzle')], ['Blocks','các khối xếp hình','/blɒks/',toyVisual('blocks')],
-    ['Drum','trống đồ chơi','/drʌm/',toyVisual('drum')], ['Boat','thuyền đồ chơi','/bəʊt/',toyVisual('boat')]
+    ['Drum','trống đồ chơi','/drʌm/',toyVisual('drum')], ['Boat','thuyền đồ chơi','/bəʊt/',toyVisual('boat')],
+    ["Spinning top", "con quay", "/ˈspɪn.ɪŋ tɑːp/", pencil("toys/spinning-top", "pencil-20261210")],
   ];
   const weather = [
     ['Sunny','có nắng','/ˈsʌn.i/',weatherVisual('sunny')], ['Rainy','có mưa','/ˈreɪ.ni/',weatherVisual('rainy')],
     ['Cloudy','nhiều mây','/ˈklaʊ.di/',weatherVisual('cloudy')], ['Windy','có gió','/ˈwɪn.di/',weatherVisual('windy')],
     ['Snowy','có tuyết','/ˈsnəʊ.i/',weatherVisual('snowy')], ['Stormy','có bão','/ˈstɔː.mi/',weatherVisual('stormy')],
-    ['Foggy','có sương mù','/ˈfɒɡ.i/',weatherVisual('foggy')], ['Hot','nóng','/hɒt/',weatherVisual('hot')]
+    ['Foggy','có sương mù','/ˈfɒɡ.i/',weatherVisual('foggy')], ['Hot','nóng','/hɒt/',weatherVisual('hot')],
+    ["Dry", "khô ráo", "/draɪ/", pencil("weather/dry", "pencil-20261210")],
   ];
   const rooms = [
     ['Bedroom','phòng ngủ','/ˈbed.ruːm/',photoVisual('rooms/bedroom')], ['Bathroom','phòng tắm','/ˈbɑːθ.ruːm/',photoVisual('rooms/bathroom')],
     ['Kitchen','nhà bếp','/ˈkɪtʃ.ən/',photoVisual('rooms/kitchen')], ['Living room','phòng khách','/ˈlɪv.ɪŋ ruːm/',photoVisual('rooms/living-room')],
     ['Dining room','phòng ăn','/ˈdaɪ.nɪŋ ruːm/',photoVisual('rooms/dining-room')], ['Study','phòng học/làm việc','/ˈstʌd.i/',photoVisual('rooms/study')],
-    ['Garage','nhà để xe','/ˈɡær.ɑːʒ/',photoVisual('rooms/garage')]
+    ['Garage','nhà để xe','/ˈɡær.ɑːʒ/',photoVisual('rooms/garage')],
+    ["Laundry room", "phòng giặt", "/ˈlɑːn.dri ruːm/", pencil("rooms/laundry-room", "pencil-20261210")],
   ];
   const transport = [
     ['Car','ô tô','/kɑː/',photoVisual('transport/car')], ['Bus','xe buýt','/bʌs/',photoVisual('transport/bus')],
@@ -155,12 +162,11 @@
     ['Plane','máy bay','/pleɪn/',photoVisual('transport/plane')], ['Boat','thuyền','/bəʊt/',photoVisual('transport/boat')],
     ['Ship','tàu thủy','/ʃɪp/',photoVisual('transport/ship')], ['Taxi','xe taxi','/ˈtæk.si/',photoVisual('transport/taxi')],
     ['Motorbike','xe máy','/ˈməʊ.tə.baɪk/',photoVisual('transport/motorbike')], ['Truck','xe tải','/trʌk/',photoVisual('transport/truck')],
-    ['Helicopter','trực thăng','/ˈhel.ɪˌkɒp.tə/',photoVisual('transport/helicopter')], ['Scooter','xe trượt','/ˈskuː.tə/',photoVisual('transport/scooter')]
+    ['Helicopter','trực thăng','/ˈhel.ɪˌkɒp.tə/',photoVisual('transport/helicopter')], ['Scooter','xe trượt','/ˈskuː.tə/',photoVisual('transport/scooter')],
+    ["Sailboat", "thuyền buồm", "/ˈseɪl.boʊt/", pencil("transport/sailboat", "pencil-20261210")],
   ];
   const names = entries => entries.map(([name, meaning]) => [name.toLowerCase().replace(/[^a-z0-9]+/g, '-'), meaning]);
-  const art = path => svg(`<image href="${path}" x="7" y="7" width="106" height="106"/>`);
   const primary = id => art(`../../shared/assets/primary-vocabulary/${id}-v1.webp`);
-  const pencil = id => art(`./assets/images/pencil/${id}-v1.webp`);
   const gradeFour = id => art(`../lop4/assets/images/pencil/${id}-v1.webp`);
   const jobArt = id => art(`./assets/images/pencil/jobs/${id}-v1.webp`);
 
@@ -199,6 +205,18 @@
   }
 
   const catalog = {
+    nouns: extraTopic('nouns', 'Basic Nouns', '🧺', 'Gọi tên đồ vật và cảnh vật quen thuộc.', 'I see a + danh từ số ít.', [
+      ["Basket", "cái giỏ", "/ˈbæs.kɪt/", pencil("nouns/basket", "pencil-20261210"), "Tôi thấy một cái giỏ.", "I see a basket."],
+      ["Bridge", "cây cầu", "/brɪdʒ/", pencil("nouns/bridge", "pencil-20261210"), "Tôi thấy một cây cầu.", "I see a bridge."],
+      ["Fence", "hàng rào", "/fens/", pencil("nouns/fence", "pencil-20261210"), "Tôi thấy một hàng rào.", "I see a fence."],
+      ["Key", "chìa khóa", "/kiː/", pencil("nouns/key", "pencil-20261210"), "Tôi thấy một chiếc chìa khóa.", "I see a key."],
+      ["Jar", "cái lọ", "/dʒɑːr/", pencil("nouns/jar", "pencil-20261210"), "Tôi thấy một cái lọ.", "I see a jar."],
+      ["Hill", "ngọn đồi", "/hɪl/", pencil("nouns/hill", "pencil-20261210"), "Tôi thấy một ngọn đồi.", "I see a hill."],
+      ["Seashell", "vỏ sò", "/ˈsiː.ʃel/", pencil("nouns/seashell", "pencil-20261210"), "Tôi thấy một chiếc vỏ sò.", "I see a seashell."],
+      ["Campfire", "đống lửa trại", "/ˈkæmp.faɪr/", pencil("nouns/campfire", "pencil-20261210"), "Tôi thấy một đống lửa trại.", "I see a campfire."],
+      ["Ladder", "cái thang", "/ˈlæd.ɚ/", pencil("nouns/ladder", "pencil-20261210"), "Tôi thấy một cái thang.", "I see a ladder."],
+      ["Wheelbarrow", "xe cút kít", "/ˈwiːlˌber.oʊ/", pencil("nouns/wheelbarrow", "pencil-20261210"), "Tôi thấy một chiếc xe cút kít.", "I see a wheelbarrow."],
+    ]),
     clocks: extraTopic('clocks', 'Time & Clocks', '🕒', 'Nhìn kim đồng hồ và nói giờ bằng tiếng Anh.', 'It is + cách đọc giờ.', [
       ["Two o'clock", 'hai giờ đúng', '/tuː əˈklɒk/', clockFace(2, 0), 'Bây giờ là hai giờ đúng.', "It is two o'clock.", ["It's two o'clock."]],
       ["Five o'clock", 'năm giờ đúng', '/faɪv əˈklɒk/', clockFace(5, 0), 'Bây giờ là năm giờ đúng.', "It is five o'clock.", ["It's five o'clock."]],
@@ -206,8 +224,9 @@
       ['Half past seven', 'bảy giờ rưỡi', '/hɑːf pɑːst ˈsev.ən/', clockFace(7, 30), 'Bây giờ là bảy giờ rưỡi.', 'It is half past seven.', ["It's half past seven."]],
       ['Quarter past nine', 'chín giờ mười lăm', '/ˈkwɔː.tə pɑːst naɪn/', clockFace(9, 15), 'Bây giờ là chín giờ mười lăm.', 'It is quarter past nine.', ["It's quarter past nine."]],
       ['Quarter to six', 'sáu giờ kém mười lăm', '/ˈkwɔː.tə tə sɪks/', clockFace(5, 45), 'Bây giờ là sáu giờ kém mười lăm.', 'It is quarter to six.', ["It's quarter to six."]],
+      ["Three fifteen", "ba giờ mười lăm", "/θriː fɪfˈtiːn/", clockFace(3, 15), "Bây giờ là ba giờ mười lăm.", "It is three fifteen.", ["It's three fifteen."]],
     ]),
-    jobs: extraTopic('jobs', 'Jobs & Workplaces', '🧑‍🍳', 'Nói về công việc và nơi làm việc.', 'A/An + nghề + works at/in + nơi làm việc.', [
+    jobs: extraTopic('jobs', 'Jobs & Workplaces', '🧑‍🍳', 'Nói về công việc và nơi làm việc.', 'A/An + nghề + động từ số ít (works, teaches, fixes…).', [
       ['Doctor', 'bác sĩ', '/ˈdɒk.tə/', gradeFour('doctor'), 'Một bác sĩ làm việc ở bệnh viện.', 'A doctor works at a hospital.', ['A doctor works in a hospital.']],
       ['Chef', 'đầu bếp', '/ʃef/', gradeFour('chef'), 'Một đầu bếp làm việc trong nhà bếp.', 'A chef works in a kitchen.'],
       ['Farmer', 'nông dân', '/ˈfɑː.mə/', gradeFour('farmer'), 'Một nông dân làm việc ở nông trại.', 'A farmer works on a farm.'],
@@ -224,6 +243,16 @@
       ['Dancer', 'vũ công', '/ˈdɑːn.sə/', jobArt('dancer'), 'Một vũ công nhảy theo nhạc.', 'A dancer dances to music.'],
       ['Vet', 'bác sĩ thú y', '/vet/', jobArt('vet'), 'Một bác sĩ thú y chăm sóc động vật.', 'A vet takes care of animals.'],
       ['Artist', 'họa sĩ', '/ˈɑː.tɪst/', primary('artist'), 'Một họa sĩ vẽ tranh.', 'An artist paints pictures.'],
+      ["Architect", "kiến trúc sư", "/ˈɑːr.kə.tekt/", pencil("jobs/architect", "pencil-20261210"), "Một kiến trúc sư giỏi thiết kế nhà.", "A good architect designs houses."],
+      ["Astronaut", "phi hành gia", "/ˈæs.trə.nɑːt/", pencil("jobs/astronaut", "pencil-20261210"), "Một phi hành gia bay vào vũ trụ.", "An astronaut goes into space."],
+      ["Carpenter", "thợ mộc", "/ˈkɑːr.pən.tɚ/", pencil("jobs/carpenter", "pencil-20261210"), "Một thợ mộc làm bàn.", "A carpenter makes tables."],
+      ["Electrician", "thợ điện", "/ɪˌlekˈtrɪʃ.ən/", pencil("jobs/electrician", "pencil-20261210"), "Một thợ điện giỏi sửa đèn.", "A good electrician fixes lights."],
+      ["Gardener", "người làm vườn", "/ˈɡɑːr.dən.ɚ/", pencil("jobs/gardener", "pencil-20261210"), "Một người làm vườn chăm sóc cây.", "A gardener takes care of plants."],
+      ["Hairdresser", "thợ làm tóc", "/ˈherˌdres.ɚ/", pencil("jobs/hairdresser", "pencil-20261210"), "Một thợ làm tóc cắt tóc cho mọi người.", "A hairdresser cuts people's hair."],
+      ["Librarian", "thủ thư", "/laɪˈbrer.i.ən/", pencil("jobs/librarian", "pencil-20261210"), "Một thủ thư làm việc trong thư viện.", "A librarian works in a library."],
+      ["Mail carrier", "nhân viên đưa thư", "/ˈmeɪl ˌker.i.ɚ/", pencil("jobs/mail-carrier", "pencil-20261210"), "Một nhân viên đưa thư giao thư.", "A mail carrier delivers letters."],
+      ["Photographer", "nhiếp ảnh gia", "/fəˈtɑː.ɡrə.fɚ/", pencil("jobs/photographer", "pencil-20261210"), "Một nhiếp ảnh gia chụp ảnh.", "A photographer takes photos."],
+      ["Plumber", "thợ sửa ống nước", "/ˈplʌm.ɚ/", pencil("jobs/plumber", "pencil-20261210"), "Một thợ sửa ống nước sửa đường ống.", "A plumber fixes pipes."],
     ]),
     music: extraTopic('music', 'Music & Instruments', '🎸', 'Gọi tên nhạc cụ và nói em biết chơi nhạc cụ nào.', 'I can play the + nhạc cụ.', [
       ['Guitar', 'đàn ghi-ta', '/ɡɪˈtɑː/', guitar, 'Tôi biết chơi ghi-ta.', 'I can play the guitar.'],
@@ -232,6 +261,7 @@
       ['Flute', 'sáo', '/fluːt/', flute, 'Bạn nam biết thổi sáo.', 'He can play the flute.'],
       ['Trumpet', 'kèn trumpet', '/ˈtrʌm.pɪt/', trumpet, 'Tôi nghe thấy tiếng kèn trumpet.', 'I can hear the trumpet.'],
       ['Tambourine', 'trống lục lạc', '/ˌtæm.bəˈriːn/', tambourine, 'Đây là một chiếc trống lục lạc.', 'This is a tambourine.'],
+      ["Banjo", "đàn banjo", "/ˈbæn.dʒoʊ/", pencil("music/banjo", "pencil-20261210"), "Tôi biết chơi đàn banjo.", "I can play the banjo."],
     ]),
     health: extraTopic('health', 'Health & Symptoms', '🩺', 'Nói với người lớn khi em thấy không khỏe.', 'I have a + triệu chứng. / I need to + động từ.', [
       ['Headache', 'đau đầu', '/ˈhed.eɪk/', primary('headache'), 'Tôi bị đau đầu.', 'I have a headache.'],
@@ -240,6 +270,7 @@
       ['Fever', 'sốt', '/ˈfiː.və/', primary('fever'), 'Tôi bị sốt.', 'I have a fever.'],
       ['Rest', 'nghỉ ngơi', '/rest/', primary('rest'), 'Tôi cần nghỉ ngơi.', 'I need to rest.'],
       ['Dentist', 'nha sĩ', '/ˈden.tɪst/', primary('dentist'), 'Tôi cần gặp nha sĩ.', 'I need to see a dentist.'],
+      ["Cough", "cơn ho", "/kɑːf/", pencil("health/cough", "pencil-20261210"), "Tôi bị ho.", "I have a cough."],
     ]),
     safety: extraTopic('safety', 'Safety Signs', '⚠️', 'Hiểu biển báo và nói cách giữ an toàn.', 'You must/must not + hành động.', [
       ['Wet floor', 'sàn ướt', '/wet flɔː/', wetFloor, 'Hãy đi cẩn thận trên sàn ướt.', 'Walk carefully on the wet floor.'],
@@ -248,6 +279,7 @@
       ['Traffic light', 'đèn giao thông', '/ˈtræf.ɪk laɪt/', trafficLight, 'Hãy dừng lại khi đèn giao thông màu đỏ.', 'Stop when the traffic light is red.'],
       ['Helmet', 'mũ bảo hiểm', '/ˈhel.mɪt/', primary('helmet'), 'Bạn phải đội mũ bảo hiểm.', 'You must wear a helmet.'],
       ['Seat belt', 'dây an toàn', '/ˈsiːt belt/', seatBelt, 'Hãy thắt dây an toàn.', 'Fasten your seat belt.'],
+      ["Crossing guard", "người hướng dẫn qua đường", "/ˈkrɑː.sɪŋ ɡɑːrd/", pencil("safety/crossing-guard", "pencil-20261210"), "Hãy đợi người hướng dẫn qua đường.", "Wait for the crossing guard."],
     ]),
     plants: extraTopic('plants', 'Plants & Growing', '🌱', 'Gọi tên cây và những thứ cần để trồng cây.', 'Plant / water / look at + đối tượng.', [
       ['Seed', 'hạt giống', '/siːd/', seed, 'Hãy gieo hạt giống.', 'Plant the seed.'],
@@ -256,6 +288,7 @@
       ['Watering can', 'bình tưới cây', '/ˈwɔː.tər.ɪŋ kæn/', wateringCan, 'Hãy dùng bình tưới cây.', 'Use the watering can.'],
       ['Flower', 'bông hoa', '/ˈflaʊ.ə/', primary('flower'), 'Đây là một bông hoa.', 'This is a flower.'],
       ['Tree', 'cây thân gỗ', '/triː/', primary('tree'), 'Chúng ta hãy trồng một cái cây.', "Let's plant a tree.", ['Let us plant a tree.']],
+      ["Sprout", "mầm cây", "/spraʊt/", pencil("plants/sprout", "pencil-20261210"), "Hãy nhìn mầm cây nhỏ.", "Look at the little sprout."],
     ]),
     stories: extraTopic('stories', 'Stories & Characters', '📖', 'Nói về nhân vật, tính cách và đoạn kết của truyện.', 'The character is + tính từ. / The story has + đoạn kết.', [
       ['Story', 'câu chuyện', '/ˈstɔː.ri/', primary('story'), 'Tôi thích câu chuyện này.', 'I like this story.'],
@@ -264,6 +297,7 @@
       ['Brave', 'dũng cảm', '/breɪv/', primary('brave'), 'Nhân vật này rất dũng cảm.', 'This character is very brave.'],
       ['Gentle', 'hiền dịu', '/ˈdʒen.təl/', primary('gentle'), 'Người khổng lồ hiền dịu.', 'The giant is gentle.'],
       ['Book', 'quyển sách', '/bʊk/', pencil('schoolsupplies/book'), 'Hãy mở sách ra và đọc câu chuyện.', 'Open the book and read the story.'],
+      ["Fairy tale", "truyện cổ tích", "/ˈfer.i ˌteɪl/", pencil("stories/fairy-tale", "pencil-20261210"), "Tôi thích truyện cổ tích này.", "I like this fairy tale."],
     ]),
     tickets: extraTopic('tickets', 'Travel & Tickets', '🎫', 'Nói về vé, hành lý và nơi khởi hành.', 'I need + vật. / The + phương tiện + leaves at + giờ.', [
       ['Ticket', 'vé', '/ˈtɪk.ɪt/', ticket, 'Tôi cần một vé đi Huế.', 'I need a ticket to Hue.'],
@@ -272,6 +306,7 @@
       ['Station', 'nhà ga', '/ˈsteɪ.ʃən/', art('../lop6/assets/images/pencil/unit4/railway-station-v1.webp'), 'Chúng ta hãy gặp nhau ở nhà ga.', "Let's meet at the station.", ['Let us meet at the station.']],
       ['Airport', 'sân bay', '/ˈeə.pɔːt/', primary('airport'), 'Chúng ta đang ở sân bay.', 'We are at the airport.', ["We're at the airport."]],
       ['Bus stop', 'trạm xe buýt', '/ˈbʌs stɒp/', gradeFour('bus-stop'), 'Hãy đợi ở trạm xe buýt.', 'Wait at the bus stop.'],
+      ["Luggage tag", "thẻ hành lý", "/ˈlʌɡ.ɪdʒ tæɡ/", pencil("tickets/luggage-tag", "pencil-20261210"), "Tôi cần một thẻ hành lý.", "I need a luggage tag."],
     ]),
     cooking: extraTopic('cooking', 'Cooking & Recipes', '🥣', 'Đọc nguyên liệu và làm theo các bước nấu ăn.', 'Add / pour / put + nguyên liệu.', [
       ['Bowl', 'cái bát', '/bəʊl/', primary('bowl'), 'Hãy cho gạo vào bát.', 'Put the rice in the bowl.', ['Put the rice into the bowl.']],
@@ -280,6 +315,7 @@
       ['Bread', 'bánh mì', '/bred/', pencil('fooddrinks/bread'), 'Hãy cắt hai lát bánh mì.', 'Cut two slices of bread.'],
       ['Rice', 'cơm, gạo', '/raɪs/', pencil('fooddrinks/rice'), 'Cơm đã chín rồi.', 'The rice is ready.'],
       ['Water', 'nước', '/ˈwɔː.tə/', pencil('fooddrinks/water'), 'Hãy thêm một cốc nước.', 'Add a cup of water.'],
+      ["Stir", "khuấy", "/stɝː/", pencil("cooking/stir", "pencil-20261210"), "Hãy khuấy hỗn hợp bột.", "Stir the batter."],
     ]),
     celebrations: extraTopic('celebrations', 'Celebrations & Traditions', '🏮', 'Nói về hoạt động và đồ vật trong dịp lễ.', 'We + hoạt động. / I have + đồ vật.', [
       ['Lantern', 'đèn lồng', '/ˈlæn.tən/', lantern, 'Chúng tôi rước đèn lồng vào dịp Trung thu.', 'We carry lanterns at the Mid-Autumn Festival.'],
@@ -288,16 +324,19 @@
       ['Invitation', 'thiệp mời', '/ˌɪn.vɪˈteɪ.ʃən/', primary('invitation'), 'Tôi có thiệp mời dự tiệc.', 'I have an invitation to the party.'],
       ['Cake', 'bánh kem', '/keɪk/', pencil('fooddrinks/cake'), 'Chúng tôi ăn bánh kem trong bữa tiệc.', 'We eat cake at the party.'],
       ['Fireworks', 'pháo hoa', '/ˈfaɪə.wɜːks/', art('../lop6/assets/images/pencil/unit6/fireworks-v1.webp'), 'Chúng tôi xem pháo hoa vào đêm giao thừa.', "We watch fireworks on New Year's Eve."],
+      ["Birthday card", "thiệp sinh nhật", "/ˈbɝːθ.deɪ kɑːrd/", pencil("celebrations/birthday-card", "pencil-20261210"), "Tôi có một tấm thiệp sinh nhật cho bạn.", "I have a birthday card for you."],
     ]),
-    adjectives: make('adjectives','Basic Adjectives','⭐','Tính từ cơ bản · 6 cặp đối lập','The + vật + is + tính từ.',adjectives,adjectiveSentences),
-    shapes: make('shapes','Shapes','🔷','Nhận biết 8 hình cơ bản','It is a/an + tên hình.',shapes,names(shapes).map(([id, meaning]) => [id,`Đây là ${meaning}.`,`It is ${id === 'oval' ? 'an' : 'a'} ${id}.`])),
+    adjectives: make('adjectives','Basic Adjectives','⭐','Tính từ để miêu tả đồ vật','The + vật + is + tính từ.',adjectives,adjectiveSentences),
+    shapes: make('shapes','Shapes','🔷','Nhận biết các hình cơ bản','It is a/an + tên hình.',shapes,names(shapes).map(([id, meaning]) => [id,`Đây là ${meaning}.`,`It is ${id === 'oval' ? 'an' : 'a'} ${id}.`])),
     toys: make('toys','Toys','🧸','Đồ chơi quen thuộc quanh em','I have a/an + đồ chơi; với nhiều món dùng some.',toys,names(toys).map(([id, meaning]) => [id,`Tôi có ${meaning}.`,`I have ${id === 'blocks' ? 'some ' : 'a '}${id === 'yo-yo' ? 'yo-yo' : id.replaceAll('-', ' ')}.`])),
     weather: make('weather','Weather','☀️','Nói về thời tiết hôm nay','It is + thời tiết + today.',weather,names(weather).map(([id, meaning]) => [id,`Hôm nay trời ${meaning}.`,`It is ${id} today.`])),
     rooms: make('rooms','Rooms in a House','🏡','Các phòng quen thuộc trong nhà','This is the + tên phòng.',rooms,names(rooms).map(([id, meaning]) => [id,`Đây là ${meaning}.`,`This is the ${id.replaceAll('-', ' ')}.`])),
     transport: make('transport','Transport','🚲','Tên các phương tiện đi lại','This is a + phương tiện.',transport,names(transport).map(([id, meaning]) => [id,`Đây là ${meaning}.`,`This is a ${id}.`]))
   };
-  catalog.jobs.sentenceRoundLimit = 8;
-  catalog.jobs.sentenceExampleLimit = catalog.jobs.questions.length;
+  for (const topic of Object.values(catalog)) {
+    topic.sentenceRoundLimit = 8;
+    topic.sentenceExampleLimit = topic.questions.length;
+  }
   catalog.jobs.wordRecordings = {
     farmer: 'shared/answer-audio/adam-grade2-grade3-20261114/farmer-v2.mp3',
     teacher: 'shared/answer-audio/adam-grade2-grade3-20261114/teacher.mp3',

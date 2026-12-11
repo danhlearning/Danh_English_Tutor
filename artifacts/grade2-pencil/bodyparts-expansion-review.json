@@ -1,7 +1,7 @@
 {
   "tool": "built-in image_gen",
-  "newImages": 16,
-  "totalActiveWords": 32,
+  "newImages": 18,
+  "totalActiveWords": 34,
   "assets": [
     {
       "id": "head",
@@ -406,6 +406,28 @@
       "previousFile": "grade/lop2/assets/images/pencil/bodyparts/heel-v1.webp",
       "previousSha256": "6e0a85f1b26257e31769f86dabb6d3ae7ee84f93f7797378266d0472fad42595",
       "reviewedOn": "2026-10-24"
+    },
+    {
+      "id": "bottom",
+      "name": "Bottom",
+      "file": "grade/lop2/assets/images/pencil/bodyparts/bottom-pencil-20261210.webp",
+      "sha256": "8e5c9134c21c0d0514c6a0246c64e484a6f0f4e2f629dbd48f083631533f3ea2",
+      "size": [
+        768,
+        768
+      ],
+      "review": "Tranh bút chì. Nhân vật mặc trang phục đầy đủ; mũi tên chỉ bộ phận tương ứng."
+    },
+    {
+      "id": "thigh",
+      "name": "Thigh",
+      "file": "grade/lop2/assets/images/pencil/bodyparts/thigh-pencil-20261210.webp",
+      "sha256": "eb9ae16160c6799930bd3387018227758354398745962cc2cb76841d60fb5047",
+      "size": [
+        768,
+        768
+      ],
+      "review": "Tranh bút chì. Nhân vật mặc trang phục đầy đủ; mũi tên chỉ bộ phận tương ứng."
     }
   ]
 }

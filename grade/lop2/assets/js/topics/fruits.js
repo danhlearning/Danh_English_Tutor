@@ -79,7 +79,8 @@
     { icon: '🥝', name: 'Kiwi', plural: 'kiwis', ipa: '/ˈkiː.wiː/', meaning: 'Quả kiwi', hex: '#2F855A', article: 'a' },
     { icon: '🥥', name: 'Coconut', plural: 'coconuts', ipa: '/ˈkəʊ.kə.nʌt/', meaning: 'Quả dừa', hex: '#718096', article: 'a' },
     { icon: '🍈', name: 'Papaya', plural: 'papayas', ipa: '/pəˈpaɪ.ə/', meaning: 'Quả đu đủ', hex: '#DD6B20', article: 'a' },
-    { icon: '🍏', name: 'Guava', plural: 'guavas', ipa: '/ˈɡwɑː.və/', meaning: 'Quả ổi', hex: '#48BB78', article: 'a' }
+    { icon: '🍏', name: 'Guava', plural: 'guavas', ipa: '/ˈɡwɑː.və/', meaning: 'Quả ổi', hex: '#48BB78', article: 'a' },
+    { name: "Raspberry", meaning: "quả mâm xôi đỏ", ipa: "/ˈræz.ber.i/", sentence: "It is a raspberry.", hex: "#508789", icon: "🍓", plural: "raspberries", article: "a" },
   ];
   window.DanhAdamVocabulary = fruitVocab;
   window.DanhPencil?.apply('fruits', fruitVocab);

@@ -341,7 +341,8 @@
         <path d="M 82 22 Q 85 28 82 31 Q 79 28 82 22" fill="#29B6F6"/>
       </svg>`,
       ipa: '/ˈreɪn.kəʊt/', meaning: 'Áo mưa', sentence: 'Take a raincoat, it is raining.', hex: '#FBC02D'
-    }
+    },
+    { name: "Rain boots", meaning: "ủng đi mưa", ipa: "/ˈreɪn buːts/", sentence: "I wear rain boots when it rains.", hex: "#508789", svg: "🥾" },
   ];
   window.DanhAdamVocabulary = clothesVocabulary;
   window.DanhPencil?.apply('clothes', clothesVocabulary);
@@ -368,7 +369,8 @@
     { svg: clothesVocabulary[16].svg, vietnamese: 'Anh ấy đeo cà vạt đi làm.', hint: 'Anh ấy + đeo + [Phụ kiện] + đi làm', answer: 'He wears a tie to work' },
     { svg: clothesVocabulary[17].svg, vietnamese: 'Một chiếc thắt lưng da màu nâu.', hint: 'Một chiếc [Phụ kiện] + da màu nâu', answer: 'A brown leather belt' },
     { svg: clothesVocabulary[18].svg, vietnamese: 'Mặc bộ đồ ngủ trước khi đi ngủ.', hint: 'Mặc vào + [Trang phục] + trước khi đi ngủ', answer: 'Put on your pyjamas before sleep' },
-    { svg: clothesVocabulary[19].svg, vietnamese: 'Mang theo áo mưa, trời đang mưa.', hint: 'Mang theo + [Trang phục] + trời đang mưa', answer: 'Take a raincoat it is raining' }
+    { svg: clothesVocabulary[19].svg, vietnamese: 'Mang theo áo mưa, trời đang mưa.', hint: 'Mang theo + [Trang phục] + trời đang mưa', answer: 'Take a raincoat it is raining' },
+    { target: "rain boots", prompt: "Tôi đi ủng khi trời mưa.", vietnamese: "Tôi đi ủng khi trời mưa.", hint: "I wear + đồ mặc + when it rains", answer: "I wear rain boots when it rains." },
   ];
   window.DanhAdamSentences = [
     ...sentenceQuestions.map(question => question.answer),

@@ -129,6 +129,10 @@
       return;
     }
     const item = round.deck[round.index];
+    window.DanhGameFlow?.prepare(round.deck.slice(round.index, round.index + 3).map(question => ({
+      text: question.answer,
+      visual: byId.get(question.imageWordId).svg
+    })), document.getElementById('game-count'));
     counter.textContent = `Câu ${round.index + 1} / ${round.deck.length}`;
     const image = document.createElement('div');
     image.className = 'count-image';
@@ -144,7 +148,7 @@
     container.append(question, image, hint);
     if (round.locked) {
       input.disabled = check.disabled = reveal.disabled = true;
-      next.hidden = false;
+      next.hidden = !round.viewed;
       feedback(round.result, round.viewed ? '#A15B00' : '#2E7D32');
     } else question.focus({ preventScroll: true });
   }
@@ -153,7 +157,8 @@
     const wait = new Promise(resolve => { timer = setTimeout(resolve, 1000); });
     Promise.all([wait, speechFinished]).then(() => {
       if (currentToken !== token || activeTab !== 'game-count') return;
-      nextCountQuestion();
+      round.ready = true;
+      if (!document.hidden) nextCountQuestion();
     });
   }
   function checkCountSentence() {
@@ -181,7 +186,6 @@
     score();
     round.result = round.mistakes ? '✅ Em đã sửa đúng!' : '✅ Chính xác!';
     feedback(round.result, '#2E7D32');
-    document.getElementById('count-next').hidden = false;
     sound('correct');
     afterCorrect(speak(item.answer));
   }
@@ -208,18 +212,23 @@
     round.mistakes = 0;
     round.viewed = false;
     round.locked = false;
+    round.ready = false;
     round.draft = '';
     round.result = '';
     renderQuestion();
   }
   function switchTab(tabId, event) {
+    if (tabId === activeTab) return;
     stop();
     activeTab = tabId;
     document.querySelectorAll('.tab-content').forEach(node => node.classList.remove('active'));
     document.querySelectorAll('nav .nav-btn').forEach(node => node.classList.remove('active'));
     document.getElementById(tabId)?.classList.add('active');
     if (event?.currentTarget) event.currentTarget.classList.add('active');
-    if (tabId === 'game-count') renderQuestion();
+    if (tabId === 'game-count') {
+      if (round?.locked && !round.viewed) nextCountQuestion();
+      else renderQuestion();
+    }
   }
   function migrateSelection() {
     try {
@@ -241,6 +250,9 @@
     if (activeTab === 'game-count') renderQuestion();
   }
   renderVocab();
+  document.addEventListener('visibilitychange', () => {
+    if (!document.hidden && activeTab === 'game-count' && round?.ready) nextCountQuestion();
+  });
   window.speak = speak;
   window.switchTab = switchTab;
   window.checkCountSentence = checkCountSentence;

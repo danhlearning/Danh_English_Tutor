@@ -31,13 +31,14 @@
     { name: 'Gray', ipa: '/ɡreɪ/', meaning: 'Màu xám', hex: '#A0AEC0', textColor: '#FFF', icon: svgIcons.elephant, example: 'Gray elephant 🐘', sentence: 'It is a gray elephant.' },
     { name: 'Silver', ipa: '/ˈsɪlvər/', meaning: 'Màu bạc', hex: '#E2E8F0', textColor: '#2D3748', border: '2px solid #A0AEC0', icon: svgIcons.watch, example: 'Silver watch ⌚', sentence: 'The watch is silver.' },
     { name: 'Brown', ipa: '/braʊn/', meaning: 'Màu nâu', hex: '#744210', textColor: '#FFF', icon: svgIcons.bear, example: 'Brown bear 🐻', sentence: 'It is a brown bear.' },
-    { name: 'Transparent', ipa: '/trænˈspærənt/', meaning: 'Trong suốt', isTransparent: true, textColor: '#2D3748', border: '2px solid #A0AEC0', icon: svgIcons.bottle, example: 'Transparent glass bottle 🫙', sentence: 'The glass bottle is transparent.' }
+    { name: 'Transparent', ipa: '/trænˈspærənt/', meaning: 'Trong suốt', isTransparent: true, textColor: '#2D3748', border: '2px solid #A0AEC0', icon: svgIcons.bottle, example: 'Transparent glass bottle 🫙', sentence: 'The glass bottle is transparent.' },
+    { name: "Peach", meaning: "màu cam đào", ipa: "/piːtʃ/", sentence: "The dress is peach.", hex: "#FFCBA4", textColor: "#2D3748", example: "Peach dress", artFile: "peach-pencil-20261210.webp" },
   ];
 
   /* Pencil artwork is shared by vocabulary, letter practice and sentences. */
   for (const word of colorsData) {
     word.sourceIcon = word.icon;
-    const file = `${word.name.toLowerCase()}-pencil-20261114.webp`;
+    const file = word.artFile || `${word.name.toLowerCase()}-pencil-20261114.webp`;
     word.image = `./assets/images/pencil/colors/${file}`;
     word.icon = `<img class="colors-pencil-art" src="./assets/images/pencil/compact/colors/${file}" srcset="./assets/images/pencil/compact/colors/${file} 480w, ${word.image} 768w" sizes="(max-width:600px) 110px, 160px" width="360" height="360" alt="" loading="lazy" decoding="async" draggable="false">`;
   }

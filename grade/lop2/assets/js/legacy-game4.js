@@ -27,7 +27,7 @@
       input().disabled = locked;
       if (check) check.disabled = locked;
       if (reveal) reveal.disabled = locked;
-      nextButton.hidden = !locked;
+      nextButton.hidden = round.index < round.total && !round.viewed;
       nextButton.textContent = round.index >= round.total ? 'Chơi lại' : 'Câu tiếp theo';
     }
     function updateScore() {
@@ -37,7 +37,12 @@
     function render() {
       config.setIndex(round.index);
       config.render();
-      window.DanhGameFlow?.prepare(config.questions().slice(round.index,round.index+3).map(q=>({text:config.primary(q),image:q.image})),find('game-count'));
+      const upcoming = config.questions().slice(round.index, round.index + 3).map(question => ({
+        text: config.primary(question),
+        image: question.image,
+        visual: question.visual || question.svg || question.emoji || question.icon
+      }));
+      window.DanhGameFlow?.prepare(upcoming, find('game-count'));
       input().removeAttribute('aria-invalid');
       actions();
       updateScore();
@@ -55,6 +60,7 @@
     }
     function open() {
       if (!round) restart();
+      else if (round.locked && !round.viewed && round.ready && round.index < round.total) next();
       else actions();
     }
     function check() {
@@ -86,13 +92,23 @@
       actions();
       updateScore();
       config.sound(true);
-      config.speak(config.primary(question));
+      const answered = round;
+      const index = round.index;
+      Promise.allSettled([
+        new Promise(resolve => setTimeout(resolve, 850)),
+        Promise.resolve(config.speak(config.primary(question)))
+      ]).then(() => {
+        if (round !== answered || round.index !== index) return;
+        round.ready = true;
+        if (!document.hidden && find('game-count').classList.contains('active')) next();
+      });
     }
     function reveal() {
       open();
       if (!round.total || round.locked || round.index >= round.total) return;
       const question = config.questions()[round.index];
       round.locked = true;
+      round.viewed = true;
       round.revealed++;
       feedback().textContent = 'Đáp án: ' + config.primary(question);
       feedback().style.color = '#A35A00';
@@ -118,8 +134,12 @@
       }
       round.mistakes = 0;
       round.locked = false;
+      round.viewed = round.ready = false;
       render();
     }
+    document.addEventListener('visibilitychange', () => {
+      if (!document.hidden && round && find('game-count')?.classList.contains('active')) open();
+    });
     return { open, check, reveal, restart };
   }
   window.DanhLegacyGame4 = Object.freeze({ create, normalize });

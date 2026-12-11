@@ -1,0 +1,1122 @@
+{
+  "provider": "ElevenLabs",
+  "voice": "Adam - Dominant, Firm",
+  "model": "Eleven Turbo v2 (English-only)",
+  "speed": 0.7,
+  "playbackRate": 1,
+  "processing": "MP3 mono 24 kHz, 48 kbps; giữ tốc độ tệp.",
+  "speedVerification": "Giao diện hiển thị 0,7×. Cùng một câu đối chiếu có phần tiếng 3,336 giây ở cài đặt 0,7× và 2,161 giây ở cài đặt 1×.",
+  "recordings": [
+    {
+      "text": "Architect",
+      "file": "shared/answer-audio/grade2-adam-turbo-20261210/architect.mp3",
+      "source": "ElevenLabs_2026-12-10T16_55_12_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "durationSeconds": 1.149,
+      "sha256": "694304046ce5798b5cbc61b014d390574118cc15412008d8cf2d25a05e256a22",
+      "verification": "MP3 giải mã có tiếng. Whisper nhận dạng khớp nội dung.",
+      "asr": "architect."
+    },
+    {
+      "text": "Astronaut",
+      "file": "shared/answer-audio/grade2-adam-turbo-20261210/astronaut.mp3",
+      "source": "ElevenLabs_2026-12-10T16_55_16_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "durationSeconds": 1.28,
+      "sha256": "c8bcab3e31374cce2635d233814a7e42b58d95749b4c944f1cf46555952965f6",
+      "verification": "MP3 giải mã có tiếng. Whisper nhận dạng khớp nội dung.",
+      "asr": "Astronaut"
+    },
+    {
+      "text": "Banjo",
+      "file": "shared/answer-audio/grade2-adam-turbo-20261210/banjo.mp3",
+      "source": "ElevenLabs_2026-12-10T16_59_07_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "durationSeconds": 1.254,
+      "sha256": "dc7d05fd43228156aeceda3d67fc8d6210731fcb60be1b2c2a2384d56ab9a4f8",
+      "verification": "MP3 giải mã có tiếng. Whisper nhận dạng khớp nội dung.",
+      "asr": "Banjo."
+    },
+    {
+      "text": "Basket",
+      "file": "shared/answer-audio/grade2-adam-turbo-20261210/basket.mp3",
+      "source": "ElevenLabs_2026-12-10T16_56_49_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "durationSeconds": 0.836,
+      "sha256": "00e66357b50d3cf818c9f2a868d3c03bf8966ac317b1ea8906959f659efdbbe9",
+      "verification": "MP3 giải mã có tiếng. Whisper nhận dạng khớp nội dung.",
+      "asr": "BASKET"
+    },
+    {
+      "text": "Birthday card",
+      "file": "shared/answer-audio/grade2-adam-turbo-20261210/birthday-card.mp3",
+      "source": "ElevenLabs_2026-12-10T16_59_36_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "durationSeconds": 1.437,
+      "sha256": "7d55bebc6c1bf00e61ecee037be92dad1d6c475aaaeeb00100d0ba07d8d77f94",
+      "verification": "MP3 giải mã có tiếng. Whisper nhận dạng khớp nội dung.",
+      "asr": "birthday card"
+    },
+    {
+      "text": "Bottom",
+      "file": "shared/answer-audio/grade2-adam-turbo-20261210/bottom.mp3",
+      "source": "ElevenLabs_2026-12-10T16_54_40_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "durationSeconds": 1.019,
+      "sha256": "14279cefb1635f8ab0c38d49f7ea8f62c7ffcbc5ff81e39617f0a5c4ba2035f2",
+      "verification": "MP3 giải mã có tiếng. Whisper nhận dạng khớp nội dung.",
+      "asr": "Bottom"
+    },
+    {
+      "text": "Bridge",
+      "file": "shared/answer-audio/grade2-adam-turbo-20261210/bridge.mp3",
+      "source": "ElevenLabs_2026-12-10T16_56_53_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "durationSeconds": 1.149,
+      "sha256": "023b784f3b90bbcb6238912a18d2cc82454e88ec27dcb3be4d1b40c8d94aa751",
+      "verification": "MP3 giải mã có tiếng. Whisper nhận dạng khớp nội dung.",
+      "asr": "bridge"
+    },
+    {
+      "text": "Campfire",
+      "file": "shared/answer-audio/grade2-adam-turbo-20261210/campfire.mp3",
+      "source": "ElevenLabs_2026-12-10T16_57_19_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "durationSeconds": 1.437,
+      "sha256": "64c04146081d79b0fa194db2eecfb8388cb621ef0828e78e084c879d4a166d50",
+      "verification": "MP3 giải mã có tiếng. Whisper nhận dạng khớp nội dung.",
+      "asr": "Campfire"
+    },
+    {
+      "text": "Carpenter",
+      "file": "shared/answer-audio/grade2-adam-turbo-20261210/carpenter.mp3",
+      "source": "ElevenLabs_2026-12-10T16_55_20_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "durationSeconds": 1.254,
+      "sha256": "17681eac25d58adfab39d2979d6270ff2477835e78a2758953ecb55ca1e88a8b",
+      "verification": "MP3 giải mã có tiếng. Whisper nhận dạng khớp nội dung.",
+      "asr": "Carpenter"
+    },
+    {
+      "text": "Carry",
+      "file": "shared/answer-audio/grade2-adam-turbo-20261210/carry.mp3",
+      "source": "ElevenLabs_2026-12-10T17_04_36_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "durationSeconds": 1.149,
+      "sha256": "d730843617726fefac6e600b65332c45576644295e12eb321d935026619f1085",
+      "verification": "MP3 giải mã có tiếng. Carrie và carry đồng âm trong tiếng Anh Mỹ.",
+      "asr": "Carrie"
+    },
+    {
+      "text": "Catch",
+      "file": "shared/answer-audio/grade2-adam-turbo-20261210/catch.mp3",
+      "source": "ElevenLabs_2026-12-10T17_05_16_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "durationSeconds": 1.097,
+      "sha256": "8fc8a8f6c058ef103ef37c36303bb730d949be6b4273ae43b62dcd112ceea0bc",
+      "verification": "MP3 giải mã có tiếng. Whisper nhận dạng khớp nội dung.",
+      "asr": "Catch."
+    },
+    {
+      "text": "Clap",
+      "file": "shared/answer-audio/grade2-adam-turbo-20261210/clap.mp3",
+      "source": "ElevenLabs_2026-12-10T16_56_05_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "durationSeconds": 0.914,
+      "sha256": "be0365a405b52988a0ff839d98944e52ef3fecf5caf4d11e8ae67beda7fe86e6",
+      "verification": "MP3 giải mã có tiếng. Whisper nhận dạng khớp nội dung.",
+      "asr": "CLAP!"
+    },
+    {
+      "text": "Clipboard",
+      "file": "shared/answer-audio/grade2-adam-turbo-20261210/clipboard.mp3",
+      "source": "ElevenLabs_2026-12-10T16_58_21_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "durationSeconds": 1.28,
+      "sha256": "6208343b276b3ec71fc8485f9d52144ae6c8f31e4557a4f8c48554c702e7ce0c",
+      "verification": "MP3 giải mã có tiếng. Whisper nhận dạng khớp nội dung.",
+      "asr": "Clipboard"
+    },
+    {
+      "text": "Cough",
+      "file": "shared/answer-audio/grade2-adam-turbo-20261210/cough.mp3",
+      "source": "ElevenLabs_2026-12-10T16_59_11_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "durationSeconds": 1.019,
+      "sha256": "e5ff9d70a1c8a78d573ccc64c5128e3f4ae9ea3263d03c43f3e9b278e9deffaa",
+      "verification": "MP3 giải mã có tiếng. Whisper nhận dạng khớp nội dung.",
+      "asr": "Cough"
+    },
+    {
+      "text": "Crossing guard",
+      "file": "shared/answer-audio/grade2-adam-turbo-20261210/crossing-guard.mp3",
+      "source": "ElevenLabs_2026-12-10T17_05_49_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "durationSeconds": 1.49,
+      "sha256": "a59c9e2f5b9302321787b5fcb9b5d654802a6e0a131670aae2af122a9f2a8cef",
+      "verification": "MP3 giải mã có tiếng. Whisper nhận dạng khớp nội dung.",
+      "asr": "Crossing Guard"
+    },
+    {
+      "text": "Doormat",
+      "file": "shared/answer-audio/grade2-adam-turbo-20261210/doormat.mp3",
+      "source": "ElevenLabs_2026-12-10T16_58_25_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "durationSeconds": 1.149,
+      "sha256": "9ca482c98e31b1eec404bd2fc0f568857ca6ba49d39c3621faddfec0e677ad19",
+      "verification": "MP3 giải mã có tiếng. Whisper nhận dạng khớp nội dung.",
+      "asr": "Doormat"
+    },
+    {
+      "text": "Dry",
+      "file": "shared/answer-audio/grade2-adam-turbo-20261210/dry.mp3",
+      "source": "ElevenLabs_2026-12-10T16_58_51_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "durationSeconds": 0.914,
+      "sha256": "690cd54e0631fd3e965ebef252619a70ec91b1ca1ca65eb163cde00fb0e47526",
+      "verification": "MP3 giải mã có tiếng. Whisper nhận dạng khớp nội dung.",
+      "asr": "dry"
+    },
+    {
+      "text": "Electrician",
+      "file": "shared/answer-audio/grade2-adam-turbo-20261210/electrician.mp3",
+      "source": "ElevenLabs_2026-12-10T16_55_24_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "durationSeconds": 1.385,
+      "sha256": "bcde3999289aac177910a18d5a97db17ab4fdf15cd756b3ae8c88f9c618e55d1",
+      "verification": "MP3 giải mã có tiếng. Whisper nhận dạng khớp nội dung.",
+      "asr": "electrician"
+    },
+    {
+      "text": "Fairy tale",
+      "file": "shared/answer-audio/grade2-adam-turbo-20261210/fairy-tale.mp3",
+      "source": "ElevenLabs_2026-12-10T17_17_41_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "durationSeconds": 1.332,
+      "sha256": "7343ecd9aea389a245706c5b47f7d3facfd81de310a7ed717fde15ca72dbb7be",
+      "verification": "MP3 giải mã có tiếng. Whisper nhận dạng khớp nội dung.",
+      "asr": "Fairy tale"
+    },
+    {
+      "text": "Fence",
+      "file": "shared/answer-audio/grade2-adam-turbo-20261210/fence.mp3",
+      "source": "ElevenLabs_2026-12-10T17_18_06_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "durationSeconds": 1.071,
+      "sha256": "a52cb7dda03f264f4f898906ff05c5896ed2529979e44c2d60758327b55153f6",
+      "verification": "MP3 giải mã có tiếng. Whisper nhận dạng khớp nội dung.",
+      "asr": "Fence"
+    },
+    {
+      "text": "Gardener",
+      "file": "shared/answer-audio/grade2-adam-turbo-20261210/gardener.mp3",
+      "source": "ElevenLabs_2026-12-10T17_27_15_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "durationSeconds": 1.149,
+      "sha256": "c78886af9d1d707998935b57d5d48c94181d1a9ec1e6692254cb1518d920b4f1",
+      "verification": "MP3 giải mã có tiếng. Whisper nhận dạng khớp nội dung.",
+      "asr": "Gardener."
+    },
+    {
+      "text": "Goose",
+      "file": "shared/answer-audio/grade2-adam-turbo-20261210/goose.mp3",
+      "source": "ElevenLabs_2026-12-10T16_57_41_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "durationSeconds": 0.784,
+      "sha256": "43159f657f4e4dc6ec93629c637800bf89c5dd3775eb92cc5de8ff82f72ef3a6",
+      "verification": "MP3 giải mã có tiếng. Whisper nhận dạng khớp nội dung.",
+      "asr": "Goose"
+    },
+    {
+      "text": "Hairdresser",
+      "file": "shared/answer-audio/grade2-adam-turbo-20261210/hairdresser.mp3",
+      "source": "ElevenLabs_2026-12-10T16_55_33_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "durationSeconds": 1.332,
+      "sha256": "34cae45e3ed05addf7d47d1c89ee16a304a19f479dec96bd8e7e8ab5be40d8c5",
+      "verification": "MP3 giải mã có tiếng. Whisper nhận dạng khớp nội dung.",
+      "asr": "Hairdresser"
+    },
+    {
+      "text": "Heavy",
+      "file": "shared/answer-audio/grade2-adam-turbo-20261210/heavy.mp3",
+      "source": "ElevenLabs_2026-12-10T16_58_29_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "durationSeconds": 0.914,
+      "sha256": "f4288fa9130c90ac059432617c39d6ed3496f3a8a066b0e7ca94360fd615112e",
+      "verification": "MP3 giải mã có tiếng. Whisper nhận dạng khớp nội dung.",
+      "asr": "Heavy"
+    },
+    {
+      "text": "Hexagon",
+      "file": "shared/answer-audio/grade2-adam-turbo-20261210/hexagon.mp3",
+      "source": "ElevenLabs_2026-12-10T16_58_33_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "durationSeconds": 1.332,
+      "sha256": "4d94e6617ad7f98bf2180f55bcd93af75f7dbc72df524feecb7b2b5e32950358",
+      "verification": "MP3 giải mã có tiếng. Whisper nhận dạng khớp nội dung.",
+      "asr": "Hexagon"
+    },
+    {
+      "text": "Hill",
+      "file": "shared/answer-audio/grade2-adam-turbo-20261210/hill.mp3",
+      "source": "ElevenLabs_2026-12-10T16_57_11_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "durationSeconds": 0.914,
+      "sha256": "811cabb569296491f53270677a5b19b15bc8e142a81a7d3049340d4717e0010c",
+      "verification": "MP3 giải mã có tiếng. Whisper nhận dạng khớp nội dung.",
+      "asr": "Hill"
+    },
+    {
+      "text": "Jar",
+      "file": "shared/answer-audio/grade2-adam-turbo-20261210/jar.mp3",
+      "source": "ElevenLabs_2026-12-10T16_57_06_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "durationSeconds": 1.149,
+      "sha256": "64f4ece92c08e835cb08acee939ef2c1d4d6761f911ce43d379b26fc96545c9c",
+      "verification": "MP3 giải mã có tiếng. Whisper nhận dạng khớp nội dung.",
+      "asr": "JAR"
+    },
+    {
+      "text": "Key",
+      "file": "shared/answer-audio/grade2-adam-turbo-20261210/key.mp3",
+      "source": "ElevenLabs_2026-12-10T16_57_01_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "durationSeconds": 0.967,
+      "sha256": "8915380bf50bd9c7675f870920c1a83a758710f35375ef12c8abb729b23246a4",
+      "verification": "MP3 giải mã có tiếng. Whisper nhận dạng khớp nội dung.",
+      "asr": "key"
+    },
+    {
+      "text": "Kick",
+      "file": "shared/answer-audio/grade2-adam-turbo-20261210/kick.mp3",
+      "source": "ElevenLabs_2026-12-10T16_56_35_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "durationSeconds": 0.836,
+      "sha256": "fe71b65bdd13b1bd274f9edc7311eb70293be23c470f88b8fcb4a048c7dd4096",
+      "verification": "MP3 giải mã có tiếng. Whisper nhận dạng khớp nội dung.",
+      "asr": "kick"
+    },
+    {
+      "text": "Ladder",
+      "file": "shared/answer-audio/grade2-adam-turbo-20261210/ladder.mp3",
+      "source": "ElevenLabs_2026-12-10T16_57_23_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "durationSeconds": 1.019,
+      "sha256": "fba57717cbd80a2967d50e66970ae48540edf7db7ecf57d753ae2ebf9ef93fda",
+      "verification": "MP3 giải mã có tiếng. Whisper nhận dạng khớp nội dung.",
+      "asr": "Ladder"
+    },
+    {
+      "text": "Laundry room",
+      "file": "shared/answer-audio/grade2-adam-turbo-20261210/laundry-room.mp3",
+      "source": "ElevenLabs_2026-12-10T16_58_55_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "durationSeconds": 1.515,
+      "sha256": "e03d12e1a7dcd726503bf3c4777303db61c1ec8e9b7ba6ea29c3ee5e16d67feb",
+      "verification": "MP3 giải mã có tiếng. Whisper nhận dạng khớp nội dung.",
+      "asr": "Laundry Room"
+    },
+    {
+      "text": "Librarian",
+      "file": "shared/answer-audio/grade2-adam-turbo-20261210/librarian.mp3",
+      "source": "ElevenLabs_2026-12-10T16_55_37_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "durationSeconds": 1.49,
+      "sha256": "cd2c3c521a4287f73456c419e7851f00ab3fdfd712bd259e1f4565f811dddda7",
+      "verification": "MP3 giải mã có tiếng. Whisper nhận dạng khớp nội dung.",
+      "asr": "Librarian"
+    },
+    {
+      "text": "Luggage tag",
+      "file": "shared/answer-audio/grade2-adam-turbo-20261210/luggage-tag.mp3",
+      "source": "ElevenLabs_2026-12-10T16_59_27_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "durationSeconds": 1.385,
+      "sha256": "ed3daf9cbdf01e404b3aee2a140b7d7849a5af018529b1a76ac2dd6f5b574f69",
+      "verification": "MP3 giải mã có tiếng. Whisper nhận dạng khớp nội dung.",
+      "asr": "Luggage Tag"
+    },
+    {
+      "text": "Mail carrier",
+      "file": "shared/answer-audio/grade2-adam-turbo-20261210/mail-carrier.mp3",
+      "source": "ElevenLabs_2026-12-10T16_55_42_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "durationSeconds": 1.49,
+      "sha256": "0ba99a5efc8768bf7088f9e4b3e76a3491d9389c03abded77c77643a1dd70a44",
+      "verification": "MP3 giải mã có tiếng. Whisper nhận dạng khớp nội dung.",
+      "asr": "mail carrier"
+    },
+    {
+      "text": "Peach",
+      "file": "shared/answer-audio/grade2-adam-turbo-20261210/peach.mp3",
+      "source": "ElevenLabs_2026-12-10T16_57_50_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "durationSeconds": 0.967,
+      "sha256": "464ca7afc75d51fe0ba87909db290b0646f75a630bf45e1f6d70aed72923dede",
+      "verification": "MP3 giải mã có tiếng. Whisper nhận dạng khớp nội dung.",
+      "asr": "Peach?"
+    },
+    {
+      "text": "Peas",
+      "file": "shared/answer-audio/grade2-adam-turbo-20261210/peas.mp3",
+      "source": "ElevenLabs_2026-12-10T17_29_25_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "durationSeconds": 0.836,
+      "sha256": "3d3e7afb770ac812dd1cb35e9c909ccdce99f2a97d7c10580b120416ec0a8ab4",
+      "verification": "MP3 giải mã có tiếng. Whisper nhận dạng khớp nội dung.",
+      "asr": "peas"
+    },
+    {
+      "text": "Photographer",
+      "file": "shared/answer-audio/grade2-adam-turbo-20261210/photographer.mp3",
+      "source": "ElevenLabs_2026-12-10T16_55_47_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "durationSeconds": 1.437,
+      "sha256": "5f817cf6cc670310a20598295b14e84b95877897bb0ff61a0809b755d978a7e2",
+      "verification": "MP3 giải mã có tiếng. Whisper nhận dạng khớp nội dung.",
+      "asr": "photographer"
+    },
+    {
+      "text": "Plumber",
+      "file": "shared/answer-audio/grade2-adam-turbo-20261210/plumber.mp3",
+      "source": "ElevenLabs_2026-12-10T16_55_52_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "durationSeconds": 1.097,
+      "sha256": "a840443ec1b9225e5c0b97a3654e2e034fe4f41975a556a303024bc8aa9c7509",
+      "verification": "MP3 giải mã có tiếng. Whisper nhận dạng khớp nội dung.",
+      "asr": "Plumber!"
+    },
+    {
+      "text": "Pull",
+      "file": "shared/answer-audio/grade2-adam-turbo-20261210/pull.mp3",
+      "source": "ElevenLabs_2026-12-10T16_56_18_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "durationSeconds": 0.731,
+      "sha256": "c8dc799dbfb19871a715d441f37c0a92425638b70fc2d751fbb870d64909a746",
+      "verification": "MP3 giải mã có tiếng. Whisper nhận dạng khớp nội dung.",
+      "asr": "Pull"
+    },
+    {
+      "text": "Push",
+      "file": "shared/answer-audio/grade2-adam-turbo-20261210/push.mp3",
+      "source": "ElevenLabs_2026-12-10T16_56_14_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "durationSeconds": 1.071,
+      "sha256": "5c44f14d3f88cf0f30c9433a20dc9adce27d31db5d6b4b452933aad09df4b2f9",
+      "verification": "MP3 giải mã có tiếng. Whisper nhận dạng khớp nội dung.",
+      "asr": "Push"
+    },
+    {
+      "text": "Rain boots",
+      "file": "shared/answer-audio/grade2-adam-turbo-20261210/rain-boots.mp3",
+      "source": "ElevenLabs_2026-12-10T16_57_46_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "durationSeconds": 1.28,
+      "sha256": "2d2e0d44623a1d2a8a22074d6578637ee40d01569081a1a23c1ee3945e1e6b00",
+      "verification": "MP3 giải mã có tiếng. Whisper nhận dạng khớp nội dung.",
+      "asr": "Rain boots"
+    },
+    {
+      "text": "Raspberry",
+      "file": "shared/answer-audio/grade2-adam-turbo-20261210/raspberry.mp3",
+      "source": "ElevenLabs_2026-12-10T16_58_12_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "durationSeconds": 1.437,
+      "sha256": "fec308ef69f20a95bd1c6aedb445788c83da9fb21b45b4b507c1b622940cc899",
+      "verification": "MP3 giải mã có tiếng. Whisper nhận dạng khớp nội dung.",
+      "asr": "Raspberry."
+    },
+    {
+      "text": "Relieved",
+      "file": "shared/answer-audio/grade2-adam-turbo-20261210/relieved.mp3",
+      "source": "ElevenLabs_2026-12-10T16_58_04_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "durationSeconds": 1.332,
+      "sha256": "34f1d58c03a15c5ea7de09babc6521be5f752da27259e6a8836ec3dfde4664c6",
+      "verification": "MP3 giải mã có tiếng. Whisper nhận dạng khớp nội dung.",
+      "asr": "Relieved."
+    },
+    {
+      "text": "Sailboat",
+      "file": "shared/answer-audio/grade2-adam-turbo-20261210/sailboat.mp3",
+      "source": "ElevenLabs_2026-12-10T16_58_59_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "durationSeconds": 1.28,
+      "sha256": "7f7a6e572e82c0bdccd14e81f4df3851041000f78f6b76f0dc47d5127f993aef",
+      "verification": "MP3 giải mã có tiếng. Whisper nhận dạng khớp nội dung.",
+      "asr": "Sailboat"
+    },
+    {
+      "text": "Seashell",
+      "file": "shared/answer-audio/grade2-adam-turbo-20261210/seashell.mp3",
+      "source": "ElevenLabs_2026-12-10T16_57_15_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "durationSeconds": 1.332,
+      "sha256": "2404385a56b27b8fc1f34839af0b0143db1a6d45f3620a9de1d58873e639d23d",
+      "verification": "MP3 giải mã có tiếng. Whisper nhận dạng khớp nội dung.",
+      "asr": "Seashell"
+    },
+    {
+      "text": "Spinning top",
+      "file": "shared/answer-audio/grade2-adam-turbo-20261210/spinning-top.mp3",
+      "source": "ElevenLabs_2026-12-10T16_58_38_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "durationSeconds": 1.437,
+      "sha256": "f8e8f6d0ab53eba12f1991ecf2d85152e6c6d33f86745ab9c00355f35054f5df",
+      "verification": "MP3 giải mã có tiếng. Whisper nhận dạng khớp nội dung.",
+      "asr": "spinning top"
+    },
+    {
+      "text": "Sprout",
+      "file": "shared/answer-audio/grade2-adam-turbo-20261210/sprout.mp3",
+      "source": "ElevenLabs_2026-12-10T17_05_59_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "durationSeconds": 1.071,
+      "sha256": "3ddcb45554a087e83696379a750e847030e651d561579880512c556ef3769b39",
+      "verification": "MP3 giải mã có tiếng. Whisper nhận dạng khớp nội dung.",
+      "asr": "Sprout"
+    },
+    {
+      "text": "Stir",
+      "file": "shared/answer-audio/grade2-adam-turbo-20261210/stir.mp3",
+      "source": "ElevenLabs_2026-12-10T16_59_31_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "durationSeconds": 0.653,
+      "sha256": "f817321e9480dc4d6dfa68b73446a6cf412c1737f4f6fef9580bc6a1d6535389",
+      "verification": "MP3 giải mã có tiếng. Whisper nhận dạng khớp nội dung.",
+      "asr": "Stir"
+    },
+    {
+      "text": "Sweep",
+      "file": "shared/answer-audio/grade2-adam-turbo-20261210/sweep.mp3",
+      "source": "ElevenLabs_2026-12-10T16_56_45_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "durationSeconds": 0.731,
+      "sha256": "a06384c6a5b402de62c61818cc3ad551452546d363410595604591d9487965cf",
+      "verification": "MP3 giải mã có tiếng. Whisper nhận dạng khớp nội dung.",
+      "asr": "Sweep"
+    },
+    {
+      "text": "Thigh",
+      "file": "shared/answer-audio/grade2-adam-turbo-20261210/thigh.mp3",
+      "source": "ElevenLabs_2026-12-10T16_55_07_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "durationSeconds": 0.914,
+      "sha256": "3e460d0c51b50d39a123ba271148df07dfeda4ad3e385b94595a29101198d1f8",
+      "verification": "MP3 giải mã có tiếng. Whisper nhận dạng khớp nội dung.",
+      "asr": "Thigh"
+    },
+    {
+      "text": "Three fifteen",
+      "file": "shared/answer-audio/grade2-adam-turbo-20261210/three-fifteen.mp3",
+      "source": "ElevenLabs_2026-12-10T16_59_03_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "durationSeconds": 1.62,
+      "sha256": "181bb3dc0f388ce1f5a0e49b57fdb5e5850c1878b73acc6438d09debd04427b6",
+      "verification": "MP3 giải mã có tiếng. ASR ghi dạng số 315.",
+      "asr": "315"
+    },
+    {
+      "text": "Throw",
+      "file": "shared/answer-audio/grade2-adam-turbo-20261210/throw.mp3",
+      "source": "ElevenLabs_2026-12-10T17_17_53_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "durationSeconds": 0.914,
+      "sha256": "2467fda849b3689a86c71970befa930bf4604e75ee1c88d63c02f7050480634c",
+      "verification": "MP3 giải mã có tiếng. Whisper nhận dạng khớp nội dung.",
+      "asr": "Throw"
+    },
+    {
+      "text": "Twins",
+      "file": "shared/answer-audio/grade2-adam-turbo-20261210/twins.mp3",
+      "source": "ElevenLabs_2026-12-10T16_57_58_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "durationSeconds": 1.149,
+      "sha256": "df8a58ef4a317bc23b404cd1458c047a7264eb968fc101702a57622e821a997d",
+      "verification": "MP3 giải mã có tiếng. Whisper nhận dạng khớp nội dung.",
+      "asr": "Twins"
+    },
+    {
+      "text": "Wash",
+      "file": "shared/answer-audio/grade2-adam-turbo-20261210/wash.mp3",
+      "source": "ElevenLabs_2026-12-10T16_56_39_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "durationSeconds": 1.202,
+      "sha256": "fa75e773a0efa7ff2d0ecf37469a3308b36f7a0ba912b0f14af9c0de5209a6e8",
+      "verification": "MP3 giải mã có tiếng. Whisper nhận dạng khớp nội dung.",
+      "asr": "Wash"
+    },
+    {
+      "text": "Wave",
+      "file": "shared/answer-audio/grade2-adam-turbo-20261210/wave.mp3",
+      "source": "ElevenLabs_2026-12-10T16_56_09_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "durationSeconds": 0.967,
+      "sha256": "f24149e3d7b73f10dedfcd9b2faffa1ad43366864420fdfb6adb8caf4f77e9f7",
+      "verification": "MP3 giải mã có tiếng. Whisper nhận dạng khớp nội dung.",
+      "asr": "wave"
+    },
+    {
+      "text": "Weekend",
+      "file": "shared/answer-audio/grade2-adam-turbo-20261210/weekend.mp3",
+      "source": "ElevenLabs_2026-12-10T16_57_54_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "durationSeconds": 1.149,
+      "sha256": "fbf34182438e988e903d552cd8389b4595155216687f6040a7a2fd041195e048",
+      "verification": "MP3 giải mã có tiếng. Whisper nhận dạng khớp nội dung.",
+      "asr": "weekend"
+    },
+    {
+      "text": "Wheelbarrow",
+      "file": "shared/answer-audio/grade2-adam-turbo-20261210/wheelbarrow.mp3",
+      "source": "ElevenLabs_2026-12-10T16_57_27_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "durationSeconds": 1.437,
+      "sha256": "5aabd25503b1738180af026eca37841238d15236ce2b0b9e34b40f8ece97cfb9",
+      "verification": "MP3 giải mã có tiếng. Whisper nhận dạng khớp nội dung.",
+      "asr": "Wheelbarrow"
+    },
+    {
+      "text": "Zero",
+      "file": "shared/answer-audio/grade2-adam-turbo-20261210/zero.mp3",
+      "source": "ElevenLabs_2026-12-10T16_58_16_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "durationSeconds": 0.731,
+      "sha256": "d9d3e030a253404ca86e7f8c505c965fe22a24dab5f9e493b4cdfe35b3a73f77",
+      "verification": "MP3 giải mã có tiếng. ASR ghi chữ số 0.",
+      "asr": "0"
+    }
+  ],
+  "sentences": [
+    {
+      "text": "A good architect designs houses.",
+      "file": "shared/answer-audio/grade2-adam-turbo-20261210/sentences/architect.mp3",
+      "source": "ElevenLabs_2026-12-10T17_26_26_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "aliases": [],
+      "durationSeconds": 2.769,
+      "sha256": "94cec7e4ef7d4c9c76054d47eccb161d473aa498f675129df0f1c1bb587e8880",
+      "verification": "MP3 giải mã có tiếng. Whisper nhận dạng khớp nội dung.",
+      "asr": "A good architect designs houses."
+    },
+    {
+      "text": "An astronaut goes into space.",
+      "file": "shared/answer-audio/grade2-adam-turbo-20261210/sentences/astronaut.mp3",
+      "source": "ElevenLabs_2026-12-10T17_10_18_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "aliases": [],
+      "durationSeconds": 2.455,
+      "sha256": "7861cdde2a6d2d76898469ae1e8ffc3a30f0714ba448292bae0a696f330ad392",
+      "verification": "MP3 giải mã có tiếng. Whisper nhận dạng khớp nội dung.",
+      "asr": "An astronaut goes into space."
+    },
+    {
+      "text": "I can play the banjo.",
+      "file": "shared/answer-audio/grade2-adam-turbo-20261210/sentences/banjo.mp3",
+      "source": "ElevenLabs_2026-12-10T17_15_59_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "aliases": [],
+      "durationSeconds": 1.802,
+      "sha256": "e8c6f6dbc20f640acc91b60bf8371da85d432e9ad2d6137ebc28ce40aae8823d",
+      "verification": "MP3 giải mã có tiếng. Whisper nhận dạng khớp nội dung.",
+      "asr": "I can play the banjo"
+    },
+    {
+      "text": "I see a basket.",
+      "file": "shared/answer-audio/grade2-adam-turbo-20261210/sentences/basket.mp3",
+      "source": "ElevenLabs_2026-12-10T17_12_56_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "aliases": [],
+      "durationSeconds": 1.62,
+      "sha256": "a77465d50910c28f2f93f4a59bfb2947a8a9faa764dd3ec9cb26bee51bc66044",
+      "verification": "MP3 giải mã có tiếng. Whisper nhận dạng khớp nội dung.",
+      "asr": "I see a basket."
+    },
+    {
+      "text": "I have a birthday card for you.",
+      "file": "shared/answer-audio/grade2-adam-turbo-20261210/sentences/birthday-card.mp3",
+      "source": "ElevenLabs_2026-12-10T17_16_43_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "aliases": [],
+      "durationSeconds": 2.116,
+      "sha256": "535fbb29f67cbcf4b12e65b6622d3f31d4e88d18a98d49b11023f2488a8f2e60",
+      "verification": "MP3 giải mã có tiếng. Whisper nhận dạng khớp nội dung.",
+      "asr": "I have a birthday card for you."
+    },
+    {
+      "text": "This is my bottom.",
+      "file": "shared/answer-audio/grade2-adam-turbo-20261210/sentences/bottom.mp3",
+      "source": "ElevenLabs_2026-12-10T17_09_57_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "aliases": [],
+      "durationSeconds": 1.698,
+      "sha256": "33e5487e200176cb3a9a5a1434e42935855637596e643c6ace4ebf254a985a85",
+      "verification": "MP3 giải mã có tiếng. Whisper nhận dạng khớp nội dung.",
+      "asr": "This is my bottom."
+    },
+    {
+      "text": "I see a bridge.",
+      "file": "shared/answer-audio/grade2-adam-turbo-20261210/sentences/bridge.mp3",
+      "source": "ElevenLabs_2026-12-10T17_13_02_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "aliases": [],
+      "durationSeconds": 1.515,
+      "sha256": "50f2d8468005b7d9d439c05300d67f9a44c50276377d257208adfa79c484d788",
+      "verification": "MP3 giải mã có tiếng. Whisper nhận dạng khớp nội dung.",
+      "asr": "I see a bridge."
+    },
+    {
+      "text": "I see a campfire.",
+      "file": "shared/answer-audio/grade2-adam-turbo-20261210/sentences/campfire.mp3",
+      "source": "ElevenLabs_2026-12-10T17_13_48_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "aliases": [],
+      "durationSeconds": 1.75,
+      "sha256": "606900e916ee05c937a298f736b9a795d45f06410cffa0307f932419e1b20608",
+      "verification": "MP3 giải mã có tiếng. Whisper nhận dạng khớp nội dung.",
+      "asr": "I see a campfire."
+    },
+    {
+      "text": "A carpenter makes tables.",
+      "file": "shared/answer-audio/grade2-adam-turbo-20261210/sentences/carpenter.mp3",
+      "source": "ElevenLabs_2026-12-10T17_17_23_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "aliases": [],
+      "durationSeconds": 2.09,
+      "sha256": "c8af92416058b0a2fff5e7e6d5ca926a2770f04b657dbfdb25a32e25efe8fdcb",
+      "verification": "MP3 giải mã có tiếng. Whisper nhận dạng khớp nội dung.",
+      "asr": "A carpenter makes tables."
+    },
+    {
+      "text": "I carry the books.",
+      "file": "shared/answer-audio/grade2-adam-turbo-20261210/sentences/carry.mp3",
+      "source": "ElevenLabs_2026-12-10T17_12_20_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "aliases": [],
+      "durationSeconds": 1.672,
+      "sha256": "632d1d3d94e97d3d7af303d9be53f208e9fff927d6985370000861a43344de67",
+      "verification": "MP3 giải mã có tiếng. Whisper nhận dạng khớp nội dung.",
+      "asr": "I carry the books."
+    },
+    {
+      "text": "I can catch the ball.",
+      "file": "shared/answer-audio/grade2-adam-turbo-20261210/sentences/catch.mp3",
+      "source": "ElevenLabs_2026-12-10T17_12_26_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "aliases": [],
+      "durationSeconds": 1.75,
+      "sha256": "7b4c3a5c39f7c2b86f85032f803cd450f4c05677c10154f5a1ac1cc73f292547",
+      "verification": "MP3 giải mã có tiếng. Whisper nhận dạng khớp nội dung.",
+      "asr": "I can catch the ball."
+    },
+    {
+      "text": "I can clap.",
+      "file": "shared/answer-audio/grade2-adam-turbo-20261210/sentences/clap.mp3",
+      "source": "ElevenLabs_2026-12-10T17_11_56_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "aliases": [],
+      "durationSeconds": 1.254,
+      "sha256": "a6087ce951ab0e39067ebd5ce708f95d544e1b3766a06b97b75a32d9f34d3d41",
+      "verification": "MP3 giải mã có tiếng. Whisper nhận dạng khớp nội dung.",
+      "asr": "I can clap."
+    },
+    {
+      "text": "There is one clipboard.",
+      "file": "shared/answer-audio/grade2-adam-turbo-20261210/sentences/clipboard.mp3",
+      "source": "ElevenLabs_2026-12-10T17_15_06_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "aliases": [
+        "There is 1 clipboard"
+      ],
+      "durationSeconds": 1.907,
+      "sha256": "580bf436a6c2c87771d2351a43ebe89bbdfec44621a9c86e6fe84b20a3209b2c",
+      "verification": "MP3 giải mã có tiếng. Whisper nhận dạng khớp nội dung.",
+      "asr": "There is one clipboard."
+    },
+    {
+      "text": "I have a cough.",
+      "file": "shared/answer-audio/grade2-adam-turbo-20261210/sentences/cough.mp3",
+      "source": "ElevenLabs_2026-12-10T17_16_05_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "aliases": [],
+      "durationSeconds": 1.437,
+      "sha256": "4adf4c0bfc63f991fa6a7b6f14cb8f690356f35666315aeed3829d09403cde57",
+      "verification": "MP3 giải mã có tiếng. Whisper nhận dạng khớp nội dung.",
+      "asr": "I have a cough."
+    },
+    {
+      "text": "Wait for the crossing guard.",
+      "file": "shared/answer-audio/grade2-adam-turbo-20261210/sentences/crossing-guard.mp3",
+      "source": "ElevenLabs_2026-12-10T17_16_10_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "aliases": [],
+      "durationSeconds": 2.038,
+      "sha256": "3929a8a70a0bcf7a727b783eb911abc86a3da346d592d97559b917edc669f56f",
+      "verification": "MP3 giải mã có tiếng. Whisper nhận dạng khớp nội dung.",
+      "asr": "Wait for the crossing guard."
+    },
+    {
+      "text": "The doormat is by the door.",
+      "file": "shared/answer-audio/grade2-adam-turbo-20261210/sentences/doormat.mp3",
+      "source": "ElevenLabs_2026-12-10T17_15_10_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "aliases": [],
+      "durationSeconds": 2.351,
+      "sha256": "b9ab3b60864eafc827123f371fe4fe4de9da68929f877f8ca8ecb1d1c1531314",
+      "verification": "MP3 giải mã có tiếng. Whisper nhận dạng khớp nội dung.",
+      "asr": "The doormat is by the door."
+    },
+    {
+      "text": "It is dry today.",
+      "file": "shared/answer-audio/grade2-adam-turbo-20261210/sentences/dry.mp3",
+      "source": "ElevenLabs_2026-12-10T17_15_36_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "aliases": [],
+      "durationSeconds": 1.802,
+      "sha256": "eb5960dded53cdf3338b2175d2d80ec9db0e4bc0524dcd20d5f2886ddccfed96",
+      "verification": "MP3 giải mã có tiếng. Whisper nhận dạng khớp nội dung.",
+      "asr": "It is dry today."
+    },
+    {
+      "text": "A good electrician fixes lights.",
+      "file": "shared/answer-audio/grade2-adam-turbo-20261210/sentences/electrician.mp3",
+      "source": "ElevenLabs_2026-12-10T17_26_31_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "aliases": [],
+      "durationSeconds": 2.873,
+      "sha256": "bed8c951f588c6dd216d2f2f7e738b7b5554553ef6b25b13c71d6bd2c6a71e05",
+      "verification": "MP3 giải mã có tiếng. Whisper nhận dạng khớp nội dung.",
+      "asr": "A good electrician fixes lights."
+    },
+    {
+      "text": "I like this fairy tale.",
+      "file": "shared/answer-audio/grade2-adam-turbo-20261210/sentences/fairy-tale.mp3",
+      "source": "ElevenLabs_2026-12-10T17_16_26_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "aliases": [],
+      "durationSeconds": 2.038,
+      "sha256": "dfeaa65f826ee47fef2257f72665aeff7706a240d945afca9d9e90f2478c299a",
+      "verification": "MP3 giải mã có tiếng. Whisper nhận dạng khớp nội dung.",
+      "asr": "I like this fairy tale."
+    },
+    {
+      "text": "I see a fence.",
+      "file": "shared/answer-audio/grade2-adam-turbo-20261210/sentences/fence.mp3",
+      "source": "ElevenLabs_2026-12-10T17_13_07_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "aliases": [],
+      "durationSeconds": 1.49,
+      "sha256": "f365b4dbb6379e75d266b296f09264daa0450f9df598f1fbdc1bf8b556f17c3f",
+      "verification": "MP3 giải mã có tiếng. Whisper nhận dạng khớp nội dung.",
+      "asr": "I see a fence."
+    },
+    {
+      "text": "A gardener takes care of plants.",
+      "file": "shared/answer-audio/grade2-adam-turbo-20261210/sentences/gardener.mp3",
+      "source": "ElevenLabs_2026-12-10T17_11_11_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "aliases": [],
+      "durationSeconds": 2.325,
+      "sha256": "814fb402c9da7ae04f07fc064377b6691c806fb4664fe6ca3905718ee937d3ae",
+      "verification": "MP3 giải mã có tiếng. Whisper nhận dạng khớp nội dung.",
+      "asr": "A gardener takes care of plants."
+    },
+    {
+      "text": "There are two geese.",
+      "file": "shared/answer-audio/grade2-adam-turbo-20261210/sentences/goose.mp3",
+      "source": "ElevenLabs_2026-12-10T17_14_04_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "aliases": [
+        "There are 2 geese"
+      ],
+      "durationSeconds": 1.515,
+      "sha256": "8ef68cdb28934351db22ca34ca918ec3564baad19a2a6a8846d2bb5123b8d3a4",
+      "verification": "MP3 giải mã có tiếng. Whisper nhận dạng khớp nội dung.",
+      "asr": "There are two geese."
+    },
+    {
+      "text": "A hairdresser cuts people's hair.",
+      "file": "shared/answer-audio/grade2-adam-turbo-20261210/sentences/hairdresser.mp3",
+      "source": "ElevenLabs_2026-12-10T17_11_17_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "aliases": [],
+      "durationSeconds": 2.534,
+      "sha256": "e5d82cb0faf89c1837ef8c69916c0f9d5569f0e36e62a55e7a71e35a439a9b91",
+      "verification": "MP3 giải mã có tiếng. Whisper nhận dạng khớp nội dung.",
+      "asr": "A hairdresser cuts people's hair."
+    },
+    {
+      "text": "The book is heavy.",
+      "file": "shared/answer-audio/grade2-adam-turbo-20261210/sentences/heavy.mp3",
+      "source": "ElevenLabs_2026-12-10T17_15_18_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "aliases": [],
+      "durationSeconds": 1.672,
+      "sha256": "a5a5c2e02637e976f650b749f2b25a0148bfcdb3825e83bc64e7463cb6698609",
+      "verification": "MP3 giải mã có tiếng. Whisper nhận dạng khớp nội dung.",
+      "asr": "The book is heavy."
+    },
+    {
+      "text": "It is a hexagon.",
+      "file": "shared/answer-audio/grade2-adam-turbo-20261210/sentences/hexagon.mp3",
+      "source": "ElevenLabs_2026-12-10T17_15_26_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "aliases": [],
+      "durationSeconds": 1.75,
+      "sha256": "c25f5f2a4e0020ead6e2b5a903dc672d2f6079d597dccfbe7dd877f6935b959a",
+      "verification": "MP3 giải mã có tiếng. Whisper nhận dạng khớp nội dung.",
+      "asr": "It is a hexagon!"
+    },
+    {
+      "text": "I see a hill.",
+      "file": "shared/answer-audio/grade2-adam-turbo-20261210/sentences/hill.mp3",
+      "source": "ElevenLabs_2026-12-10T17_13_35_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "aliases": [],
+      "durationSeconds": 1.332,
+      "sha256": "86876b9ede371d9b65bbc5b28b1b2b4be96da578f3514f4e3cb622e735f3958e",
+      "verification": "MP3 giải mã có tiếng. Whisper nhận dạng khớp nội dung.",
+      "asr": "I see a hill."
+    },
+    {
+      "text": "I see a jar.",
+      "file": "shared/answer-audio/grade2-adam-turbo-20261210/sentences/jar.mp3",
+      "source": "ElevenLabs_2026-12-10T17_13_29_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "aliases": [],
+      "durationSeconds": 1.49,
+      "sha256": "11f765096f020754f09b14ff058b5378bb9679baec768268e257dc9ce2877bd3",
+      "verification": "MP3 giải mã có tiếng. Whisper nhận dạng khớp nội dung.",
+      "asr": "I see a jar."
+    },
+    {
+      "text": "I see a key.",
+      "file": "shared/answer-audio/grade2-adam-turbo-20261210/sentences/key.mp3",
+      "source": "ElevenLabs_2026-12-10T17_13_13_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "aliases": [],
+      "durationSeconds": 1.385,
+      "sha256": "4e0433958e5e8606f16bbceb90e69d7215783bdf15e9827d3653f37c940c57c4",
+      "verification": "MP3 giải mã có tiếng. Whisper nhận dạng khớp nội dung.",
+      "asr": "I see a key."
+    },
+    {
+      "text": "I kick the ball.",
+      "file": "shared/answer-audio/grade2-adam-turbo-20261210/sentences/kick.mp3",
+      "source": "ElevenLabs_2026-12-10T17_12_38_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "aliases": [],
+      "durationSeconds": 1.385,
+      "sha256": "e0a75441299451390ed0bb02fe0d2c45e256101b7104ad13bcfcd75ba1593395",
+      "verification": "MP3 giải mã có tiếng. Whisper nhận dạng khớp nội dung.",
+      "asr": "I kick the ball."
+    },
+    {
+      "text": "I see a ladder.",
+      "file": "shared/answer-audio/grade2-adam-turbo-20261210/sentences/ladder.mp3",
+      "source": "ElevenLabs_2026-12-10T17_13_53_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "aliases": [],
+      "durationSeconds": 1.385,
+      "sha256": "d15c247813620ac6c3e02a04fdc991bf1b750def4d9559cbc7217239aacaa8cd",
+      "verification": "MP3 giải mã có tiếng. Whisper nhận dạng khớp nội dung.",
+      "asr": "I see a ladder"
+    },
+    {
+      "text": "This is the laundry room.",
+      "file": "shared/answer-audio/grade2-adam-turbo-20261210/sentences/laundry-room.mp3",
+      "source": "ElevenLabs_2026-12-10T17_15_42_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "aliases": [],
+      "durationSeconds": 1.855,
+      "sha256": "d6bd5b07cf2752f8c81e18c725bc32c57f0b17fe6895d1f6212b9f64f202b39b",
+      "verification": "MP3 giải mã có tiếng. Whisper nhận dạng khớp nội dung.",
+      "asr": "This is The Laundry Room."
+    },
+    {
+      "text": "A librarian works in a library.",
+      "file": "shared/answer-audio/grade2-adam-turbo-20261210/sentences/librarian.mp3",
+      "source": "ElevenLabs_2026-12-10T17_11_25_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "aliases": [],
+      "durationSeconds": 3.004,
+      "sha256": "c319ccf52c0ae1a165e62664b3246bb7518b5115d49b7297d10bb8d4e9d07cba",
+      "verification": "MP3 giải mã có tiếng. Whisper nhận dạng khớp nội dung.",
+      "asr": "A librarian works in a library."
+    },
+    {
+      "text": "I need a luggage tag.",
+      "file": "shared/answer-audio/grade2-adam-turbo-20261210/sentences/luggage-tag.mp3",
+      "source": "ElevenLabs_2026-12-10T17_16_32_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "aliases": [],
+      "durationSeconds": 2.038,
+      "sha256": "4fe0c7a6eb7804fbadb1818ebbe26d8155c7a7c23d7806dc0bb4e76cd3e03e11",
+      "verification": "MP3 giải mã có tiếng. Whisper nhận dạng khớp nội dung.",
+      "asr": "I need a luggage tag."
+    },
+    {
+      "text": "A mail carrier delivers letters.",
+      "file": "shared/answer-audio/grade2-adam-turbo-20261210/sentences/mail-carrier.mp3",
+      "source": "ElevenLabs_2026-12-10T17_11_31_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "aliases": [],
+      "durationSeconds": 2.743,
+      "sha256": "a1f2adadf0c50b5859b5fbe461291a6219c9108289a7a71c47baa6d5ac6eaa02",
+      "verification": "MP3 giải mã có tiếng. Whisper nhận dạng khớp nội dung.",
+      "asr": "A mail carrier delivers letters."
+    },
+    {
+      "text": "It is peach.",
+      "file": "shared/answer-audio/grade2-adam-turbo-20261210/sentences/peach.mp3",
+      "source": "ElevenLabs_2026-12-10T17_14_15_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "aliases": [],
+      "durationSeconds": 1.385,
+      "sha256": "d774617c146dd8e54203fe84f0c6b61234883c65e611f7f450310d6e38817d86",
+      "verification": "MP3 giải mã có tiếng. Whisper nhận dạng khớp nội dung.",
+      "asr": "It is Peach."
+    },
+    {
+      "text": "I like peas.",
+      "file": "shared/answer-audio/grade2-adam-turbo-20261210/sentences/peas.mp3",
+      "source": "ElevenLabs_2026-12-10T17_14_37_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "aliases": [],
+      "durationSeconds": 1.254,
+      "sha256": "710d10430b1228c035b3784fab1c0ee7dad1b209d61646ef627602e76d3791ee",
+      "verification": "MP3 giải mã có tiếng. Whisper nhận dạng khớp nội dung.",
+      "asr": "I like peas."
+    },
+    {
+      "text": "A photographer takes photos.",
+      "file": "shared/answer-audio/grade2-adam-turbo-20261210/sentences/photographer.mp3",
+      "source": "ElevenLabs_2026-12-10T17_11_37_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "aliases": [],
+      "durationSeconds": 2.403,
+      "sha256": "1c84d8cd14bb6bccb10dfb787775a2ec652c8210d60ae54c2d2e9139977f675c",
+      "verification": "MP3 giải mã có tiếng. Whisper nhận dạng khớp nội dung.",
+      "asr": "A photographer takes photos."
+    },
+    {
+      "text": "A plumber fixes pipes.",
+      "file": "shared/answer-audio/grade2-adam-turbo-20261210/sentences/plumber.mp3",
+      "source": "ElevenLabs_2026-12-10T17_11_43_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "aliases": [],
+      "durationSeconds": 2.038,
+      "sha256": "70a2f355804cf9151f5446121e40e8ebef79208547d0f055470a99ccf0803ca8",
+      "verification": "MP3 giải mã có tiếng. Whisper nhận dạng khớp nội dung.",
+      "asr": "A plumber fixes pipes."
+    },
+    {
+      "text": "I can pull the toy wagon.",
+      "file": "shared/answer-audio/grade2-adam-turbo-20261210/sentences/pull.mp3",
+      "source": "ElevenLabs_2026-12-10T17_26_35_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "aliases": [],
+      "durationSeconds": 2.168,
+      "sha256": "d3b88694758ed48c9564831c7cc047a11d98b1ab7fa3120333a619fd285ca031",
+      "verification": "MP3 giải mã có tiếng. Whisper nhận dạng khớp nội dung.",
+      "asr": "I can pull the toy wagon"
+    },
+    {
+      "text": "I push the shopping cart.",
+      "file": "shared/answer-audio/grade2-adam-turbo-20261210/sentences/push.mp3",
+      "source": "ElevenLabs_2026-12-10T17_12_08_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "aliases": [],
+      "durationSeconds": 2.116,
+      "sha256": "006f70f06b16db936556bbae3d0f53efa9b54a67c4e7f4e934dd29dd3de3c6ed",
+      "verification": "MP3 giải mã có tiếng. Whisper nhận dạng khớp nội dung.",
+      "asr": "I push the shopping cart."
+    },
+    {
+      "text": "I wear rain boots when it rains.",
+      "file": "shared/answer-audio/grade2-adam-turbo-20261210/sentences/rain-boots.mp3",
+      "source": "ElevenLabs_2026-12-10T17_14_10_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "aliases": [],
+      "durationSeconds": 2.638,
+      "sha256": "27d6042bcc7c87a9e21ddb801e7b47a88a3e176107c789c76b415ad48a9ebf43",
+      "verification": "MP3 giải mã có tiếng. Whisper nhận dạng khớp nội dung.",
+      "asr": "I wear rain boots when it rains."
+    },
+    {
+      "text": "It is a raspberry.",
+      "file": "shared/answer-audio/grade2-adam-turbo-20261210/sentences/raspberry.mp3",
+      "source": "ElevenLabs_2026-12-10T17_14_43_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "aliases": [],
+      "durationSeconds": 1.855,
+      "sha256": "84588dd8b26ad4deae8da6e31b17a7cba4213f12ebe111a1479e965dbd6f8011",
+      "verification": "MP3 giải mã có tiếng. Whisper nhận dạng khớp nội dung.",
+      "asr": "It is a raspberry."
+    },
+    {
+      "text": "I feel relieved.",
+      "file": "shared/answer-audio/grade2-adam-turbo-20261210/sentences/relieved.mp3",
+      "source": "ElevenLabs_2026-12-10T17_14_32_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "aliases": [],
+      "durationSeconds": 1.567,
+      "sha256": "8a4bd89d71d4ce4066efeeaadd4e089367a187d52b49bf6e0208638867128fe6",
+      "verification": "MP3 giải mã có tiếng. Whisper nhận dạng khớp nội dung.",
+      "asr": "I feel relieved."
+    },
+    {
+      "text": "This is a sailboat.",
+      "file": "shared/answer-audio/grade2-adam-turbo-20261210/sentences/sailboat.mp3",
+      "source": "ElevenLabs_2026-12-10T17_15_48_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "aliases": [],
+      "durationSeconds": 1.75,
+      "sha256": "da6e33c0ecdfe95704da0c0dcce2451f08c602ba06d63beb37f3284fb18b45c2",
+      "verification": "MP3 giải mã có tiếng. Whisper nhận dạng khớp nội dung.",
+      "asr": "This is a sailboat."
+    },
+    {
+      "text": "I see a seashell.",
+      "file": "shared/answer-audio/grade2-adam-turbo-20261210/sentences/seashell.mp3",
+      "source": "ElevenLabs_2026-12-10T17_13_41_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "aliases": [],
+      "durationSeconds": 1.698,
+      "sha256": "d0a483099c5ddfcbb4311a2461a9a7c13ebf79b47fa6f1376002ddef0b989f35",
+      "verification": "MP3 giải mã có tiếng. Whisper nhận dạng khớp nội dung.",
+      "asr": "I see a seashell."
+    },
+    {
+      "text": "I have a spinning top.",
+      "file": "shared/answer-audio/grade2-adam-turbo-20261210/sentences/spinning-top.mp3",
+      "source": "ElevenLabs_2026-12-10T17_15_31_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "aliases": [],
+      "durationSeconds": 1.802,
+      "sha256": "403fd4a72927af8f40f4e8b5dddc79dbe78592e9551b5f7a3a26c5602ee45157",
+      "verification": "MP3 giải mã có tiếng. Whisper nhận dạng khớp nội dung.",
+      "asr": "I have a spinning top."
+    },
+    {
+      "text": "Look at the little sprout.",
+      "file": "shared/answer-audio/grade2-adam-turbo-20261210/sentences/sprout.mp3",
+      "source": "ElevenLabs_2026-12-10T17_16_15_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "aliases": [],
+      "durationSeconds": 1.907,
+      "sha256": "d08808e36f45961c83fd7da94f2ecd64a163ae128d34e58cd422794c27cc9c63",
+      "verification": "MP3 giải mã có tiếng. Whisper nhận dạng khớp nội dung.",
+      "asr": "Look at the little sprout."
+    },
+    {
+      "text": "Stir the batter.",
+      "file": "shared/answer-audio/grade2-adam-turbo-20261210/sentences/stir.mp3",
+      "source": "ElevenLabs_2026-12-10T17_16_37_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "aliases": [],
+      "durationSeconds": 1.49,
+      "sha256": "f7be6bf3ed359aca46df296f7aefe6927e14bacce70a7d57337d3ac67b08c615",
+      "verification": "MP3 giải mã có tiếng. Whisper nhận dạng khớp nội dung.",
+      "asr": "Stir the batter"
+    },
+    {
+      "text": "I sweep the floor.",
+      "file": "shared/answer-audio/grade2-adam-turbo-20261210/sentences/sweep.mp3",
+      "source": "ElevenLabs_2026-12-10T17_12_51_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "aliases": [],
+      "durationSeconds": 1.802,
+      "sha256": "18d04aed3e0836583d8cac2d414c7745193c05712174bd0f0af17860737f08f8",
+      "verification": "MP3 giải mã có tiếng. Whisper nhận dạng khớp nội dung.",
+      "asr": "I sweep the floor."
+    },
+    {
+      "text": "This is my thigh.",
+      "file": "shared/answer-audio/grade2-adam-turbo-20261210/sentences/thigh.mp3",
+      "source": "ElevenLabs_2026-12-10T17_10_04_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "aliases": [],
+      "durationSeconds": 1.698,
+      "sha256": "e62530e4d2c92634ac36d3a10b90fae1c1fed909f1e3bc62dfb7c233d58873f1",
+      "verification": "MP3 giải mã có tiếng. Whisper nhận dạng khớp nội dung.",
+      "asr": "This is my thigh."
+    },
+    {
+      "text": "It is three fifteen.",
+      "file": "shared/answer-audio/grade2-adam-turbo-20261210/sentences/three-fifteen.mp3",
+      "source": "ElevenLabs_2026-12-10T17_15_53_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "aliases": [],
+      "durationSeconds": 1.933,
+      "sha256": "0cb32a0ee3d7460c4b102b9713647176351815b73038bd4d1a0fffd4909f5d6d",
+      "verification": "MP3 giải mã có tiếng. ASR ghi giờ dưới dạng số 3.15.",
+      "asr": "It is 3.15"
+    },
+    {
+      "text": "I can throw the ball.",
+      "file": "shared/answer-audio/grade2-adam-turbo-20261210/sentences/throw.mp3",
+      "source": "ElevenLabs_2026-12-10T17_12_32_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "aliases": [],
+      "durationSeconds": 1.567,
+      "sha256": "f094cd4f61e795e3c2f1efacd4c34e53d580c54f943e146516860d3d43b7250d",
+      "verification": "MP3 giải mã có tiếng. Whisper nhận dạng khớp nội dung.",
+      "asr": "I can throw the ball."
+    },
+    {
+      "text": "They are twins.",
+      "file": "shared/answer-audio/grade2-adam-turbo-20261210/sentences/twins.mp3",
+      "source": "ElevenLabs_2026-12-10T17_14_26_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "aliases": [],
+      "durationSeconds": 1.515,
+      "sha256": "b1f40b75399fc50b4934baf73fec8dacd43528ae815975018af08839b7054524",
+      "verification": "MP3 giải mã có tiếng. Whisper nhận dạng khớp nội dung.",
+      "asr": "They are twins."
+    },
+    {
+      "text": "I wash my hands.",
+      "file": "shared/answer-audio/grade2-adam-turbo-20261210/sentences/wash.mp3",
+      "source": "ElevenLabs_2026-12-10T17_12_45_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "aliases": [],
+      "durationSeconds": 1.515,
+      "sha256": "a375ddc3d276f33602bd32c706ede74625eddd001b08872791f8d7473c346146",
+      "verification": "MP3 giải mã có tiếng. Whisper nhận dạng khớp nội dung.",
+      "asr": "I wash my hands."
+    },
+    {
+      "text": "I can wave to say hello.",
+      "file": "shared/answer-audio/grade2-adam-turbo-20261210/sentences/wave.mp3",
+      "source": "ElevenLabs_2026-12-10T17_26_39_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "aliases": [],
+      "durationSeconds": 1.985,
+      "sha256": "af978b1e5a82f671bfd357b27cca382bd0c45248868b863f8db757917a5df004",
+      "verification": "MP3 giải mã có tiếng. Whisper nhận dạng khớp nội dung.",
+      "asr": "I can wave to say hello."
+    },
+    {
+      "text": "It is the weekend.",
+      "file": "shared/answer-audio/grade2-adam-turbo-20261210/sentences/weekend.mp3",
+      "source": "ElevenLabs_2026-12-10T17_14_20_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "aliases": [],
+      "durationSeconds": 1.515,
+      "sha256": "9501a9321a6df85997a026b4a2403aa491d8751d9dc8e02b78abe8af99186d52",
+      "verification": "MP3 giải mã có tiếng. Whisper nhận dạng khớp nội dung.",
+      "asr": "It is the weekend."
+    },
+    {
+      "text": "I see a wheelbarrow.",
+      "file": "shared/answer-audio/grade2-adam-turbo-20261210/sentences/wheelbarrow.mp3",
+      "source": "ElevenLabs_2026-12-10T17_13_59_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "aliases": [],
+      "durationSeconds": 1.75,
+      "sha256": "2722ee3d060e6b4f62a2da6f5e4ee479d8f650bc675f2e73728b4ee81605dcf0",
+      "verification": "MP3 giải mã có tiếng. Whisper nhận dạng khớp nội dung.",
+      "asr": "I see a wheelbarrow"
+    },
+    {
+      "text": "There are zero apples.",
+      "file": "shared/answer-audio/grade2-adam-turbo-20261210/sentences/zero.mp3",
+      "source": "ElevenLabs_2026-12-10T17_14_55_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "aliases": [
+        "There are 0 apples"
+      ],
+      "durationSeconds": 2.038,
+      "sha256": "16fd90215bc0bbe58a5485040c4c179a9000b14fa8cd8a400e4623db1c6e538f",
+      "verification": "MP3 giải mã có tiếng. Whisper nhận dạng khớp nội dung.",
+      "asr": "There are zero apples."
+    }
+  ],
+  "verification": "FFmpeg giải mã 116 tệp. Whisper nhận dạng khớp nguyên văn sau chuẩn hóa dấu câu ở 112 tệp; 4 trường hợp còn lại là chữ số hoặc từ đồng âm. Chưa nghe thủ công từng MP3."
+}

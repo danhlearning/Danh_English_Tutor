@@ -28,7 +28,7 @@
     const sentence = (item, count) => 'There ' + (item.count === 1 ? 'is' : 'are') +
       ' ' + count + ' ' + (item.count === 1 ? item.itemSingular : item.itemPlural);
     primary = item => sentence(item, numberToWords(item.count).toLowerCase());
-    answers = item => [sentence(item, item.count), primary(item)];
+    answers = item => [sentence(item, item.count), primary(item), item.count === 0 ? sentence(item, 'no') : null];
   } else if (topic === 'dates') {
     prepare = () => { countList = shuffleArray(dateQuestions); countIdx = 0; };
     questions = () => countList;

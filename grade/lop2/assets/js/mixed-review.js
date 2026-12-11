@@ -8,7 +8,7 @@
   const node = (tag,text,className) => { const n=document.createElement(tag); if(text!==undefined)n.textContent=text; if(className)n.className=className; return n; };
   const labels = {meaning:'🌼 Chọn nghĩa',listening:'🎧 Nghe chọn từ',spelling:'✏️ Gõ từ',sentence:'🧩 Xếp câu',gap:'🌉 Điền từ vào câu',letters:'🔎 Tìm chữ thiếu',dialogue:'💬 Chọn lời đáp','sentence-listening':'🐚 Nghe chọn câu',writing:'📝 Viết câu'};
   const outcomes = {first:'Đúng ngay',retry:'Tự sửa đúng',hinted:'Đúng có gợi ý',revealed:'Đã xem đáp án',skipped:'Bỏ qua'};
-  let letterReview;
+  let letterReview, pendingAnswer;
   let draft = new Set(model.state.selected), pickerTrigger;
   const REVEAL_DELAY=30000;
   let revealTimer, waitAnswer, waitStarted=0, inputTimer;
@@ -149,6 +149,7 @@
     el('task-context').hidden=!['gap','dialogue'].includes(t.mode);el('task-context').textContent=t.mode==='dialogue'?record.context:record.meaning;
     el('puzzle').hidden=!['gap','letters'].includes(t.mode);el('puzzle').textContent=record.masked||'';el('puzzle').classList.toggle('letter-puzzle',t.mode==='letters');
     el('listen').hidden=!done&&!['meaning','listening','sentence-listening'].includes(t.mode);
+    el('listen').disabled=pendingAnswer===a;
     el('listen').textContent=done?'🔊 Nghe lại đáp án':t.mode==='sentence-listening'?'🔊 Nghe câu tiếng Anh':'🔊 Nghe từ tiếng Anh';
     el('answer-form').hidden=!['spelling','writing'].includes(t.mode);el('sentence').hidden=t.mode!=='sentence';
     el('answer-label').textContent=t.mode==='writing'?'Gõ câu tiếng Anh':'Gõ từ tiếng Anh';
@@ -163,7 +164,7 @@
       b.addEventListener('click',()=>submit(key));el('choices').append(b);
     }
     if(t.mode==='sentence')renderTokens();
-    el('help').hidden=done;el('next').hidden=!done;el('next').textContent=r.index===r.tasks.length-1?'Xem tổng kết →':'Câu tiếp theo →';
+    el('help').hidden=done;el('next').hidden=!['revealed','skipped'].includes(a.outcome);el('next').textContent=r.index===r.tasks.length-1?'Xem tổng kết →':'Câu tiếp theo →';
     if(done)message(resolvedMessage(),['first','retry','hinted'].includes(a.outcome)?'good':'help');
     else if(a.hint)message(hintText(),'help');
     else if(a.mistakes)message('Em đã thử rồi. Hãy suy nghĩ và thử lại nhé!','wrong');
@@ -188,8 +189,17 @@
       play();message('Chưa đúng. Em thử lại nhé! Có thể dùng gợi ý nếu cần.','wrong');el('answer').setAttribute('aria-invalid','true');
       effects.feedback('bad',el('question'));return;
     }
-    play();effects.feedback(status==='first'?'good':'corrected',el('question'));el('next').focus({preventScroll:true});
-    window.DanhAnswerSpeech.say(model.expected());
+    const answer=model.answer;
+    pendingAnswer=answer;
+    play();effects.feedback(status==='first'?'good':'corrected',el('question'));
+    Promise.allSettled([
+      new Promise(resolve=>setTimeout(resolve,850)),
+      Promise.resolve(window.DanhAnswerSpeech.say(model.expected(),{vocabulary:!['sentence','writing','sentence-listening'].includes(model.task.mode)}))
+    ]).then(()=>{
+      if(pendingAnswer!==answer)return;
+      pendingAnswer=null;
+      if(model.answer===answer){el('listen').disabled=false;advanceCorrect();}
+    });
   }
   el('answer').addEventListener('input',event=>{
     clearTimeout(inputTimer);model.draft(el('answer').value);storageNotice();
@@ -205,7 +215,13 @@
     if(id==='reveal'&&!revealReady())return;
     if(model.resolve(outcome)){play();effects.feedback('help',el('feedback'));el('next').focus({preventScroll:true});}
   });
-  el('next').addEventListener('click',()=>{if(model.next()){play(true);effects.feedback(model.task?'next':'complete',el(model.task?'question':'result-title'));}});
+  function next() {
+    if(model.next()){play(true);effects.feedback(model.task?'next':'complete',el(model.task?'question':'result-title'));}
+  }
+  function advanceCorrect(){
+    if(!document.hidden&&!el('play').hidden&&!pendingAnswer&&['first','retry','hinted'].includes(model.answer?.outcome))next();
+  }
+  el('next').addEventListener('click',next);
   el('listen').addEventListener('click',()=>{
     effects.stop();
     window.DanhAnswerSpeech.say(model.expected());
@@ -239,10 +255,10 @@
     },
     max:8,onStart:words=>start(words.map(word=>word.key))
   }));
-  el('resume').addEventListener('click',()=>play(true));el('leave').addEventListener('click',()=>{setup();el('pick-units').focus();});
+  el('resume').addEventListener('click',()=>{play(true);advanceCorrect();});el('leave').addEventListener('click',()=>{setup();el('pick-units').focus();});
   el('choose-again').addEventListener('click',()=>{setup();el('pick-units').focus();});
   el('retry').addEventListener('click',()=>{const tasks=model.needsReview();if(!tasks.length)return;model.start(tasks);play(true);effects.feedback('start',el('question'));});
-  document.addEventListener('visibilitychange',()=>{clearTimeout(inputTimer);pauseReveal();if(!document.hidden)resumeReveal();});
+  document.addEventListener('visibilitychange',()=>{clearTimeout(inputTimer);pauseReveal();if(!document.hidden){resumeReveal();advanceCorrect();}});
   window.addEventListener('pagehide',()=>{clearTimeout(inputTimer);pauseReveal();effects.stop();model.save();});
   model.save();setup();
   letterReview=window.DanhGrade2LetterReview.connect({units:model.units,open:()=>screen('letter-review'),back:setup,termSplit:config.termSplit||model.units.length/2,complete:result=>{if(!model.round||model.round.letterDone)return;model.round.letterDone=true;model.round.letterResult=result;model.finishRound();play(true);}});

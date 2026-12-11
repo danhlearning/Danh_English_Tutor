@@ -105,7 +105,9 @@ const speechTimeoutMs = window.DanhYoungSpeech.timeoutFor();
     { num: 47, name: 'Deer', ipa: '/dɪr/', meaning: 'Hươu / Nai', emoji: '🦌', hex: '#D69E2E' },
     { num: 48, name: 'Squirrel', ipa: '/ˈskwɝː.əl/', meaning: 'Con sóc', emoji: '🐿️', hex: '#DD6B20' },
     { num: 49, name: 'Snail', ipa: '/sneɪl/', meaning: 'Ốc sên', emoji: '🐌', hex: '#A0AEC0' },
-    { num: 50, name: 'Koala', ipa: '/koʊˈɑː.lə/', meaning: 'Gấu Koala', emoji: '🐨', hex: '#718096' }
+    { num: 50, name: 'Koala', ipa: '/koʊˈɑː.lə/', meaning: 'Gấu Koala', emoji: '🐨', hex: '#718096' },
+    { num: 51, name: 'Goose', ipa: '/ɡuːs/', meaning: 'Con ngỗng', hex: '#508789', artFile: 'goose-pencil-20261210.webp',
+      audioFile: '../../shared/answer-audio/grade2-adam-turbo-20261210/goose.mp3' },
   ];
 
   /* DỮ LIỆU CÂU ĐẾM GAME 4 (Bao gồm số nhiều bất quy tắc) */
@@ -125,12 +127,13 @@ const speechTimeoutMs = window.DanhYoungSpeech.timeoutFor();
     { count: 5, itemSingular: 'penguin', itemPlural: 'penguins', emoji: '🐧' },
     { count: 9, itemSingular: 'ant', itemPlural: 'ants', emoji: '🐜' },
     { count: 2, itemSingular: 'turtle', itemPlural: 'turtles', emoji: '🐢' },
-    { count: 3, itemSingular: 'kangaroo', itemPlural: 'kangaroos', emoji: '🦘' }
+    { count: 3, itemSingular: 'kangaroo', itemPlural: 'kangaroos', emoji: '🦘' },
+    { count: 2, itemSingular: "goose", itemPlural: "geese", emoji: "🪿" },
   ];
 
   /* Use one lightweight pencil picture for vocabulary and every game. */
   animalsList.forEach(word => {
-    const file = word.name.toLowerCase() + '-pencil-20261114.webp';
+    const file = word.artFile || word.name.toLowerCase() + '-pencil-20261114.webp';
     word.image = './assets/images/pencil/animals/' + file;
     word.emoji = `<img class="animals-pencil-art" src="./assets/images/pencil/compact/animals/${file}" srcset="./assets/images/pencil/compact/animals/${file} 480w, ${word.image} 768w" sizes="(max-width:600px) 110px, 140px" alt="" width="360" height="360" loading="lazy" decoding="async">`;
   });
@@ -146,7 +149,7 @@ const speechTimeoutMs = window.DanhYoungSpeech.timeoutFor();
   let speechSerial = 0;
   let usVoice = null;
   const wordAudioFiles = new Map(animalsList.map(item => [item.name.toLowerCase(),
-    `./assets/audio/animals/${item.name.toLowerCase()}.mp3?v=us-ljspeech-2`]));
+    item.audioFile || `./assets/audio/animals/${item.name.toLowerCase()}.mp3?v=us-ljspeech-2`]));
 
   function refreshUSVoice() {
     try {

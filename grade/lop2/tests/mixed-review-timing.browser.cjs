@@ -1,12 +1,13 @@
-const {chromium}=require('playwright');
+const {chromium}=require(process.env.PLAYWRIGHT_MODULE||'playwright');
 const assert=require('node:assert/strict');
+const base=process.env.LESSON_BASE_URL||'http://127.0.0.1:8001';
 (async()=>{
   const browser=await chromium.launch({channel:'msedge',headless:true});
   try {
     const c=await browser.newContext({viewport:{width:390,height:844},reducedMotion:'reduce'});
     const p=await c.newPage();
     await p.clock.install();
-    await p.goto('http://127.0.0.1:8001/grade/lop2/review.html');
+    await p.goto(base+'/grade/lop2/review.html');
     await p.locator('#mode-summary').click();
     await p.locator('#mode-choices input[value=spelling]').check();
     for(const input of await p.locator('#mode-choices input:not([value=spelling])').all())await input.uncheck();

@@ -324,7 +324,8 @@
         <circle cx="84" cy="38" r="4" fill="#2E7D32"/>
       </svg>`,
       ipa: '/rɪˈlækst/', meaning: 'Thư giãn', sentence: 'I am relaxed.', hex: '#81C784'
-    }
+    },
+    { name: "Relieved", meaning: "nhẹ nhõm", ipa: "/rɪˈliːvd/", sentence: "I feel relieved.", hex: "#508789", svg: "😌" },
   ];
   window.DanhAdamVocabulary = emotionsVocabulary;
   window.DanhPencil?.apply('feeling', emotionsVocabulary);
@@ -351,7 +352,8 @@
     { svg: emotionsVocabulary[16].svg, vietnamese: 'Anh ấy bẽn lẽn xấu hổ.', hint: 'Anh ấy + là/thì + [Cảm xúc]', answer: 'He is shy' },
     { svg: emotionsVocabulary[17].svg, vietnamese: 'Tôi bị bối rối.', hint: 'Tôi + là/thì + [Cảm xúc]', answer: 'I am confused' },
     { svg: emotionsVocabulary[18].svg, vietnamese: 'Tôi tự hào về bạn.', hint: 'Tôi + là/thì + tự hào + về bạn', answer: 'I am proud of you' },
-    { svg: emotionsVocabulary[19].svg, vietnamese: 'Tôi cảm thấy thư giãn.', hint: 'Tôi + là/thì + [Cảm xúc]', answer: 'I am relaxed' }
+    { svg: emotionsVocabulary[19].svg, vietnamese: 'Tôi cảm thấy thư giãn.', hint: 'Tôi + là/thì + [Cảm xúc]', answer: 'I am relaxed' },
+    { target: "relieved", prompt: "Tôi thấy nhẹ nhõm.", vietnamese: "Tôi thấy nhẹ nhõm.", hint: "I feel + cảm xúc", answer: "I feel relieved." },
   ];
   window.DanhPencil?.questions('feeling', sentenceQuestions, emotionsVocabulary);
 

@@ -59,6 +59,7 @@
                   'Seventeen', 'Eighteen', 'Nineteen'];
     const tens = ['', '', 'Twenty', 'Thirty', 'Forty', 'Fifty', 'Sixty', 'Seventy', 'Eighty', 'Ninety'];
 
+    if (n === 0) return 'Zero';
     if (n === 100) return 'One hundred';
     if (n < 20) return ones[n];
     const digit = n % 10;
@@ -67,7 +68,7 @@
 
   /* 2. Phiên âm IPA mẫu cho các số nền tảng */
   const ipaMap = {
-    1: '/wʌn/', 2: '/tuː/', 3: '/θriː/', 4: '/fɔːr/', 5: '/faɪv/',
+    0: '/ˈzɪr.oʊ/', 1: '/wʌn/', 2: '/tuː/', 3: '/θriː/', 4: '/fɔːr/', 5: '/faɪv/',
     6: '/sɪks/', 7: '/ˈsɛvən/', 8: '/eɪt/', 9: '/naɪn/', 10: '/tɛn/',
     11: '/ɪˈlɛvən/', 12: '/twɛlv/', 13: '/ˌθɜːrˈtiːn/', 14: '/ˌfɔːrˈtiːn/', 15: '/ˌfɪfˈtiːn/',
     16: '/ˌsɪksˈtiːn/', 17: '/ˌsɛvənˈtiːn/', 18: '/ˌeɪˈtiːn/', 19: '/ˌnaɪnˈtiːn/', 20: '/ˈtwɛnti/',
@@ -78,7 +79,7 @@
 
   /* 3. TẠO DỮ LIỆU ĐẦY ĐỦ 1 TỚI 100 DÙNG CHO GAME */
   const all100Numbers = [];
-  for (let i = 1; i <= 100; i++) {
+  for (let i = 0; i <= 100; i++) {
     const word = numberToWords(i);
     all100Numbers.push({
       num: i,
@@ -92,7 +93,7 @@
 
   /* 4. DỮ LIỆU DÀNH RIÊNG CHO TRANG TỪ VỰNG (1->30, 99, 100) */
   const vocabNumbers = [
-    ...all100Numbers.slice(0, 30),
+    ...all100Numbers.slice(0, 31),
     all100Numbers.find(item => item.num === 99),
     all100Numbers.find(item => item.num === 100)
   ];
@@ -148,7 +149,8 @@
     { count: 6, itemSingular: 'panda', itemPlural: 'pandas', emoji: '🐼' },
     { count: 15, itemSingular: 'fox', itemPlural: 'foxes', emoji: '🦊' },
     { count: 1, itemSingular: 'unicorn', itemPlural: 'unicorns', emoji: '🦄' },
-    { count: 21, itemSingular: 'leaf', itemPlural: 'leaves', emoji: '🍃' }
+    { count: 21, itemSingular: 'leaf', itemPlural: 'leaves', emoji: '🍃' },
+    { count: 0, itemSingular: "apple", itemPlural: "apples", emoji: "🍎" },
   ];
 
   let flashcardDeck = [];
@@ -480,6 +482,10 @@
     input.focus();
 
     container.innerHTML = '';
+    if (item.count === 0) {
+      container.textContent = 'Trong giỏ không có quả táo nào.';
+      return;
+    }
     for(let i = 0; i < item.count; i++) {
       const span = document.createElement('span');
       span.className = 'item-emoji';

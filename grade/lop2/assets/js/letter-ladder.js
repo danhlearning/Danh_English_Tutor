@@ -14,13 +14,26 @@
    const visible=()=>stage.isConnected&&!document.hidden&&!stage.closest('[hidden],[inert],.tab-content:not(.active)')&&!document.querySelector('dialog[open]')&&stage.getClientRects().length>0;
    const cleanup=()=>{if(cleaned)return;cleaned=true;clearTimeout(timer);release?.();document.removeEventListener('visibilitychange',hidden);window.removeEventListener('pagehide',cancel);stage.removeEventListener('click',listenAgain,true);if(advances.get(stage)===cancel){advances.delete(stage);if(stage.dataset.letterAuto==='waiting')delete stage.dataset.letterAuto;}if(cancelAdvance===cancel)cancelAdvance=()=>{};};
    const cancel=()=>{canceled=true;cleanup();};
-   const hidden=()=>{if(document.hidden)cancel();};
-   const listenAgain=event=>{if(event.target.closest?.('.word-picture,[data-danh-picture-listen]'))cancel();};
+   const hidden=()=>{if(document.hidden&&grade!==2)cancel();};
+   const listenAgain=event=>{
+    if(!event.target.closest?.('.word-picture,[data-danh-picture-listen]'))return;
+    cancel();
+    if(grade===2)setTimeout(()=>{
+     if(visible()&&next.isConnected&&game.entry()===task)queueAdvance(stage,round,task,window.DanhAnswerSpeech.whenListeningFinishes());
+    },0);
+   };
    cancelAdvance=cancel;advances.set(stage,cancel);stage.dataset.letterAuto='waiting';
    document.addEventListener('visibilitychange',hidden);window.addEventListener('pagehide',cancel,{once:true});stage.addEventListener('click',listenAgain,true);
    const wait=new Promise(resolve=>{release=resolve;timer=setTimeout(resolve,650);});
    Promise.allSettled([wait,Promise.resolve(speech)]).then(()=>{
     const ready=!canceled&&visible()&&next.isConnected&&stage.contains(next)&&game.state.active===round&&game.entry()===task&&task.result&&task.result!=='seen';
+    if(!canceled&&grade===2&&document.hidden){
+     cleanup();
+     const resume=()=>{if(!document.hidden){document.removeEventListener('visibilitychange',resume);if(visible()&&game.entry()===task)queueAdvance(stage,round,task);}};
+     document.addEventListener('visibilitychange',resume);
+     cancelAdvance=()=>document.removeEventListener('visibilitychange',resume);
+     return;
+    }
     cleanup();if(ready){
      next.click();
      // Keep the next answer ready for learners using an external keyboard.
@@ -62,12 +75,14 @@
     for(const slot of stage.querySelectorAll('.ll-slot'))slot.classList.add('ll-solved');
     status.textContent={first:'Đúng.',corrected:'Đã tự sửa đúng.',hinted:'Đúng với gợi ý.',seen:`Mẫu: ${w.name}`}[t.result];status.dataset.kind=t.result==='seen'?'help':'correct';
     if(t.result!=='seen')status.className='ll-announcement';
-    controls.replaceChildren(button(a.phase===4&&a.index===a.tasks.length-1?'Xem kết quả':'Từ tiếp',()=>navigate(()=>game.next()),'ll-primary'));
+    const next=button(a.phase===4&&a.index===a.tasks.length-1?'Xem kết quả':'Từ tiếp',()=>navigate(()=>game.next()),'ll-primary');
+    next.hidden=grade===2&&t.result!=='seen';
+    controls.replaceChildren(next);
    }
    function check(){const result=game.check();if(!result)return;
     if(result==='empty'){status.textContent=a.phase===4?'Gõ từ trước nha.':'Điền đủ các ô nhé.';return;}
     if(result==='wrong'||result==='repeat'){status.textContent='Chưa khớp rồi, sửa lại nha.';status.dataset.kind='wrong';stage.querySelector('.ll-slots')?.classList.add('ll-wrong');if(result==='wrong')fx('bad',stage.querySelector('.ll-slots,.ll-input'));const reveal=stage.querySelector('.ll-reveal');if(reveal)reveal.hidden=false;return;}
-    showResult();fx(result==='first'?'good':'corrected',stage.querySelector('.ll-slots,.ll-input'));queueAdvance(stage,a,t,window.DanhAnswerSpeech.say(w.name));
+    showResult();fx(result==='first'?'good':'corrected',stage.querySelector('.ll-slots,.ll-input'));queueAdvance(stage,a,t,window.DanhAnswerSpeech.say(w.name,{vocabulary:grade===2}));
    }
    if(a.phase<4){
     const slots=make('div',undefined,'ll-slots');slots.setAttribute('aria-label','Từ cần điền');
@@ -100,7 +115,10 @@
     drawAnswer=()=>{if(input.value!==t.text)input.value=t.text;};
    }
    stage.append(status);
-   if(t.result)showResult();
+   if(t.result){
+    showResult();
+    if(grade===2&&t.result!=='seen')queueMicrotask(()=>{if(controls.isConnected)queueAdvance(stage,a,t);});
+   }
    else{
     drawAnswer();
     controls.append(button('Kiểm tra',check,'ll-primary'),button('Gợi ý',()=>{const letter=game.hint();status.textContent=`Gợi ý: ${letter}`;const reveal=stage.querySelector('.ll-reveal');if(reveal)reveal.hidden=false;fx('help');}));

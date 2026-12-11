@@ -69,7 +69,8 @@
     { name: 'Classmate', emoji: '🎒', ipa: '/ˈklɑːs.meɪt/', meaning: 'Bạn cùng lớp', sentence: 'We are classmates.', hex: '#4A90E2' },
     { name: 'Neighbor', emoji: '🏡', ipa: '/ˈneɪbər/', meaning: 'Hàng xóm', sentence: 'He is my neighbor.', hex: '#FDCB6E' },
     { name: 'Husband', emoji: '🤵', ipa: '/ˈhʌzbənd/', meaning: 'Chồng', sentence: 'He is her husband.', hex: '#2D3436' },
-    { name: 'Wife', emoji: '👰', ipa: '/waɪf/', meaning: 'Vợ', sentence: 'She is his wife.', hex: '#E84393' }
+    { name: 'Wife', emoji: '👰', ipa: '/waɪf/', meaning: 'Vợ', sentence: 'She is his wife.', hex: '#E84393' },
+    { name: "Twins", meaning: "anh chị em sinh đôi", ipa: "/twɪnz/", sentence: "They are twins.", hex: "#508789", emoji: "👫" },
   ];
   window.DanhPencil?.apply('familyfriends', familyVocabulary);
 
@@ -105,7 +106,8 @@
     { target: 'classmate he', emoji: '🎒', prompt: 'Cậu ấy là bạn cùng lớp của tôi. (Dùng "He is...")', answer: 'He is my classmate', altAnswer: 'he is my classmate.' },
     { target: 'uncle this', emoji: '🧔', prompt: 'Đây là chú của tôi. (Giới thiệu dùng "This is...")', answer: 'This is my uncle', altAnswer: 'this is my uncle.' },
     { target: 'aunt this', emoji: '👩‍🦰', prompt: 'Đây là cô/dì của tôi. (Giới thiệu dùng "This is...")', answer: 'This is my aunt', altAnswer: 'this is my aunt.' },
-    { target: 'friends these', emoji: '🧑‍🤝‍🧑', prompt: 'Đây là những người bạn của tôi. (Số nhiều "These are...")', answer: 'These are my friends', altAnswer: 'these are my friends.' }
+    { target: 'friends these', emoji: '🧑‍🤝‍🧑', prompt: 'Đây là những người bạn của tôi. (Số nhiều "These are...")', answer: 'These are my friends', altAnswer: 'these are my friends.' },
+    { target: "twins", prompt: "Họ là anh chị em sinh đôi.", vietnamese: "Họ là anh chị em sinh đôi.", hint: "They are + cách gọi người thân", answer: "They are twins." },
   ];
   window.DanhPencil?.questions('familyfriends', sentenceQuestions, familyVocabulary);
 

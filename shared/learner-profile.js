@@ -154,11 +154,89 @@
   const usDeviceWord = text => /^(giraffe|palette)$/i.test(text);
   const deviceOnlyWord = text => usDeviceWord(text) || grade3DeviceWord(text);
   const libraryWord = text => !grade3DeviceWord(text) && Object.hasOwn(vocabularyVoiceLibrary,text.toLowerCase());
+  const grade2TurboVocabulary = new Set([
+    "architect", "astronaut", "banjo", "basket", "birthday card", "bottom", "bridge", "campfire",
+    "carpenter", "carry", "catch", "clap", "clipboard", "cough", "crossing guard", "doormat",
+    "dry", "electrician", "fairy tale", "fence", "gardener", "goose", "hairdresser", "heavy",
+    "hexagon", "hill", "jar", "key", "kick", "ladder", "laundry room", "librarian",
+    "luggage tag", "mail carrier", "peach", "peas", "photographer", "plumber", "pull", "push",
+    "rain boots", "raspberry", "relieved", "sailboat", "seashell", "spinning top", "sprout", "stir",
+    "sweep", "thigh", "three fifteen", "throw", "twins", "wash", "wave", "weekend",
+    "wheelbarrow", "zero"
+  ]);
+  const grade2TurboSentences = new Map([
+    ["a carpenter makes tables", "carpenter"],
+    ["a gardener takes care of plants", "gardener"],
+    ["a good architect designs houses", "architect"],
+    ["a good electrician fixes lights", "electrician"],
+    ["a hairdresser cuts people's hair", "hairdresser"],
+    ["a librarian works in a library", "librarian"],
+    ["a mail carrier delivers letters", "mail-carrier"],
+    ["a photographer takes photos", "photographer"],
+    ["a plumber fixes pipes", "plumber"],
+    ["an astronaut goes into space", "astronaut"],
+    ["i can catch the ball", "catch"],
+    ["i can clap", "clap"],
+    ["i can play the banjo", "banjo"],
+    ["i can pull the toy wagon", "pull"],
+    ["i can throw the ball", "throw"],
+    ["i can wave to say hello", "wave"],
+    ["i carry the books", "carry"],
+    ["i feel relieved", "relieved"],
+    ["i have a birthday card for you", "birthday-card"],
+    ["i have a cough", "cough"],
+    ["i have a spinning top", "spinning-top"],
+    ["i kick the ball", "kick"],
+    ["i like peas", "peas"],
+    ["i like this fairy tale", "fairy-tale"],
+    ["i need a luggage tag", "luggage-tag"],
+    ["i push the shopping cart", "push"],
+    ["i see a basket", "basket"],
+    ["i see a bridge", "bridge"],
+    ["i see a campfire", "campfire"],
+    ["i see a fence", "fence"],
+    ["i see a hill", "hill"],
+    ["i see a jar", "jar"],
+    ["i see a key", "key"],
+    ["i see a ladder", "ladder"],
+    ["i see a seashell", "seashell"],
+    ["i see a wheelbarrow", "wheelbarrow"],
+    ["i sweep the floor", "sweep"],
+    ["i wash my hands", "wash"],
+    ["i wear rain boots when it rains", "rain-boots"],
+    ["it is a hexagon", "hexagon"],
+    ["it is a raspberry", "raspberry"],
+    ["it is dry today", "dry"],
+    ["it is peach", "peach"],
+    ["it is the weekend", "weekend"],
+    ["it is three fifteen", "three-fifteen"],
+    ["look at the little sprout", "sprout"],
+    ["stir the batter", "stir"],
+    ["the book is heavy", "heavy"],
+    ["the doormat is by the door", "doormat"],
+    ["there are 0 apples", "zero"],
+    ["there are 2 geese", "goose"],
+    ["there are two geese", "goose"],
+    ["there are zero apples", "zero"],
+    ["there is 1 clipboard", "clipboard"],
+    ["there is one clipboard", "clipboard"],
+    ["they are twins", "twins"],
+    ["this is a sailboat", "sailboat"],
+    ["this is my bottom", "bottom"],
+    ["this is my thigh", "thigh"],
+    ["this is the laundry room", "laundry-room"],
+    ["wait for the crossing guard", "crossing-guard"]
+  ]);
   const topicWordRecording = text => {
+    const word = text.toLowerCase();
+    if (grade2Speech && grade2TurboVocabulary.has(word)) {
+      return `shared/answer-audio/grade2-adam-turbo-20261210/${word.replaceAll(' ', '-')}.mp3`;
+    }
+    const sentence = grade2Speech && grade2TurboSentences.get(word.replace(/[.!?]+$/, ''));
+    if (sentence) return `shared/answer-audio/grade2-adam-turbo-20261210/sentences/${sentence}.mp3`;
     const topic = document.body?.dataset.topic;
     if (topic === 'dates') return window.DanhDatesRecording?.(text) || null;
     const recordings = topic === 'bodyparts' ? window.bodyPartsLesson?.wordRecordings : window.grade2ExtendedTopics?.[topic]?.wordRecordings;
-    const word = text.toLowerCase();
     return recordings && Object.hasOwn(recordings, word) ? recordings[word] : null;
   };
   const audioURL = text => new URL(topicWordRecording(text) || (libraryWord(text)
@@ -240,7 +318,7 @@
   const resumeGameMedia = () => {if(!mediaAllowed())return;for(const [surface,items] of preparedWindows){if(surface?.isConnected===false){preparedWindows.delete(surface);continue;}if(surfaceVisible(surface))prepareGameMedia(items,surface);}};
   // Only observe game panels: button feedback and animation classes elsewhere
   // must not schedule another media preparation pass.
-  window.DanhGameFlow={prepare:prepareGameMedia,isPlaying:gamePlaying,speechRate:.95,audioRate:1.15,
+  window.DanhGameFlow={prepare:prepareGameMedia,isPlaying:gamePlaying,speechRate:grade2Speech ? .82 : .95,audioRate:grade2Speech ? .85 : 1.15,
     get stats(){return {ready:[...gameAudio.values()].filter(e=>e.url).length,pending:mediaQueue.length,active:mediaBusy,bytes:mediaBytes,images:gameImages.size};}};
   document.addEventListener('visibilitychange',()=>{if(document.hidden)pauseGameMedia();else {resumeGameMedia();window.DanhVocabularyCards?.warm();}});
   window.addEventListener('offline',pauseGameMedia);
@@ -251,7 +329,7 @@
   window.addEventListener('pageshow',()=>{mediaClosed=false;resumeGameMedia();window.DanhVocabularyCards?.warm();});
   document.documentElement.dataset.answerSpeechVersion='audio-1';
   const answerSpeechState=(state,mode,text)=>{document.documentElement.dataset.answerSpeechState=state;document.documentElement.dataset.answerSpeechMode=mode;document.documentElement.dataset.answerSpeechText=text;document.dispatchEvent(new CustomEvent('danh-answer-speech',{detail:{state,mode,text}}));};
-  let finishAnswerSpeech,answerAudio,answerSpeechToken=0;
+  let finishAnswerSpeech,answerAudio,manualSpeech,answerSpeechToken=0;
   let tapContext,cardTap;
   function stopCardTap(){if(cardTap){cardTap.stop();cardTap=null;}}
   function playCardTap(){
@@ -281,7 +359,7 @@
     const audio=cached?.player || new Audio(cached?.url || audioURL(text));answerAudio=audio;
     try{audio.currentTime=0;}catch{}
     const studyRate = grade2Speech && vocabulary ? .70 : grade2Speech || manual ? .85 : window.DanhYoungSpeech?.audioRate || 1;
-    audio.playbackRate=topicWordRecording(text)||libraryWord(text)||adamVocabulary(text)||grade2SlowWord(text)?1:gamePlaying()?window.DanhGameFlow.audioRate:studyRate;
+    audio.playbackRate=topicWordRecording(text)||libraryWord(text)||adamVocabulary(text)||grade2SlowWord(text)?1:!grade2Speech&&gamePlaying()?window.DanhGameFlow.audioRate:studyRate;
     audio.preservesPitch=true;
     return new Promise(resolve=>{
       let finished=false;
@@ -295,7 +373,11 @@
   };
   window.DanhAnswerSpeech={
     prepare(texts){if(!mediaAllowed())return;for(const text of (texts || []).slice(0,8))queueAudio(text,true);clearTimeout(mediaTimer);mediaTimer=setTimeout(pumpGameMedia,0);},
-    listen(text,{vocabulary=false}={}){return this.say(text,{manual:true,vocabulary});},
+    listen(text,{vocabulary=false}={}){
+      manualSpeech=this.say(text,{manual:true,vocabulary});
+      return manualSpeech;
+    },
+    whenListeningFinishes(){return Promise.resolve(manualSpeech);},
     say(text,{manual=window.DanhListenControls?.isManualRequest() || false,preferSpeech=false,vocabulary=false}={}){
       if((!manual&&!answerSpeechEnabled())||document.hidden)return false;
       const clean=cleanAnswerSpeech(text);
@@ -321,7 +403,7 @@
           utterance.pitch=1;
           utterance.volume=1;
         }
-        if(grade2Speech && vocabulary && !useUSVoice && !gamePlaying())utterance.rate=.72;
+        if(grade2Speech && vocabulary && !useUSVoice)utterance.rate=.72;
         return new Promise(resolve=>{
           let finished=false;
           const done=()=>{if(finished)return;finished=true;clearTimeout(timeout);if(finishAnswerSpeech===done)finishAnswerSpeech=null;resolve(true);};

@@ -143,7 +143,7 @@
     stage.append(count, meaning, image, hint);
     if (round.locked) {
       input.disabled = check.disabled = reveal.disabled = true;
-      next.hidden = false;
+      next.hidden = !round.viewed;
       sentenceStatus(round.result, round.viewed ? 'revealed' : 'correct');
     } else meaning.focus({ preventScroll: true });
   }
@@ -154,6 +154,7 @@
     round.mistakes = 0;
     round.locked = false;
     round.viewed = false;
+    round.ready = false;
     round.draft = '';
     round.result = '';
     renderSentence();
@@ -179,14 +180,15 @@
     round.result = round.mistakes ? 'Em đã sửa đúng!' : 'Chính xác!';
     input.removeAttribute('aria-invalid');
     input.disabled = el('sentence-check').disabled = el('sentence-reveal').disabled = true;
-    el('sentence-next').hidden = false;
     sentenceStatus(round.result, 'correct');
     el('sentence-score').textContent = `Đã học ${round.first + round.retry + round.revealed}/${round.deck.length} · Đúng ngay ${round.first} · Sửa đúng ${round.retry} · Xem đáp án ${round.revealed}`;
     sound(true);
     const currentToken = ++token;
     const wait = new Promise(resolve => { timer = setTimeout(resolve, 1000); });
     Promise.all([wait, speak(question.answer)]).then(() => {
-      if (currentToken === token && activeTab === 'game-count') nextSentence();
+      if (currentToken !== token || activeTab !== 'game-count') return;
+      round.ready = true;
+      if (!document.hidden) nextSentence();
     });
   }
   function revealSentence() {
@@ -203,13 +205,17 @@
     speak(question.answer);
   }
   function switchTab(id, event) {
+    if (id === activeTab) return;
     stop();
     activeTab = id;
     document.querySelectorAll('.tab-content').forEach(node => node.classList.remove('active'));
     document.querySelectorAll('nav .nav-btn').forEach(node => node.classList.remove('active'));
     el(id)?.classList.add('active');
     if (event?.currentTarget) event.currentTarget.classList.add('active');
-    if (id === 'game-count') renderSentence();
+    if (id === 'game-count') {
+      if (round?.locked && !round.viewed) nextSentence();
+      else renderSentence();
+    }
   }
   function onSelectionChange(ids, restart = false) {
     if (selectedReady && !restart && selected.length === ids.length && selected.every(id => ids.includes(id))) return;
@@ -266,6 +272,9 @@
     el('sentence-check').addEventListener('click', checkSentence);
     el('sentence-reveal').addEventListener('click', revealSentence);
     el('sentence-next').addEventListener('click', nextSentence);
+    document.addEventListener('visibilitychange', () => {
+      if (!document.hidden && activeTab === 'game-count' && round?.ready) nextSentence();
+    });
     window.DanhLesson.mount({ topic: progressTopic, words: topic.words, speechLocale: 'en-GB', onSelectionChange });
   });
 })();

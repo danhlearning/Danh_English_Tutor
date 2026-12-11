@@ -220,10 +220,10 @@
       try { window.speechSynthesis?.cancel(); } catch { /* Audio is optional. */ }
     };
     const speakWord = word => {
-      if(window.DanhListenControls?.isManualRequest())return Promise.resolve(window.DanhAnswerSpeech.listen(word.name));
+      if(window.DanhListenControls?.isManualRequest())return Promise.resolve(window.DanhAnswerSpeech.listen(word.name,{vocabulary:true}));
       stopSpeech();
       if (!hasGesture || (effects && !effects.soundEnabled()) || document.hidden) return Promise.resolve();
-      if (useAnswerSpeech || window.DanhGameFlow?.isPlaying()) return Promise.resolve(window.DanhAnswerSpeech.say(word.name));
+      if (useAnswerSpeech || window.DanhGameFlow?.isPlaying()) return Promise.resolve(window.DanhAnswerSpeech.say(word.name,{vocabulary:true}));
       if (!window.speechSynthesis || typeof SpeechSynthesisUtterance === 'undefined' || !window.speechSynthesis.getVoices().some(v=>/^en(?:[-_]|$)/i.test(v.lang))) return Promise.resolve(window.DanhAnswerSpeech.say(word.name));
       return new Promise(resolve => {
         let finished = false;
@@ -542,7 +542,7 @@
         const instruction = document.createElement('p');
         instruction.className = 'learning-instruction';
         instruction.textContent = 'Chọn tranh đúng.';
-        stage.append(instruction, button(pictureMode?'Phát âm':'🔊 Nghe từ', () => pictureMode?window.DanhAnswerSpeech.listen(word.name):speakWord(word)));
+        stage.append(instruction, button(pictureMode?'Phát âm':'🔊 Nghe từ', () => pictureMode?window.DanhAnswerSpeech.listen(word.name,{vocabulary:true}):speakWord(word)));
       }
       const optionsBank = round.deck.length === 1 ? learning.ids : round.deck;
       if (!Array.isArray(answer.options) || answer.options.length !== Math.min(4, optionsBank.length) ||

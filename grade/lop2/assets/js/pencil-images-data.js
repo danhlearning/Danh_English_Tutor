@@ -20,7 +20,8 @@ window.DanhGrade2PencilManifest = {
     "tie": "clothes/tie-pencil-20261114.webp",
     "belt": "clothes/belt-pencil-20261114.webp",
     "pyjamas": "clothes/pyjamas-pencil-20261114.webp",
-    "raincoat": "clothes/raincoat-pencil-20261114.webp"
+    "raincoat": "clothes/raincoat-pencil-20261114.webp",
+    "rain boots": "clothes/rain-boots-pencil-20261210.webp"
   },
   "dates": {
     "monday": "dates/monday-v1.webp",
@@ -63,7 +64,8 @@ window.DanhGrade2PencilManifest = {
     "classmate": "familyfriends/classmate-pencil-20261114.webp",
     "neighbor": "familyfriends/neighbor-pencil-20261114.webp",
     "husband": "familyfriends/husband-pencil-20261114.webp",
-    "wife": "familyfriends/wife-pencil-20261114.webp"
+    "wife": "familyfriends/wife-pencil-20261114.webp",
+    "twins": "familyfriends/twins-pencil-20261210.webp"
   },
   "feeling": {
     "thirsty": "feeling/thirsty-pencil-20261114.webp",
@@ -85,7 +87,8 @@ window.DanhGrade2PencilManifest = {
     "shy": "feeling/shy-pencil-20261114.webp",
     "confused": "feeling/confused-pencil-20261114.webp",
     "proud": "feeling/proud-pencil-20261114.webp",
-    "relaxed": "feeling/relaxed-pencil-20261114.webp"
+    "relaxed": "feeling/relaxed-pencil-20261114.webp",
+    "relieved": "feeling/relieved-pencil-20261210.webp"
   },
   "fooddrinks": {
     "pizza": "fooddrinks/pizza-pencil-20261114.webp",
@@ -107,7 +110,8 @@ window.DanhGrade2PencilManifest = {
     "water": "fooddrinks/water-pencil-20261114.webp",
     "juice": "fooddrinks/juice-pencil-20261114.webp",
     "tea": "fooddrinks/tea-pencil-20261114.webp",
-    "cookie": "fooddrinks/cookie-pencil-20261114.webp"
+    "cookie": "fooddrinks/cookie-pencil-20261114.webp",
+    "peas": "fooddrinks/peas-pencil-20261210.webp"
   },
   "fruits": {
     "apple": "fruits/apple-pencil-20261114.webp",
@@ -127,7 +131,8 @@ window.DanhGrade2PencilManifest = {
     "kiwi": "fruits/kiwi-pencil-20261114.webp",
     "coconut": "fruits/coconut-pencil-20261114.webp",
     "papaya": "fruits/papaya-pencil-20261114.webp",
-    "guava": "fruits/guava-pencil-20261114.webp"
+    "guava": "fruits/guava-pencil-20261114.webp",
+    "raspberry": "fruits/raspberry-pencil-20261210.webp"
   },
   "schoolsupplies": {
     "pencil": "schoolsupplies/pencil-pencil-20261114.webp",
@@ -154,7 +159,8 @@ window.DanhGrade2PencilManifest = {
     "dictionary": "schoolsupplies/dictionary-pencil-20261114.webp",
     "highlighter": "schoolsupplies/highlighter-pencil-20261114.webp",
     "protractor": "schoolsupplies/protractor-pencil-20261114.webp",
-    "backpack": "schoolsupplies/backpack-pencil-20261114.webp"
+    "backpack": "schoolsupplies/backpack-pencil-20261114.webp",
+    "clipboard": "schoolsupplies/clipboard-pencil-20261210.webp"
   },
   "bodyparts": {
     "head": "bodyparts/head-v1.webp",
@@ -189,7 +195,9 @@ window.DanhGrade2PencilManifest = {
     "toes": "bodyparts/toes-boy-v2.webp",
     "ankle": "bodyparts/ankle-boy-v2.webp",
     "heel": "bodyparts/heel-boy-v2.webp",
-    "stomach": "bodyparts/tummy-v1.webp"
+    "stomach": "bodyparts/tummy-v1.webp",
+    "bottom": "bodyparts/bottom-pencil-20261210.webp",
+    "thigh": "bodyparts/thigh-pencil-20261210.webp"
   },
   "householditems": {
     "table": "householditems/table-pencil-20261114.webp",
@@ -207,7 +215,8 @@ window.DanhGrade2PencilManifest = {
     "stove": "householditems/stove-pencil-20261114.webp",
     "wardrobe": "householditems/wardrobe-pencil-20261114.webp",
     "telephone": "householditems/telephone-pencil-20261114.webp",
-    "fan": "householditems/fan-pencil-20261114.webp"
+    "fan": "householditems/fan-pencil-20261114.webp",
+    "doormat": "householditems/doormat-pencil-20261210.webp"
   },
   "verbs": {
     "run": "verbs/run-pencil-20261114.webp",
@@ -229,7 +238,17 @@ window.DanhGrade2PencilManifest = {
     "sit": "verbs/sit-pencil-20261114.webp",
     "stand": "verbs/stand-pencil-20261114.webp",
     "ride": "verbs/ride-pencil-20261114.webp",
-    "fly": "verbs/fly-pencil-20261114.webp"
+    "fly": "verbs/fly-pencil-20261114.webp",
+    "clap": "verbs/clap-pencil-20261210.webp",
+    "wave": "verbs/wave-pencil-20261210.webp",
+    "push": "verbs/push-pencil-20261210.webp",
+    "pull": "verbs/pull-pencil-20261210.webp",
+    "carry": "verbs/carry-pencil-20261210.webp",
+    "catch": "verbs/catch-pencil-20261210.webp",
+    "throw": "verbs/throw-pencil-20261210.webp",
+    "kick": "verbs/kick-pencil-20261210.webp",
+    "wash": "verbs/wash-pencil-20261210.webp",
+    "sweep": "verbs/sweep-pencil-20261210.webp"
   },
   "adjectives": {
     "big": "adjectives/big-v1.webp",
@@ -243,7 +262,8 @@ window.DanhGrade2PencilManifest = {
     "hot": "adjectives/hot-v1.webp",
     "cold": "adjectives/cold-v1.webp",
     "fast": "adjectives/fast-v1.webp",
-    "slow": "adjectives/slow-v1.webp"
+    "slow": "adjectives/slow-v1.webp",
+    "heavy": "adjectives/heavy-pencil-20261210.webp"
   },
   "shapes": {
     "circle": "shapes/circle-pencil-20261114.webp",
@@ -267,7 +287,8 @@ window.DanhGrade2PencilManifest = {
     "puzzle": "toys/puzzle-pencil-20261114.webp",
     "blocks": "toys/blocks-pencil-20261114.webp",
     "drum": "toys/drum-pencil-20261114.webp",
-    "boat": "toys/boat-pencil-20261114.webp"
+    "boat": "toys/boat-pencil-20261114.webp",
+    "spinning top": "toys/spinning-top-pencil-20261210.webp"
   },
   "weather": {
     "sunny": "weather/sunny-pencil-20261114.webp",
@@ -277,7 +298,8 @@ window.DanhGrade2PencilManifest = {
     "snowy": "weather/snowy-pencil-20261114.webp",
     "stormy": "weather/stormy-pencil-20261114.webp",
     "foggy": "weather/foggy-pencil-20261114.webp",
-    "hot": "weather/hot-pencil-20261114.webp"
+    "hot": "weather/hot-pencil-20261114.webp",
+    "dry": "weather/dry-pencil-20261210.webp"
   },
   "rooms": {
     "bedroom": "rooms/bedroom-pencil-20261114.webp",
@@ -286,7 +308,8 @@ window.DanhGrade2PencilManifest = {
     "living room": "rooms/living-room-pencil-20261114.webp",
     "dining room": "rooms/dining-room-pencil-20261114.webp",
     "study": "rooms/study-pencil-20261114.webp",
-    "garage": "rooms/garage-pencil-20261114.webp"
+    "garage": "rooms/garage-pencil-20261114.webp",
+    "laundry room": "rooms/laundry-room-pencil-20261210.webp"
   },
   "transport": {
     "car": "transport/car-pencil-20261114.webp",
@@ -300,7 +323,8 @@ window.DanhGrade2PencilManifest = {
     "motorbike": "transport/motorbike-pencil-20261114.webp",
     "truck": "transport/truck-pencil-20261114.webp",
     "helicopter": "transport/helicopter-pencil-20261114.webp",
-    "scooter": "transport/scooter-pencil-20261114.webp"
+    "scooter": "transport/scooter-pencil-20261114.webp",
+    "sailboat": "transport/sailboat-pencil-20261210.webp"
   },
   "jobs": {
     "doctor": "jobs/doctor-pencil-v2.webp",
@@ -318,7 +342,17 @@ window.DanhGrade2PencilManifest = {
     "singer": "jobs/singer-pencil-v2.webp",
     "dancer": "jobs/dancer-pencil-v2.webp",
     "vet": "jobs/vet-pencil-v2.webp",
-    "artist": "jobs/artist-pencil-v2.webp"
+    "artist": "jobs/artist-pencil-v2.webp",
+    "architect": "jobs/architect-pencil-20261210.webp",
+    "astronaut": "jobs/astronaut-pencil-20261210.webp",
+    "carpenter": "jobs/carpenter-pencil-20261210.webp",
+    "electrician": "jobs/electrician-pencil-20261210.webp",
+    "gardener": "jobs/gardener-pencil-20261210.webp",
+    "hairdresser": "jobs/hairdresser-pencil-20261210.webp",
+    "librarian": "jobs/librarian-pencil-20261210.webp",
+    "mail carrier": "jobs/mail-carrier-pencil-20261210.webp",
+    "photographer": "jobs/photographer-pencil-20261210.webp",
+    "plumber": "jobs/plumber-pencil-20261210.webp"
   },
   "music": {
     "guitar": "music/guitar-pencil-20261114.webp",
@@ -326,7 +360,8 @@ window.DanhGrade2PencilManifest = {
     "drum": "music/drum-pencil-20261114.webp",
     "flute": "music/flute-pencil-20261114.webp",
     "trumpet": "music/trumpet-pencil-20261114.webp",
-    "tambourine": "music/tambourine-pencil-20261114.webp"
+    "tambourine": "music/tambourine-pencil-20261114.webp",
+    "banjo": "music/banjo-pencil-20261210.webp"
   },
   "health": {
     "headache": "health/headache-pencil-20261114.webp",
@@ -334,7 +369,8 @@ window.DanhGrade2PencilManifest = {
     "sore throat": "health/sore-throat-pencil-20261114.webp",
     "fever": "health/fever-pencil-20261114.webp",
     "rest": "health/rest-pencil-20261114.webp",
-    "dentist": "health/dentist-pencil-20261114.webp"
+    "dentist": "health/dentist-pencil-20261114.webp",
+    "cough": "health/cough-pencil-20261210.webp"
   },
   "safety": {
     "wet floor": "safety/wet-floor-pencil-20261114.webp",
@@ -342,7 +378,8 @@ window.DanhGrade2PencilManifest = {
     "crossing": "safety/crossing-pencil-20261114.webp",
     "traffic light": "safety/traffic-light-pencil-20261114.webp",
     "helmet": "safety/helmet-pencil-20261114.webp",
-    "seat belt": "safety/seat-belt-pencil-20261114.webp"
+    "seat belt": "safety/seat-belt-pencil-20261114.webp",
+    "crossing guard": "safety/crossing-guard-pencil-20261210.webp"
   },
   "plants": {
     "seed": "plants/seed-pencil-20261114.webp",
@@ -350,7 +387,8 @@ window.DanhGrade2PencilManifest = {
     "leaf": "plants/leaf-pencil-20261114.webp",
     "watering can": "plants/watering-can-pencil-20261114.webp",
     "flower": "plants/flower-pencil-20261114.webp",
-    "tree": "plants/tree-pencil-20261114.webp"
+    "tree": "plants/tree-pencil-20261114.webp",
+    "sprout": "plants/sprout-pencil-20261210.webp"
   },
   "stories": {
     "story": "stories/story-pencil-20261114.webp",
@@ -358,7 +396,8 @@ window.DanhGrade2PencilManifest = {
     "ending": "stories/ending-pencil-20261114.webp",
     "brave": "stories/brave-pencil-20261114.webp",
     "gentle": "stories/gentle-pencil-20261114.webp",
-    "book": "stories/book-pencil-20261114.webp"
+    "book": "stories/book-pencil-20261114.webp",
+    "fairy tale": "stories/fairy-tale-pencil-20261210.webp"
   },
   "tickets": {
     "ticket": "tickets/ticket-pencil-20261114.webp",
@@ -366,7 +405,8 @@ window.DanhGrade2PencilManifest = {
     "passport": "tickets/passport-pencil-20261114.webp",
     "station": "tickets/station-pencil-20261114.webp",
     "airport": "tickets/airport-pencil-20261114.webp",
-    "bus stop": "tickets/bus-stop-pencil-20261114.webp"
+    "bus stop": "tickets/bus-stop-pencil-20261114.webp",
+    "luggage tag": "tickets/luggage-tag-pencil-20261210.webp"
   },
   "cooking": {
     "bowl": "cooking/bowl-pencil-20261114.webp",
@@ -374,7 +414,8 @@ window.DanhGrade2PencilManifest = {
     "milk": "cooking/milk-pencil-20261114.webp",
     "bread": "cooking/bread-pencil-20261114.webp",
     "rice": "cooking/rice-pencil-20261114.webp",
-    "water": "cooking/water-pencil-20261114.webp"
+    "water": "cooking/water-pencil-20261114.webp",
+    "stir": "cooking/stir-pencil-20261210.webp"
   },
   "celebrations": {
     "lantern": "celebrations/lantern-pencil-20261114.webp",
@@ -382,7 +423,8 @@ window.DanhGrade2PencilManifest = {
     "balloon": "celebrations/balloon-pencil-20261114.webp",
     "invitation": "celebrations/invitation-pencil-20261114.webp",
     "cake": "celebrations/cake-pencil-20261114.webp",
-    "fireworks": "celebrations/fireworks-pencil-20261114.webp"
+    "fireworks": "celebrations/fireworks-pencil-20261114.webp",
+    "birthday card": "celebrations/birthday-card-pencil-20261210.webp"
   },
   "clocks": {
     "two o'clock": "clocks/two-oclock-pencil-20261114.webp",
@@ -391,5 +433,23 @@ window.DanhGrade2PencilManifest = {
     "half past seven": "clocks/half-past-seven-pencil-20261114.webp",
     "quarter past nine": "clocks/quarter-past-nine-pencil-20261114.webp",
     "quarter to six": "clocks/quarter-to-six-pencil-20261114.webp"
+  },
+  "animals": {
+    "goose": "animals/goose-pencil-20261210.webp"
+  },
+  "colors": {
+    "peach": "colors/peach-pencil-20261210.webp"
+  },
+  "nouns": {
+    "basket": "nouns/basket-pencil-20261210.webp",
+    "bridge": "nouns/bridge-pencil-20261210.webp",
+    "fence": "nouns/fence-pencil-20261210.webp",
+    "key": "nouns/key-pencil-20261210.webp",
+    "jar": "nouns/jar-pencil-20261210.webp",
+    "hill": "nouns/hill-pencil-20261210.webp",
+    "seashell": "nouns/seashell-pencil-20261210.webp",
+    "campfire": "nouns/campfire-pencil-20261210.webp",
+    "ladder": "nouns/ladder-pencil-20261210.webp",
+    "wheelbarrow": "nouns/wheelbarrow-pencil-20261210.webp"
   }
 };

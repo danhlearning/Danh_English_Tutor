@@ -51,7 +51,12 @@ function letterTransform(html,file){
  }
  return html.replace(/((?:src|href)=["'][^"'\s<>]*\/(?:site-letter-games|contact-footer|vocabulary-library|vocabulary-game|vocabulary-skills|letter-ladder(?:-core)?|learning-core|learning-effects|animals)\.(?:js|css))(?:\?[^"'\s<>]*)?/g,(_,asset)=>asset+'?v='+(/\/vocabulary-game\.css$/.test(asset)?'review-scroll-20261101':/\/(?:site-letter-games|vocabulary-game|letter-ladder(?:-core)?)\.(?:js|css)$/.test(asset)?'review-letters-20261031':/\/(?:letter-ladder|learning-effects)\.(?:js|css)$/.test(asset)?'ipad-balanced-20261031':/\/animals\.js$/.test(asset)?'pencil-20261114':/\/contact-footer\.js$/.test(asset)?'online-audio-20261028':/\/learning-effects\.js$/.test(asset)?'loading-smooth-20261028':/\/vocabulary-library\.js$/.test(asset)?'online-audio-20261028':/\/topics\/animals\.css$/.test(asset)&&html.includes('animals-shared.js')?'animals-pencil-20261029':version)).replace(/(picture-audio\.js)\?v=[^" ]+/g,file === 'grade/lop2/dates.html' ? '$1?v=calendar-cues-20261108' : '$1?v=loading-smooth-20261028');
 }
-function transform(html,file){return installWordPicker(letterTransform(html,file),file);}
+function transform(html,file){
+ const page=installWordPicker(letterTransform(html,file),file);
+ if(!file.startsWith('grade/lop2/'))return page;
+ const updated=/(src="[^"\s]*(?:shared\/(?:learner-profile|young-learner-speech)|assets\/data\/(?:extended-topics-data|bodyparts-data)|assets\/js\/(?:topics\/[a-z]+|pencil-images-data|bodyparts|extended-topic|legacy-game4(?:-config)?|letter-ladder|learning-core|mixed-review))\.js)(?:\?[^"]*)?(")/g;
+ return page.replace(updated,'$1?v=grade2-supplementary-20261210$2');
+}
 function run(){
  const files=[];for(const folder of ['grade','templates']){const walk=dir=>{for(const e of fs.readdirSync(path.join(root,dir),{withFileTypes:true})){const f=path.posix.join(dir,e.name);if(e.isDirectory())walk(f);else if(f.endsWith('.html'))files.push(f);}};walk(folder);}
  files.push(...fs.readdirSync(root).filter(f=>f.endsWith('.html')));

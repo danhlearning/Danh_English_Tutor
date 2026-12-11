@@ -19,9 +19,9 @@ test('Stomach replaces the taught spelling and retains stable word and question 
   assert.equal(question.imageWordId,'tummy');
   assert(!JSON.stringify(lesson.vocabulary.map(w=>[w.name,w.sentence])).toLowerCase().includes('tummy'));
 });
-test('All 16 additions have a matching sentence and unambiguous singular/plural forms',()=>{
-  const ids = ['face','forehead','eyebrows','eyelashes','cheeks','chin','lips','tongue','chest','back','elbow','wrist','thumb','toes','ankle','heel'];
-  assert.equal(lesson.vocabulary.length,32); assert.equal(lesson.questions.length,32);
+test('All 18 additions have a matching sentence and unambiguous singular/plural forms',()=>{
+  const ids = ['face','forehead','eyebrows','eyelashes','cheeks','chin','lips','tongue','chest','back','elbow','wrist','thumb','toes','ankle','heel','bottom','thigh'];
+  assert.equal(lesson.vocabulary.length,34); assert.equal(lesson.questions.length,34);
   for(const id of ids){
     const word=lesson.vocabulary.find(w=>w.id===id),q=lesson.questions.find(q=>q.id==='body-'+id);
     assert(word?.ipa&&word.meaning&&word.imageDescription,id);
@@ -32,11 +32,11 @@ test('All 16 additions have a matching sentence and unambiguous singular/plural 
     assert.equal(q.targetWordIds[0],id);
   }
 });
-test('All 32 pictures resolve to reviewed assets with unchanged bytes',()=>{
+test('All 34 pictures resolve to reviewed assets with unchanged bytes',()=>{
   vm.runInContext(fs.readFileSync(path.join(root,'assets/js/pencil-images-data.js'),'utf8'),context);
   const repository=path.resolve(root,'../..');
   const review=JSON.parse(fs.readFileSync(path.join(repository,'artifacts/grade2-pencil/bodyparts-expansion-review.json'),'utf8'));
-  assert.equal(review.assets.length,32);
+  assert.equal(review.assets.length,34);
   for(const word of lesson.vocabulary){
     const asset=review.assets.find(a=>a.id===word.id);
     const file=context.window.DanhGrade2PencilManifest.bodyparts[word.name.toLowerCase()];
