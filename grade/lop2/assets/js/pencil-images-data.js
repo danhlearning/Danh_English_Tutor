@@ -291,14 +291,14 @@ window.DanhGrade2PencilManifest = {
     "spinning top": "toys/spinning-top-pencil-20261210.webp"
   },
   "weather": {
-    "sunny": "weather/sunny-pencil-20261114.webp",
-    "rainy": "weather/rainy-pencil-20261114.webp",
-    "cloudy": "weather/cloudy-pencil-20261114.webp",
-    "windy": "weather/windy-pencil-20261114.webp",
-    "snowy": "weather/snowy-pencil-20261114.webp",
-    "stormy": "weather/stormy-pencil-20261114.webp",
-    "foggy": "weather/foggy-pencil-20261114.webp",
-    "hot": "weather/hot-pencil-20261114.webp",
+    "sunny": "weather/sunny-v1.webp",
+    "rainy": "weather/rainy-v1.webp",
+    "cloudy": "weather/cloudy-v1.webp",
+    "windy": "weather/windy-v1.webp",
+    "snowy": "weather/snowy-v1.webp",
+    "stormy": "weather/stormy-v1.webp",
+    "foggy": "weather/foggy-v1.webp",
+    "hot": "weather/hot-v1.webp",
     "dry": "weather/dry-pencil-20261210.webp"
   },
   "rooms": {

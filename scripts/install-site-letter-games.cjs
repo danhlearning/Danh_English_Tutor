@@ -55,7 +55,12 @@ function transform(html,file){
  const page=installWordPicker(letterTransform(html,file),file);
  if(!file.startsWith('grade/lop2/'))return page;
  const updated=/(src="[^"\s]*(?:shared\/(?:learner-profile|young-learner-speech)|assets\/data\/(?:extended-topics-data|bodyparts-data)|assets\/js\/(?:topics\/[a-z]+|pencil-images-data|bodyparts|extended-topic|legacy-game4(?:-config)?|letter-ladder|learning-core|mixed-review))\.js)(?:\?[^"]*)?(")/g;
- return page.replace(updated,'$1?v=grade2-supplementary-20261210$2');
+ return page.replace(updated,(_,asset,quote)=>{
+  let version='grade2-supplementary-20261210';
+  if(file==='grade/lop2/weather.html'&&asset.endsWith('/pencil-images-data.js'))version='weather-original-art-20261211';
+  if(file==='grade/lop2/music.html'&&asset.endsWith('/extended-topics-data.js'))version='flute-audio-20261211';
+  return `${asset}?v=${version}${quote}`;
+ });
 }
 function run(){
  const files=[];for(const folder of ['grade','templates']){const walk=dir=>{for(const e of fs.readdirSync(path.join(root,dir),{withFileTypes:true})){const f=path.posix.join(dir,e.name);if(e.isDirectory())walk(f);else if(f.endsWith('.html'))files.push(f);}};walk(folder);}

@@ -1,0 +1,17 @@
+{
+  "provider": "ElevenLabs",
+  "voice": "Adam - Dominant, Firm",
+  "model": "Eleven Turbo v2 (English-only)",
+  "speed": 0.7,
+  "playbackRate": 1,
+  "recordings": [
+    {
+      "text": "Flute",
+      "file": "shared/answer-audio/grade2-adam-turbo-20261210/flute-v2.mp3",
+      "source": "ElevenLabs_2026-12-11T15_13_47_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "durationSeconds": 0.914,
+      "sha256": "2173f80dc12430e6bc84d72ca61993ad8c249c88b937b1927ebbaa8258955aaf",
+      "verification": "Giao diện ElevenLabs hiển thị 0,70×. FFmpeg giải mã thành công. Whisper nhận dạng đúng 'flute'."
+    }
+  ]
+}

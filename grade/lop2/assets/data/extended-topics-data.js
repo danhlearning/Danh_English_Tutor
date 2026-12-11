@@ -350,6 +350,9 @@
     singer: 'shared/answer-audio/jobs-adam-20261114/singer.mp3',
     dancer: 'shared/answer-audio/jobs-adam-20261114/dancer.mp3'
   };
+  catalog.music.wordRecordings = {
+    flute: 'shared/answer-audio/grade2-adam-turbo-20261210/flute-v2.mp3'
+  };
   catalog.celebrations.wordRecordings = {
     lantern: 'shared/answer-audio/celebrations-adam-20261114/lantern.mp3',
     invitation: 'shared/answer-audio/celebrations-adam-20261114/invitation.mp3'
