@@ -16,13 +16,15 @@
   }
  }
  function drawVocabulary(grid,state,enabled){
-  const cards=[...grid.children].filter(n=>!n.matches('script,style,template,p,h2,h3')&&!n.hidden),size=innerWidth>innerHeight?3:2;
+  const cards=[...grid.children].filter(n=>!n.matches('script,style,template,p,h2,h3')&&!n.hidden);
+  const paired=grid.hasAttribute('data-paired-cards');
+  const size=paired?(innerWidth>=1050?4:2):(innerWidth>innerHeight?3:2);
   if(!enabled){for(const card of grid.children)if(card.classList.contains('gl-card-page-hidden'))card.classList.remove('gl-card-page-hidden');if(grid.classList.contains('gl-vocab-grid'))grid.classList.remove('gl-vocab-grid');if(!state.nav.hidden)state.nav.hidden=true;return;}
   const focused=cards.indexOf(document.activeElement?.closest('.g2-vocab-card,.g6-word-card,.g4-word-card,.vocab-card,.word-card,[data-danh-card-listen]'));
   if(state.size&&state.size!==size)state.index=Math.floor((focused>=0?focused:state.index*state.size)/size);
   if(state.cards.length&&cards.some((card,i)=>state.cards[i]!==card))state.index=0;
   state.size=size;state.cards=cards;state.index=Math.max(0,Math.min(state.index,Math.ceil(cards.length/size)-1));
-  if(!grid.classList.contains('gl-vocab-grid'))grid.classList.add('gl-vocab-grid');const columns=innerWidth<600?1:size;if(grid.style.getPropertyValue('--gl-card-columns')!==String(columns))grid.style.setProperty('--gl-card-columns',String(columns));
+  if(!grid.classList.contains('gl-vocab-grid'))grid.classList.add('gl-vocab-grid');const columns=!paired&&innerWidth<600?1:size;if(grid.style.getPropertyValue('--gl-card-columns')!==String(columns))grid.style.setProperty('--gl-card-columns',String(columns));
   const start=state.index*size,end=Math.min(cards.length,start+size);
   cards.forEach((card,i)=>card.classList.toggle('gl-card-page-hidden',i<start||i>=end));
   const text=cards.length?`Từ ${start+1}–${end} / ${cards.length}`:'Chưa có từ';if(state.status.textContent!==text)state.status.textContent=text;

@@ -1,0 +1,499 @@
+{
+  "provider": "ElevenLabs",
+  "voice": "Adam - Dominant, Firm",
+  "model": "Eleven Turbo v2 (English-only) cho bản thu ngày 13/12/2026",
+  "speed": 0.7,
+  "playbackRate": 1,
+  "verificationMethod": "Đối chiếu văn bản nguồn từng lượt, giải mã FFmpeg và nhận dạng Whisper cục bộ. Ghi nguyên kết quả khác chính tả ở các mục cần lưu ý.",
+  "recordings": [
+    {
+      "text": "Vet",
+      "file": "shared/answer-audio/grade2-adam-turbo-20261210/vet-v2.mp3",
+      "source": "ElevenLabs_2026-12-13T14_55_07_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "durationSeconds": 0.679,
+      "sha256": "a5f707910b5dd442ed291c88f9aace91bf8b676643b2f6617dd1a58feb61ed80",
+      "verification": "FFmpeg giải mã thành công. Whisper nhận dạng ‘VET’."
+    },
+    {
+      "text": "Light",
+      "file": "shared/answer-audio/grade2-adam-turbo-20261210/light.mp3",
+      "source": "ElevenLabs_2026-12-13T14_56_09_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "durationSeconds": 1.149,
+      "sha256": "ae2b9897594232047011fd3c01b85091ffd280e449e8f4bcab2227b6ae5cddef",
+      "verification": "FFmpeg giải mã thành công. Whisper nhận dạng ‘Light’."
+    },
+    {
+      "text": "Soft",
+      "file": "shared/answer-audio/grade2-adam-turbo-20261210/soft.mp3",
+      "source": "ElevenLabs_2026-12-13T14_56_12_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "durationSeconds": 0.731,
+      "sha256": "b6ecd1f9e6864937f914eed7f26a059bdc4f344af7cf77a72e111f6b5e9a2267",
+      "verification": "FFmpeg giải mã thành công. Whisper nhận dạng ‘soft’."
+    },
+    {
+      "text": "Hard",
+      "file": "shared/answer-audio/grade2-adam-turbo-20261210/hard.mp3",
+      "source": "ElevenLabs_2026-12-13T14_56_16_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "durationSeconds": 1.097,
+      "sha256": "f0f504753a611bfe5162e5229e80168a3db50a2e97ecabd16ad70517c321bbbf",
+      "verification": "FFmpeg giải mã thành công. Whisper nhận dạng ‘HARD’."
+    },
+    {
+      "text": "Empty",
+      "file": "shared/answer-audio/grade2-adam-turbo-20261210/empty.mp3",
+      "source": "ElevenLabs_2026-12-13T14_56_20_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "durationSeconds": 1.019,
+      "sha256": "96b04657402ad475f249a167dc3d7069f4c2622d3b5adcd87155558d0f55567f",
+      "verification": "FFmpeg giải mã thành công. Whisper nhận dạng ‘Empty’."
+    },
+    {
+      "text": "Full",
+      "file": "shared/answer-audio/grade2-adam-turbo-20261210/full.mp3",
+      "source": "ElevenLabs_2026-12-13T14_56_24_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "durationSeconds": 0.914,
+      "sha256": "f4b88a82ffbbd2b31352150b94342f7913dbb9b475c3df95330b7ae7d6f2118b",
+      "verification": "FFmpeg giải mã thành công. Whisper nhận dạng ‘full’."
+    },
+    {
+      "text": "Wet",
+      "file": "shared/answer-audio/grade2-adam-turbo-20261210/wet.mp3",
+      "source": "ElevenLabs_2026-12-13T14_56_28_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "durationSeconds": 0.862,
+      "sha256": "67d9b9f4a37f183ee3d39f8e70fdb2e3fa4681b5ae08d5b328d2812d2ed44122",
+      "verification": "FFmpeg giải mã thành công. Whisper nhận dạng ‘Wet.’."
+    },
+    {
+      "text": "Tall",
+      "file": "shared/answer-audio/grade2-adam-turbo-20261210/tall.mp3",
+      "source": "ElevenLabs_2026-12-13T14_56_32_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "durationSeconds": 1.071,
+      "sha256": "91909684a66155edc83fd01504d073984e4de6b6842dcf5e9abbc087f1d3e87e",
+      "verification": "FFmpeg giải mã thành công. Whisper nhận dạng ‘Tall.’."
+    },
+    {
+      "text": "Bright",
+      "file": "shared/answer-audio/grade2-adam-turbo-20261210/bright.mp3",
+      "source": "ElevenLabs_2026-12-13T14_56_36_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "durationSeconds": 1.019,
+      "sha256": "7ed1a7a22b56f88d8968a2a8ad2401a6a7708d7dfbd69be71b7ae207a6a0c3c1",
+      "verification": "FFmpeg giải mã thành công. Whisper nhận dạng ‘Bright’."
+    },
+    {
+      "text": "Dark",
+      "file": "shared/answer-audio/grade2-adam-turbo-20261210/dark.mp3",
+      "source": "ElevenLabs_2026-12-13T14_56_40_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "durationSeconds": 1.097,
+      "sha256": "02df1685ae618d019aca1f51960c9a14157f6acae694ec2e61703a3401299c70",
+      "verification": "FFmpeg giải mã thành công. Whisper nhận dạng ‘Dark’."
+    },
+    {
+      "text": "Thick",
+      "file": "shared/answer-audio/grade2-adam-turbo-20261210/thick.mp3",
+      "source": "ElevenLabs_2026-12-13T14_56_43_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "durationSeconds": 0.914,
+      "sha256": "3d1d6a7e704937b007e56a402dc7ad94047b9d1d9e24f0e3040cf18b91898d65",
+      "verification": "FFmpeg giải mã thành công. Whisper ghi ‘THICC’; câu mẫu riêng nhận dạng đúng ‘thick’."
+    },
+    {
+      "text": "Broom",
+      "file": "shared/answer-audio/grade2-adam-turbo-20261210/broom.mp3",
+      "source": "ElevenLabs_2026-12-13T14_56_58_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "durationSeconds": 1.071,
+      "sha256": "075be6701adf43b2fc1289d70573cd801d631ba33e5252024e8d8813def7833d",
+      "verification": "FFmpeg giải mã thành công. Whisper nhận dạng ‘Broom’."
+    },
+    {
+      "text": "Hammer",
+      "file": "shared/answer-audio/grade2-adam-turbo-20261210/hammer.mp3",
+      "source": "ElevenLabs_2026-12-13T14_57_02_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "durationSeconds": 0.967,
+      "sha256": "8c944b31f19b1139ad7811d2ec82040a8ac436b9915920a752cfe028f2f4f20d",
+      "verification": "FFmpeg giải mã thành công. Whisper nhận dạng ‘Hammer’."
+    },
+    {
+      "text": "Candle",
+      "file": "shared/answer-audio/grade2-adam-turbo-20261210/candle.mp3",
+      "source": "ElevenLabs_2026-12-13T14_57_06_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "durationSeconds": 1.071,
+      "sha256": "7c3cfbe206fddfd489c6973a3de4509c480b80c595e90050a6ec80b6ab76d9f7",
+      "verification": "FFmpeg giải mã thành công. Whisper nhận dạng ‘candle’."
+    },
+    {
+      "text": "Kettle",
+      "file": "shared/answer-audio/grade2-adam-turbo-20261210/kettle.mp3",
+      "source": "ElevenLabs_2026-12-13T15_17_09_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "durationSeconds": 0.967,
+      "sha256": "85c2d51f3b3c3282effca9e7abd5ef30c53e6fdfe134e3133d00262a407fc111",
+      "verification": "FFmpeg giải mã thành công. Bản thu lại, Whisper nhận dạng ‘kettle’."
+    },
+    {
+      "text": "Bucket",
+      "file": "shared/answer-audio/grade2-adam-turbo-20261210/bucket.mp3",
+      "source": "ElevenLabs_2026-12-13T14_57_13_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "durationSeconds": 0.967,
+      "sha256": "0bbe8de07ecf41030bb1b17019642b0467d963efd25206cfe78f94d89d8eb1d4",
+      "verification": "FFmpeg giải mã thành công. Whisper nhận dạng ‘BUCKET’."
+    },
+    {
+      "text": "Spoon",
+      "file": "shared/answer-audio/adam-grade2-grade3-20261114/spoon.mp3",
+      "source": "ElevenLabs_2026-11-14T10_09_08_Adam - Dominant, Firm_pre_sp70_s50_sb75_se0_b_m2.mp3",
+      "durationSeconds": 1.385,
+      "sha256": "a83cc6697b555ae0b3d71825877099857cf9f522e29ac5d7ca9a042c26f6ca5e",
+      "verification": "FFmpeg giải mã thành công. Whisper nhận dạng ‘SPOON’.",
+      "reusedFrom": "docs/content/adam-grade2-grade3-2026-11-14.json"
+    },
+    {
+      "text": "Bench",
+      "file": "shared/answer-audio/grade2-adam-turbo-20261210/bench.mp3",
+      "source": "ElevenLabs_2026-12-13T14_57_17_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "durationSeconds": 0.967,
+      "sha256": "3afb6149fc461671146f8b403d870caff9bd3d978093bb315137586628220e5e",
+      "verification": "FFmpeg giải mã thành công. Whisper nhận dạng ‘bench’."
+    },
+    {
+      "text": "Towel",
+      "file": "shared/answer-audio/grade2-adam-turbo-20261210/towel.mp3",
+      "source": "ElevenLabs_2026-12-13T14_57_21_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "durationSeconds": 1.019,
+      "sha256": "4c17f53575624252263c32350f4e49203e9afbab9c0cd64e428b6e6633232454",
+      "verification": "FFmpeg giải mã thành công. Whisper nhận dạng ‘Towel’."
+    },
+    {
+      "text": "Rope",
+      "file": "shared/answer-audio/grade2-adam-turbo-20261210/rope.mp3",
+      "source": "ElevenLabs_2026-12-13T14_57_24_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "durationSeconds": 0.914,
+      "sha256": "5ebfe021505bb2714589734d6127fb28498c0066ee5fcd2a508ff75cf8fdcb8c",
+      "verification": "FFmpeg giải mã thành công. Whisper nhận dạng ‘Rope’."
+    },
+    {
+      "text": "Sponge",
+      "file": "shared/answer-audio/grade2-adam-turbo-20261210/sponge.mp3",
+      "source": "ElevenLabs_2026-12-13T14_57_28_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "durationSeconds": 1.254,
+      "sha256": "1f505fdaad3b2015ea26222268ea0891f4c47edf5143404eea9b7ed75c8dab8c",
+      "verification": "FFmpeg giải mã thành công. Whisper nhận dạng ‘Sponge’."
+    },
+    {
+      "text": "Dragon fruit",
+      "file": "shared/answer-audio/grade2-adam-turbo-20261210/dragon-fruit.mp3",
+      "source": "ElevenLabs_2026-12-13T14_57_33_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "durationSeconds": 1.332,
+      "sha256": "082731fc8d5c25e46971884603a476d0fb7e7de24cde4deac5cc8b4489d69ca8",
+      "verification": "FFmpeg giải mã thành công. Whisper nhận dạng ‘Dragon Fruit’."
+    },
+    {
+      "text": "Durian",
+      "file": "shared/answer-audio/grade2-adam-turbo-20261210/durian.mp3",
+      "source": "ElevenLabs_2026-12-13T14_57_36_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "durationSeconds": 1.019,
+      "sha256": "e35ac11bcf76d1cd264aa87a62a5bcce77826810d904666e606f9a7cd1ff5ec9",
+      "verification": "FFmpeg giải mã thành công. Whisper ghi ‘Dorian’ với từ đứng riêng; câu mẫu riêng nhận dạng đúng ‘durian’."
+    },
+    {
+      "text": "Jackfruit",
+      "file": "shared/answer-audio/grade2-adam-turbo-20261210/jackfruit.mp3",
+      "source": "ElevenLabs_2026-12-13T14_57_41_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "durationSeconds": 1.202,
+      "sha256": "efa0bbb23f45a13e1926272134b081843e92f03362646007ca8bb20ca75714da",
+      "verification": "FFmpeg giải mã thành công. Whisper nhận dạng ‘Jackfruit’."
+    },
+    {
+      "text": "Rambutan",
+      "file": "shared/answer-audio/grade2-adam-turbo-20261210/rambutan.mp3",
+      "source": "ElevenLabs_2026-12-13T14_57_44_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "durationSeconds": 1.332,
+      "sha256": "8adcae5af110d8c7ee2598f9328992ad15bef9b39146681d4bb3494a23e9ca9b",
+      "verification": "FFmpeg giải mã thành công. Whisper ghi ‘Ramboutin’ với từ đứng riêng; câu mẫu riêng nhận dạng đúng ‘rambutan’."
+    },
+    {
+      "text": "Mangosteen",
+      "file": "shared/answer-audio/grade2-adam-turbo-20261210/mangosteen.mp3",
+      "source": "ElevenLabs_2026-12-13T14_57_48_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "durationSeconds": 1.385,
+      "sha256": "bc9372647bff0ce46856ed623e7424ad52581e4c7cae65b2ec2c2d70e54514ae",
+      "verification": "FFmpeg giải mã thành công. Whisper tách thành ‘Mango Steen’, khớp nội dung khi ghép lại."
+    },
+    {
+      "text": "Lychee",
+      "file": "shared/answer-audio/grade2-adam-turbo-20261210/lychee.mp3",
+      "source": "ElevenLabs_2026-12-13T14_57_53_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "durationSeconds": 1.202,
+      "sha256": "15e0ba2eff4ebcd54050119f214eb88a1841f0b6a528ae6da4bdcd0558c2eb82",
+      "verification": "FFmpeg giải mã thành công. Whisper ghi ‘Lai Chi’ theo âm /ˈlaɪ.tʃiː/; câu mẫu riêng nhận dạng đúng ‘lychee’."
+    },
+    {
+      "text": "Longan",
+      "file": "shared/answer-audio/grade2-adam-turbo-20261210/longan.mp3",
+      "source": "ElevenLabs_2026-12-13T14_57_56_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "durationSeconds": 1.071,
+      "sha256": "4532d9714295829089496fff2796dcc8b79b12fd94a96a0243ed83df45519719",
+      "verification": "FFmpeg giải mã thành công. Whisper nhận dạng ‘Longan’."
+    },
+    {
+      "text": "Pomelo",
+      "file": "shared/answer-audio/grade2-adam-turbo-20261210/pomelo.mp3",
+      "source": "ElevenLabs_2026-12-13T14_58_01_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "durationSeconds": 0.967,
+      "sha256": "f0545fe5a3a47f3b23d795319a2a91f5b18a025beb69beed258e6a98060f6dae",
+      "verification": "FFmpeg giải mã thành công. Whisper nhận dạng ‘POMELO’."
+    },
+    {
+      "text": "Star fruit",
+      "file": "shared/answer-audio/grade2-adam-turbo-20261210/star-fruit.mp3",
+      "source": "ElevenLabs_2026-12-13T14_58_05_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "durationSeconds": 1.489,
+      "sha256": "c924d404f3579703512336bb890a20582d294fb3be9a4ccca6c6184254dca297",
+      "verification": "FFmpeg giải mã thành công. Whisper nhận dạng ‘Star Fruit.’."
+    },
+    {
+      "text": "Passion fruit",
+      "file": "shared/answer-audio/grade2-adam-turbo-20261210/passion-fruit.mp3",
+      "source": "ElevenLabs_2026-12-13T14_58_08_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "durationSeconds": 1.489,
+      "sha256": "3aec2ef926a21f24308190a2dcf8647ab6b786b87a1c2bff490479c4e24bd4cd",
+      "verification": "FFmpeg giải mã thành công. Whisper nhận dạng ‘Passion fruit.’."
+    },
+    {
+      "text": "The feather is light.",
+      "file": "shared/answer-audio/grade2-adam-turbo-20261210/sentences/light.mp3",
+      "source": "ElevenLabs_2026-12-13T14_58_24_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "durationSeconds": 1.698,
+      "sha256": "714e9f03c63022fef4b529bf860bcffa929a1e669a36867a043e0c785773d4d6",
+      "verification": "FFmpeg giải mã thành công. Whisper nhận dạng ‘The feather is light.’."
+    },
+    {
+      "text": "The cushion is soft.",
+      "file": "shared/answer-audio/grade2-adam-turbo-20261210/sentences/soft.mp3",
+      "source": "ElevenLabs_2026-12-13T14_58_27_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "durationSeconds": 1.985,
+      "sha256": "ebc070f63bd4a3f14b512613e498123b3ce146cd31417f8512a4e873f67d277a",
+      "verification": "FFmpeg giải mã thành công. Whisper nhận dạng ‘The cushion is soft.’."
+    },
+    {
+      "text": "The rock is hard.",
+      "file": "shared/answer-audio/grade2-adam-turbo-20261210/sentences/hard.mp3",
+      "source": "ElevenLabs_2026-12-13T14_58_31_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "durationSeconds": 1.907,
+      "sha256": "b87fdd2b7bba02c37969c721053a458ab22ed7a163a89030ce14f969bffebe8c",
+      "verification": "FFmpeg giải mã thành công. Whisper nhận dạng ‘The rock is hard.’."
+    },
+    {
+      "text": "The glass is empty.",
+      "file": "shared/answer-audio/grade2-adam-turbo-20261210/sentences/empty.mp3",
+      "source": "ElevenLabs_2026-12-13T14_58_35_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "durationSeconds": 1.802,
+      "sha256": "270a70cf8512e8a0d2af43a22d55135b7c4dd5ed8e521abee8435bf2f796fdcb",
+      "verification": "FFmpeg giải mã thành công. Whisper nhận dạng ‘The glass is empty.’."
+    },
+    {
+      "text": "The glass is full.",
+      "file": "shared/answer-audio/grade2-adam-turbo-20261210/sentences/full.mp3",
+      "source": "ElevenLabs_2026-12-13T14_58_39_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "durationSeconds": 1.672,
+      "sha256": "bfc32ff9142f5742e9ea230ac7deb59f44bbc896b9d97d47827faa8410835f81",
+      "verification": "FFmpeg giải mã thành công. Whisper nhận dạng ‘The glass is full.’."
+    },
+    {
+      "text": "The cloth is wet.",
+      "file": "shared/answer-audio/grade2-adam-turbo-20261210/sentences/wet.mp3",
+      "source": "ElevenLabs_2026-12-13T14_58_43_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "durationSeconds": 1.698,
+      "sha256": "37723f840b9ccf78394d7ff26d6282c0488b30a44304393267af2683c048493b",
+      "verification": "FFmpeg giải mã thành công. Whisper nhận dạng ‘The cloth is wet.’."
+    },
+    {
+      "text": "The tree is tall.",
+      "file": "shared/answer-audio/grade2-adam-turbo-20261210/sentences/tall.mp3",
+      "source": "ElevenLabs_2026-12-13T14_58_47_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "durationSeconds": 1.62,
+      "sha256": "3ed961e3fc31bb67b2713c99bd4213772ae48fb640cebcda0e61ea59007c3078",
+      "verification": "FFmpeg giải mã thành công. Whisper nhận dạng ‘The tree is tall.’."
+    },
+    {
+      "text": "The flashlight is bright.",
+      "file": "shared/answer-audio/grade2-adam-turbo-20261210/sentences/bright.mp3",
+      "source": "ElevenLabs_2026-12-13T14_58_51_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "durationSeconds": 2.038,
+      "sha256": "fc1795a4cb79db79f9d007f4703b8de06bdb22336256ff2ee3d5c2454dab25e9",
+      "verification": "FFmpeg giải mã thành công. Whisper nhận dạng ‘The flashlight is bright.’."
+    },
+    {
+      "text": "The room is dark.",
+      "file": "shared/answer-audio/grade2-adam-turbo-20261210/sentences/dark.mp3",
+      "source": "ElevenLabs_2026-12-13T14_58_55_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "durationSeconds": 1.62,
+      "sha256": "c906883b1b9320f3a5f735288579326c93760056da04164b979866a8a97eae94",
+      "verification": "FFmpeg giải mã thành công. Whisper nhận dạng ‘The room is dark.’."
+    },
+    {
+      "text": "The book is thick.",
+      "file": "shared/answer-audio/grade2-adam-turbo-20261210/sentences/thick.mp3",
+      "source": "ElevenLabs_2026-12-13T14_58_58_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "durationSeconds": 1.567,
+      "sha256": "7c89d6dc32f08f59ab5846c471f77775b9a68f01db591a78d064169301ddea4e",
+      "verification": "FFmpeg giải mã thành công. Whisper nhận dạng ‘The book is thick.’."
+    },
+    {
+      "text": "I see a broom.",
+      "file": "shared/answer-audio/grade2-adam-turbo-20261210/sentences/broom.mp3",
+      "source": "ElevenLabs_2026-12-13T14_59_03_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "durationSeconds": 1.489,
+      "sha256": "7b0bce758d54c1e42e1016842b914a4c9f9542492a5a1a8347705a237cd66dde",
+      "verification": "FFmpeg giải mã thành công. Whisper nhận dạng ‘I see a broom.’."
+    },
+    {
+      "text": "I see a hammer.",
+      "file": "shared/answer-audio/grade2-adam-turbo-20261210/sentences/hammer.mp3",
+      "source": "ElevenLabs_2026-12-13T14_59_47_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "durationSeconds": 1.62,
+      "sha256": "3945190b7b71f2b5f4e4d6f8a6c13f93e98d68e77bc669411e1be23195c5e21c",
+      "verification": "FFmpeg giải mã thành công. Whisper nhận dạng ‘I see a hammer.’."
+    },
+    {
+      "text": "I see a candle.",
+      "file": "shared/answer-audio/grade2-adam-turbo-20261210/sentences/candle.mp3",
+      "source": "ElevenLabs_2026-12-13T14_59_54_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "durationSeconds": 1.515,
+      "sha256": "c2508fb5dc8c756c0d56c258c2f6b5b1fc54973e7a1ff15052ccf0ffe5a0fae2",
+      "verification": "FFmpeg giải mã thành công. Whisper nhận dạng ‘I see a candle.’."
+    },
+    {
+      "text": "I see a kettle.",
+      "file": "shared/answer-audio/grade2-adam-turbo-20261210/sentences/kettle.mp3",
+      "source": "ElevenLabs_2026-12-13T14_59_58_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "durationSeconds": 1.437,
+      "sha256": "f33728225e1acdaa141e25792dcbaf936c3119e1c8d140d7304db90e368f0087",
+      "verification": "FFmpeg giải mã thành công. Whisper nhận dạng ‘I see a kettle.’."
+    },
+    {
+      "text": "I see a bucket.",
+      "file": "shared/answer-audio/grade2-adam-turbo-20261210/sentences/bucket.mp3",
+      "source": "ElevenLabs_2026-12-13T15_00_02_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "durationSeconds": 1.515,
+      "sha256": "a142ae0287b8004a6278a57ea228c94489dbb728ca3ed1f22a15947b9198ca5a",
+      "verification": "FFmpeg giải mã thành công. Whisper nhận dạng ‘I see a bucket.’."
+    },
+    {
+      "text": "I see a spoon.",
+      "file": "shared/answer-audio/grade2-adam-turbo-20261210/sentences/spoon.mp3",
+      "source": "ElevenLabs_2026-12-13T15_00_06_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "durationSeconds": 1.62,
+      "sha256": "ababd4ccb50e73a5b7a67c96e538617aa9f9de30272165bca6fe5d0e7526397a",
+      "verification": "FFmpeg giải mã thành công. Whisper nhận dạng ‘I see a spoon.’."
+    },
+    {
+      "text": "I see a bench.",
+      "file": "shared/answer-audio/grade2-adam-turbo-20261210/sentences/bench.mp3",
+      "source": "ElevenLabs_2026-12-13T15_00_10_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "durationSeconds": 1.437,
+      "sha256": "fc2bae13522ef80b13422128dbc65a7648682b0616a09f710d7f77264b28b832",
+      "verification": "FFmpeg giải mã thành công. Whisper nhận dạng ‘I see a bench.’."
+    },
+    {
+      "text": "I see a towel.",
+      "file": "shared/answer-audio/grade2-adam-turbo-20261210/sentences/towel.mp3",
+      "source": "ElevenLabs_2026-12-13T15_00_14_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "durationSeconds": 1.515,
+      "sha256": "9aef54457891b83b869c928e13f527510cd3f72266d0f5527f091deec122f0bc",
+      "verification": "FFmpeg giải mã thành công. Whisper nhận dạng ‘I see a towel.’."
+    },
+    {
+      "text": "I see a rope.",
+      "file": "shared/answer-audio/grade2-adam-turbo-20261210/sentences/rope.mp3",
+      "source": "ElevenLabs_2026-12-13T15_00_17_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "durationSeconds": 1.332,
+      "sha256": "bb8d6258d33f7d56359363f284ef7c48c3da38e04f6b339decb75ea86807d0ac",
+      "verification": "FFmpeg giải mã thành công. Whisper nhận dạng ‘I see a rope.’."
+    },
+    {
+      "text": "I see a sponge.",
+      "file": "shared/answer-audio/grade2-adam-turbo-20261210/sentences/sponge.mp3",
+      "source": "ElevenLabs_2026-12-13T15_00_21_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "durationSeconds": 1.437,
+      "sha256": "ce1fe368af8130bb2612605c6ed18f1a386c3a22b5b217896f71086b82d5247d",
+      "verification": "FFmpeg giải mã thành công. Whisper nhận dạng ‘I see a sponge.’."
+    },
+    {
+      "text": "It is a dragon fruit.",
+      "file": "shared/answer-audio/grade2-adam-turbo-20261210/sentences/dragon-fruit.mp3",
+      "source": "ElevenLabs_2026-12-13T15_00_25_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "durationSeconds": 1.907,
+      "sha256": "5cc10b5447b73067d1cc728c80d35ff209481f266d653dea3510b1257bb1ab8a",
+      "verification": "FFmpeg giải mã thành công. Whisper nhận dạng ‘It is a dragon fruit.’."
+    },
+    {
+      "text": "It is a durian.",
+      "file": "shared/answer-audio/grade2-adam-turbo-20261210/sentences/durian.mp3",
+      "source": "ElevenLabs_2026-12-13T15_00_29_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "durationSeconds": 1.567,
+      "sha256": "57fdc6808c66567dbc835da5102e813d8c7da2e1b3dcddef21bc5621721d5a80",
+      "verification": "FFmpeg giải mã thành công. Whisper nhận dạng ‘It is a durian.’."
+    },
+    {
+      "text": "It is a jackfruit.",
+      "file": "shared/answer-audio/grade2-adam-turbo-20261210/sentences/jackfruit.mp3",
+      "source": "ElevenLabs_2026-12-13T15_00_34_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "durationSeconds": 1.698,
+      "sha256": "466f95b0bdc8c3dd04afabf9fd173400815409f4c347dc0322f502489ef8a5ae",
+      "verification": "FFmpeg giải mã thành công. Whisper nhận dạng ‘It is a jackfruit.’."
+    },
+    {
+      "text": "It is a rambutan.",
+      "file": "shared/answer-audio/grade2-adam-turbo-20261210/sentences/rambutan.mp3",
+      "source": "ElevenLabs_2026-12-13T15_00_38_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "durationSeconds": 1.855,
+      "sha256": "f1ff19d4e3b91be28285b129cb6242acf0ebbbb8454e7cd8b646f579813a2daf",
+      "verification": "FFmpeg giải mã thành công. Whisper nhận dạng ‘It is a rambutan.’."
+    },
+    {
+      "text": "It is a mangosteen.",
+      "file": "shared/answer-audio/grade2-adam-turbo-20261210/sentences/mangosteen.mp3",
+      "source": "ElevenLabs_2026-12-13T15_00_41_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "durationSeconds": 1.907,
+      "sha256": "70e2424d17c9c07693d304ea31ea93ec35f697ff6e74196368ad9af60ece7027",
+      "verification": "FFmpeg giải mã thành công. Whisper tách tên quả thành ‘Mango Steen’, khớp nội dung khi ghép lại."
+    },
+    {
+      "text": "It is a lychee.",
+      "file": "shared/answer-audio/grade2-adam-turbo-20261210/sentences/lychee.mp3",
+      "source": "ElevenLabs_2026-12-13T15_00_45_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "durationSeconds": 1.672,
+      "sha256": "368e53a26563a9d98b9afe528cd637ed7c1988482ed3f138b2b376babc670bc8",
+      "verification": "FFmpeg giải mã thành công. Whisper nhận dạng ‘It is a lychee.’."
+    },
+    {
+      "text": "It is a longan.",
+      "file": "shared/answer-audio/grade2-adam-turbo-20261210/sentences/longan.mp3",
+      "source": "ElevenLabs_2026-12-13T15_00_50_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "durationSeconds": 1.802,
+      "sha256": "023d758d44e96145b9bad870709881967ceef0b2d98301e00225e32897f2cfb1",
+      "verification": "FFmpeg giải mã thành công. Whisper ghi ‘It is a long gun’ theo âm; bản ghi riêng của từ nhận dạng đúng ‘Longan’."
+    },
+    {
+      "text": "It is a pomelo.",
+      "file": "shared/answer-audio/grade2-adam-turbo-20261210/sentences/pomelo.mp3",
+      "source": "ElevenLabs_2026-12-13T15_00_54_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "durationSeconds": 1.672,
+      "sha256": "60fbd6d9ea62360de5d940b49bad70da1f1f99e8938adb4e9660a766e95e2489",
+      "verification": "FFmpeg giải mã thành công. Whisper nhận dạng ‘It is a pomelo.’."
+    },
+    {
+      "text": "It is a star fruit.",
+      "file": "shared/answer-audio/grade2-adam-turbo-20261210/sentences/star-fruit.mp3",
+      "source": "ElevenLabs_2026-12-13T15_00_58_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "durationSeconds": 1.75,
+      "sha256": "c92cb3534e2850ca0e8a47336d78d319807253744747cfd9409a65bad52970b9",
+      "verification": "FFmpeg giải mã thành công. Whisper nhận dạng ‘It is a star fruit.’."
+    },
+    {
+      "text": "It is a passion fruit.",
+      "file": "shared/answer-audio/grade2-adam-turbo-20261210/sentences/passion-fruit.mp3",
+      "source": "ElevenLabs_2026-12-13T15_01_02_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "durationSeconds": 2.038,
+      "sha256": "1c76154a021dfef2bd1247cb3ae96ad318041f742912b799022790ffe33daca7",
+      "verification": "FFmpeg giải mã thành công. Whisper nhận dạng ‘It is a passion fruit!’."
+    }
+  ]
+}

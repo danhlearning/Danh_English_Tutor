@@ -17541,9 +17541,14 @@
         "grade2/supplement",
         "grade5/supplement"
       ],
-      "selectedFile": "shared/answer-audio/adam-grade2-grade3-20261114/vet.mp3",
+      "selectedFile": "shared/answer-audio/grade2-adam-turbo-20261210/vet-v2.mp3",
       "selectedFileExists": true,
       "recordedCandidates": [
+        {
+          "file": "shared/answer-audio/grade2-adam-turbo-20261210/vet-v2.mp3",
+          "catalog": "docs/content/adam-grade2-vocabulary-2026-12-13.json",
+          "voice": "Adam - Dominant, Firm"
+        },
         {
           "file": "shared/answer-audio/adam-grade2-grade3-20261114/vet.mp3",
           "catalog": "docs/content/adam-grade2-grade3-2026-11-14.json",

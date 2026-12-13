@@ -59,6 +59,7 @@ function transform(html,file){
   let version='grade2-supplementary-20261210';
   if(file==='grade/lop2/weather.html'&&asset.endsWith('/pencil-images-data.js'))version='weather-original-art-20261211';
   if(file==='grade/lop2/music.html'&&asset.endsWith('/extended-topics-data.js'))version='flute-audio-20261211';
+  if(file==='grade/lop2/countries.html')version='grade2-countries-20261213';
   return `${asset}?v=${version}${quote}`;
  });
 }

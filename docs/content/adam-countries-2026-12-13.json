@@ -1,0 +1,441 @@
+{
+  "provider": "ElevenLabs",
+  "voice": "Adam - Dominant, Firm",
+  "model": "Eleven Turbo v2 (English-only)",
+  "speed": 0.7,
+  "playbackRate": 1,
+  "recordings": [
+    {
+      "text": "Vietnam",
+      "file": "shared/answer-audio/countries-adam-20261213/vietnam.mp3",
+      "source": "ElevenLabs_2026-12-13T15_26_53_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "durationSeconds": 1.332,
+      "sha256": "8091a18cd7c95baa57ae476b9ae9a2120e1ffeea697baf16ba595e3985fdb80b",
+      "transcript": "Vietnam!",
+      "verification": "FFmpeg giải mã thành công. Whisper xác nhận từ và nội dung câu."
+    },
+    {
+      "text": "Vietnamese",
+      "file": "shared/answer-audio/countries-adam-20261213/vietnamese.mp3",
+      "source": "ElevenLabs_2026-12-13T15_26_57_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "durationSeconds": 1.28,
+      "sha256": "8159167185521a1f8d106a3a5096517d1a43685c5b99756af1337b511724fd31",
+      "transcript": "Vietnamese",
+      "verification": "FFmpeg giải mã thành công. Whisper xác nhận từ và nội dung câu."
+    },
+    {
+      "text": "Japan",
+      "file": "shared/answer-audio/countries-adam-20261213/japan.mp3",
+      "source": "ElevenLabs_2026-12-13T15_27_01_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "durationSeconds": 1.097,
+      "sha256": "3fee92441456adfbe338fbae260522ac7abe45470b3801547c12f1c93f281414",
+      "transcript": "Japan",
+      "verification": "FFmpeg giải mã thành công. Whisper xác nhận từ và nội dung câu."
+    },
+    {
+      "text": "Japanese",
+      "file": "shared/answer-audio/countries-adam-20261213/japanese.mp3",
+      "source": "ElevenLabs_2026-12-13T15_27_05_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "durationSeconds": 1.332,
+      "sha256": "df072d434fe041e4d460bbc6ba216366343e1e38a1f22675d03424c38a82b099",
+      "transcript": "Japanese",
+      "verification": "FFmpeg giải mã thành công. Whisper xác nhận từ và nội dung câu."
+    },
+    {
+      "text": "China",
+      "file": "shared/answer-audio/countries-adam-20261213/china.mp3",
+      "source": "ElevenLabs_2026-12-13T15_27_09_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "durationSeconds": 1.097,
+      "sha256": "f81dbb92948540e6994e9df56e60290db9f5fb17c884e8f42944eb8f3bd7cdf4",
+      "transcript": "China",
+      "verification": "FFmpeg giải mã thành công. Whisper xác nhận từ và nội dung câu."
+    },
+    {
+      "text": "Chinese",
+      "file": "shared/answer-audio/countries-adam-20261213/chinese.mp3",
+      "source": "ElevenLabs_2026-12-13T15_27_14_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "durationSeconds": 1.254,
+      "sha256": "d0fdb0d1b729df018956bff83fc84e0e087f97c93a8f67d5b3d14cd0a9a61ce4",
+      "transcript": "Chinese",
+      "verification": "FFmpeg giải mã thành công. Whisper xác nhận từ và nội dung câu."
+    },
+    {
+      "text": "South Korea",
+      "file": "shared/answer-audio/countries-adam-20261213/south-korea.mp3",
+      "source": "ElevenLabs_2026-12-13T15_27_18_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "durationSeconds": 1.385,
+      "sha256": "d45f738b1ab06b21dbf79518a5e65828c0a4f623532ba4ac529e5878782b3521",
+      "transcript": "South Korea",
+      "verification": "FFmpeg giải mã thành công. Whisper xác nhận từ và nội dung câu."
+    },
+    {
+      "text": "South Korean",
+      "file": "shared/answer-audio/countries-adam-20261213/south-korean.mp3",
+      "source": "ElevenLabs_2026-12-13T15_27_22_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "durationSeconds": 1.332,
+      "sha256": "4f423c713a199433d73089e928364078c4470732fa772a25d4ee6be93f152be6",
+      "transcript": "South Korean",
+      "verification": "FFmpeg giải mã thành công. Whisper xác nhận từ và nội dung câu."
+    },
+    {
+      "text": "Thailand",
+      "file": "shared/answer-audio/countries-adam-20261213/thailand.mp3",
+      "source": "ElevenLabs_2026-12-13T15_27_26_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "durationSeconds": 1.332,
+      "sha256": "1caacb0e49ac41b66aa0779b8223dd358497e9e41b52aa1ad47c58ca61f581dc",
+      "transcript": "Thailand",
+      "verification": "FFmpeg giải mã thành công. Whisper xác nhận từ và nội dung câu."
+    },
+    {
+      "text": "Thai",
+      "file": "shared/answer-audio/countries-adam-20261213/thai.mp3",
+      "source": "ElevenLabs_2026-12-13T15_27_31_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "durationSeconds": 1.202,
+      "sha256": "ccbfa7dc6fab63390a4a1903312494c2f2d648f9daf405e37ded06d92b724756",
+      "transcript": "Thai",
+      "verification": "FFmpeg giải mã thành công. Whisper xác nhận từ và nội dung câu."
+    },
+    {
+      "text": "India",
+      "file": "shared/answer-audio/countries-adam-20261213/india.mp3",
+      "source": "ElevenLabs_2026-12-13T15_27_34_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "durationSeconds": 0.653,
+      "sha256": "4a24b579174ceb5db890e277252b08b8871e1d801b9e35c6d90bb48c7fe7144a",
+      "transcript": "India",
+      "verification": "FFmpeg giải mã thành công. Whisper xác nhận từ và nội dung câu."
+    },
+    {
+      "text": "Indian",
+      "file": "shared/answer-audio/countries-adam-20261213/indian.mp3",
+      "source": "ElevenLabs_2026-12-13T15_27_39_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "durationSeconds": 1.071,
+      "sha256": "26283616ceb4d6099a38b65fdac62d6ea36af9eef49b9825c9b25325a4c41f3c",
+      "transcript": "Indian",
+      "verification": "FFmpeg giải mã thành công. Whisper xác nhận từ và nội dung câu."
+    },
+    {
+      "text": "the United States",
+      "file": "shared/answer-audio/countries-adam-20261213/the-united-states.mp3",
+      "source": "ElevenLabs_2026-12-13T15_27_50_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "durationSeconds": 1.855,
+      "sha256": "7ef443f6e7aeb43734d0e6d37f529ea054fb9bad9661da0ea5eb3cbc81d6a2e1",
+      "transcript": "The United States",
+      "verification": "FFmpeg giải mã thành công. Whisper xác nhận từ và nội dung câu."
+    },
+    {
+      "text": "American",
+      "file": "shared/answer-audio/countries-adam-20261213/american.mp3",
+      "source": "ElevenLabs_2026-12-13T15_27_54_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "durationSeconds": 1.019,
+      "sha256": "d733705a080c7940e703284cfc5a4607ca6727b913643cf4162d05d58cde7deb",
+      "transcript": "American",
+      "verification": "FFmpeg giải mã thành công. Whisper xác nhận từ và nội dung câu."
+    },
+    {
+      "text": "Canada",
+      "file": "shared/answer-audio/countries-adam-20261213/canada.mp3",
+      "source": "ElevenLabs_2026-12-13T15_27_58_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "durationSeconds": 1.019,
+      "sha256": "1857b27717047921c6b8173c1a0aaea236af41ec1591aadb7377a4d76dca641c",
+      "transcript": "Canada!",
+      "verification": "FFmpeg giải mã thành công. Whisper xác nhận từ và nội dung câu."
+    },
+    {
+      "text": "Canadian",
+      "file": "shared/answer-audio/countries-adam-20261213/canadian.mp3",
+      "source": "ElevenLabs_2026-12-13T15_28_02_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "durationSeconds": 1.097,
+      "sha256": "d771fcfe50963018d71cd355687885788ee77d53ef6de7fd543362ebf33e2ce8",
+      "transcript": "Canadian",
+      "verification": "FFmpeg giải mã thành công. Whisper xác nhận từ và nội dung câu."
+    },
+    {
+      "text": "the United Kingdom",
+      "file": "shared/answer-audio/countries-adam-20261213/the-united-kingdom.mp3",
+      "source": "ElevenLabs_2026-12-13T15_28_06_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "durationSeconds": 1.698,
+      "sha256": "516289c90cd75e7a20d5c284ac3cfe44adf87d5e182f1896ad0a3cea96bdc7b9",
+      "transcript": "The United Kingdom",
+      "verification": "FFmpeg giải mã thành công. Whisper xác nhận từ và nội dung câu."
+    },
+    {
+      "text": "British",
+      "file": "shared/answer-audio/countries-adam-20261213/british.mp3",
+      "source": "ElevenLabs_2026-12-13T15_28_10_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "durationSeconds": 1.071,
+      "sha256": "9cd0e1f733a7e364b2ffa9bf4a298d14c9d6305412665a509fdc668b1620fcb5",
+      "transcript": "British",
+      "verification": "FFmpeg giải mã thành công. Whisper xác nhận từ và nội dung câu."
+    },
+    {
+      "text": "France",
+      "file": "shared/answer-audio/countries-adam-20261213/france.mp3",
+      "source": "ElevenLabs_2026-12-13T15_28_14_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "durationSeconds": 1.149,
+      "sha256": "fc0ef5ae3873e75ab5e744cc0d1eab4abdb081b984a47b6ec5a715215d910cb4",
+      "transcript": "France",
+      "verification": "FFmpeg giải mã thành công. Whisper xác nhận từ và nội dung câu."
+    },
+    {
+      "text": "French",
+      "file": "shared/answer-audio/countries-adam-20261213/french.mp3",
+      "source": "ElevenLabs_2026-12-13T15_28_19_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "durationSeconds": 1.071,
+      "sha256": "385e90d272b14a18c5fd8f2d4a902b9d6eb4216dcb9f47495b0b381fc2a8bf6b",
+      "transcript": "French",
+      "verification": "FFmpeg giải mã thành công. Whisper xác nhận từ và nội dung câu."
+    },
+    {
+      "text": "Australia",
+      "file": "shared/answer-audio/countries-adam-20261213/australia.mp3",
+      "source": "ElevenLabs_2026-12-13T15_28_23_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "durationSeconds": 1.332,
+      "sha256": "b62785bb5993b00d2805414908d5fb2e813d6085c1ad55b81451dfe5a8b94026",
+      "transcript": "Australia",
+      "verification": "FFmpeg giải mã thành công. Whisper xác nhận từ và nội dung câu."
+    },
+    {
+      "text": "Australian",
+      "file": "shared/answer-audio/countries-adam-20261213/australian.mp3",
+      "source": "ElevenLabs_2026-12-13T15_28_27_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "durationSeconds": 1.332,
+      "sha256": "ebb64034a3c8a4a6b3eff44f28ca0c12a9f318f125f6c4597cd5581f78d4da85",
+      "transcript": "Australian",
+      "verification": "FFmpeg giải mã thành công. Whisper xác nhận từ và nội dung câu."
+    },
+    {
+      "text": "Brazil",
+      "file": "shared/answer-audio/countries-adam-20261213/brazil.mp3",
+      "source": "ElevenLabs_2026-12-13T15_28_30_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "durationSeconds": 1.149,
+      "sha256": "c4051448d438ecf3fac410acbb0f3e2d9070c1495fc99b5d9716422f06ba46c8",
+      "transcript": "Brazil",
+      "verification": "FFmpeg giải mã thành công. Whisper xác nhận từ và nội dung câu."
+    },
+    {
+      "text": "Brazilian",
+      "file": "shared/answer-audio/countries-adam-20261213/brazilian.mp3",
+      "source": "ElevenLabs_2026-12-13T15_28_34_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "durationSeconds": 1.254,
+      "sha256": "86fab1ac10bce60ff111e69d429efa1eecf4127a8c5119d45f91a439e7905728",
+      "transcript": "Brazilian",
+      "verification": "FFmpeg giải mã thành công. Whisper xác nhận từ và nội dung câu."
+    },
+    {
+      "text": "We see lanterns by the river in Vietnam.",
+      "file": "shared/answer-audio/countries-adam-20261213/sentences/vietnam.mp3",
+      "source": "ElevenLabs_2026-12-13T15_28_48_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "durationSeconds": 3.291,
+      "sha256": "fecaed3289b28e1d78f12e79544a67139bab662c690b5e3fb0fbd066c0f080bd",
+      "transcript": "We see lanterns by the river in Vietnam.",
+      "verification": "FFmpeg giải mã thành công. Whisper xác nhận từ và nội dung câu."
+    },
+    {
+      "text": "My Vietnamese friend Lan rides a bike.",
+      "file": "shared/answer-audio/countries-adam-20261213/sentences/vietnamese.mp3",
+      "source": "ElevenLabs_2026-12-13T15_28_52_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "durationSeconds": 3.422,
+      "sha256": "4785f2fae6642ec87bdce7a7e026080f67ca4677abed9c846d5f353c5fe11851",
+      "transcript": "My Vietnamese friend Lon rides a bike.",
+      "verification": "FFmpeg giải mã thành công. Whisper chép khác chính tả tên riêng; nhận dạng đúng từ chỉ quốc tịch và phần còn lại của câu."
+    },
+    {
+      "text": "We spot Mount Fuji in Japan.",
+      "file": "shared/answer-audio/countries-adam-20261213/sentences/japan.mp3",
+      "source": "ElevenLabs_2026-12-13T15_28_56_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "durationSeconds": 3.004,
+      "sha256": "ebf9e06a30c911bc0bc5b48437e5458689e78f700f9c267aaedad4e00c63e1c3",
+      "transcript": "We spot Mount Fuji in Japan.",
+      "verification": "FFmpeg giải mã thành công. Whisper xác nhận từ và nội dung câu."
+    },
+    {
+      "text": "My Japanese friend Hana flies a red kite.",
+      "file": "shared/answer-audio/countries-adam-20261213/sentences/japanese.mp3",
+      "source": "ElevenLabs_2026-12-13T15_29_01_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "durationSeconds": 3.37,
+      "sha256": "d4a37e2cfa4be0b95137b80e06afa4623718c3fe77d56baabcfe1504994d9f3e",
+      "transcript": "My Japanese friend, Hana, flies a red kite.",
+      "verification": "FFmpeg giải mã thành công. Whisper xác nhận từ và nội dung câu."
+    },
+    {
+      "text": "We walk along the Great Wall in China.",
+      "file": "shared/answer-audio/countries-adam-20261213/sentences/china.mp3",
+      "source": "ElevenLabs_2026-12-13T15_29_04_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "durationSeconds": 3.109,
+      "sha256": "58c5b2e6aeb93a8d6b0cd444da1b12625d47fe37e69e33d0eb8960d85878f0ba",
+      "transcript": "We walk along the Great Wall in China.",
+      "verification": "FFmpeg giải mã thành công. Whisper xác nhận từ và nội dung câu."
+    },
+    {
+      "text": "My Chinese friend Wei folds a paper boat.",
+      "file": "shared/answer-audio/countries-adam-20261213/sentences/chinese.mp3",
+      "source": "ElevenLabs_2026-12-13T15_29_08_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "durationSeconds": 3.527,
+      "sha256": "eb1264300991555ed6236f896d46861f5312e1e9d6391af09d022042c54d7c0d",
+      "transcript": "My Chinese friend Wei folds a paper boat.",
+      "verification": "FFmpeg giải mã thành công. Whisper xác nhận từ và nội dung câu."
+    },
+    {
+      "text": "We walk past a palace in South Korea.",
+      "file": "shared/answer-audio/countries-adam-20261213/sentences/south-korea.mp3",
+      "source": "ElevenLabs_2026-12-13T15_29_13_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "durationSeconds": 3.422,
+      "sha256": "9aad293025b62bb132fbca8d11c3a78302c084a43b37bc2da2d4d00f89b8851a",
+      "transcript": "We walk past a palace in South Korea.",
+      "verification": "FFmpeg giải mã thành công. Whisper xác nhận từ và nội dung câu."
+    },
+    {
+      "text": "My South Korean friend Minji draws a picture.",
+      "file": "shared/answer-audio/countries-adam-20261213/sentences/south-korean.mp3",
+      "source": "ElevenLabs_2026-12-13T15_29_17_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "durationSeconds": 3.657,
+      "sha256": "79731a49964c9c64b5e3658f3091b831a10d7d8d92011d9d7a664d73e962ab72",
+      "transcript": "My South Korean friend Minji draws a picture.",
+      "verification": "FFmpeg giải mã thành công. Whisper xác nhận từ và nội dung câu."
+    },
+    {
+      "text": "We take a boat past a temple in Thailand.",
+      "file": "shared/answer-audio/countries-adam-20261213/sentences/thailand.mp3",
+      "source": "ElevenLabs_2026-12-13T15_29_21_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "durationSeconds": 3.344,
+      "sha256": "ef5ea5068b9ec49f28f95f52d83ec97153d161b3f8aa04bef7b9988f1add0186",
+      "transcript": "We take a boat past a temple in Thailand.",
+      "verification": "FFmpeg giải mã thành công. Whisper xác nhận từ và nội dung câu."
+    },
+    {
+      "text": "My Thai friend Mali waters a plant.",
+      "file": "shared/answer-audio/countries-adam-20261213/sentences/thai.mp3",
+      "source": "ElevenLabs_2026-12-13T15_29_25_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "durationSeconds": 3.187,
+      "sha256": "7438206fa3c74f16a98bfa097cf8528825b4d5b5f3d7b589581b501e86fe8b68",
+      "transcript": "My Thai friend Molly Waters a plant.",
+      "verification": "FFmpeg giải mã thành công. Whisper chép khác chính tả tên riêng; nhận dạng đúng từ chỉ quốc tịch và phần còn lại của câu."
+    },
+    {
+      "text": "We take a photo of the Taj Mahal in India.",
+      "file": "shared/answer-audio/countries-adam-20261213/sentences/india.mp3",
+      "source": "ElevenLabs_2026-12-13T15_29_29_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "durationSeconds": 3.239,
+      "sha256": "945564f05ae4c04d7e881f9fddb647c146c6bdb4b4d3c60487dd985162ef7590",
+      "transcript": "We take a photo of the Taj Mahal in India.",
+      "verification": "FFmpeg giải mã thành công. Whisper xác nhận từ và nội dung câu."
+    },
+    {
+      "text": "My Indian friend Asha holds a soccer ball.",
+      "file": "shared/answer-audio/countries-adam-20261213/sentences/indian.mp3",
+      "source": "ElevenLabs_2026-12-13T15_29_33_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "durationSeconds": 3.762,
+      "sha256": "33134fc86ccf13d8e2288e5d02ab61cee5b5b9cfcb341cdc3f75a8eac5113f8d",
+      "transcript": "My Indian friend, Asha, holds a soccer ball.",
+      "verification": "FFmpeg giải mã thành công. Whisper xác nhận từ và nội dung câu."
+    },
+    {
+      "text": "We wave at the Statue of Liberty in the United States.",
+      "file": "shared/answer-audio/countries-adam-20261213/sentences/the-united-states.mp3",
+      "source": "ElevenLabs_2026-12-13T15_29_44_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "durationSeconds": 4.258,
+      "sha256": "ca16bb61f4f29de59c6802aa6f5648127d2fa9e61971ac7f2453e5f3aec209da",
+      "transcript": "We wave at the Statue of Liberty in the United States.",
+      "verification": "FFmpeg giải mã thành công. Whisper xác nhận từ và nội dung câu."
+    },
+    {
+      "text": "My American friend Sam reads a comic.",
+      "file": "shared/answer-audio/countries-adam-20261213/sentences/american.mp3",
+      "source": "ElevenLabs_2026-12-13T15_29_48_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "durationSeconds": 3.056,
+      "sha256": "7986d079aa695fbcc90501128c76d3d71880971254165d6f987bb2161601527f",
+      "transcript": "My American friend Sam reads a comic.",
+      "verification": "FFmpeg giải mã thành công. Whisper xác nhận từ và nội dung câu."
+    },
+    {
+      "text": "We hear the roar of Niagara Falls in Canada.",
+      "file": "shared/answer-audio/countries-adam-20261213/sentences/canada.mp3",
+      "source": "ElevenLabs_2026-12-13T15_29_52_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "durationSeconds": 3.762,
+      "sha256": "5b9a577ac8cdbb63fe07f6abade04a9a12da8687b043a3fa00ac4b2def5ac62e",
+      "transcript": "We hear the roar of Niagara Falls in Canada.",
+      "verification": "FFmpeg giải mã thành công. Whisper xác nhận từ và nội dung câu."
+    },
+    {
+      "text": "My Canadian friend Noah takes a photo of the falls.",
+      "file": "shared/answer-audio/countries-adam-20261213/sentences/canadian.mp3",
+      "source": "ElevenLabs_2026-12-13T15_29_56_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "durationSeconds": 4.31,
+      "sha256": "499b88b714f3d540a6ae9733db5b60974cc0e7eb8f3c43f0699cf2d453d59c2f",
+      "transcript": "My Canadian friend Noah takes a photo of the falls.",
+      "verification": "FFmpeg giải mã thành công. Whisper xác nhận từ và nội dung câu."
+    },
+    {
+      "text": "We hear Big Ben ring in the United Kingdom.",
+      "file": "shared/answer-audio/countries-adam-20261213/sentences/the-united-kingdom.mp3",
+      "source": "ElevenLabs_2026-12-13T15_30_00_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "durationSeconds": 3.239,
+      "sha256": "6a91b928b209968b610134d220c29802e5c38b3f74d3c46ce6d0c79024b21d57",
+      "transcript": "We hear Big Ben ring in the United Kingdom.",
+      "verification": "FFmpeg giải mã thành công. Whisper xác nhận từ và nội dung câu."
+    },
+    {
+      "text": "My British friend Ben jumps in a puddle.",
+      "file": "shared/answer-audio/countries-adam-20261213/sentences/british.mp3",
+      "source": "ElevenLabs_2026-12-13T15_30_04_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "durationSeconds": 3.004,
+      "sha256": "d2493f31a0cbe4d6e011c0e4622251171806fe12d140cb16f3317f8ddbf20bd2",
+      "transcript": "My British friend Ben jumps in a puddle.",
+      "verification": "FFmpeg giải mã thành công. Whisper xác nhận từ và nội dung câu."
+    },
+    {
+      "text": "We look up at the Eiffel Tower in France.",
+      "file": "shared/answer-audio/countries-adam-20261213/sentences/france.mp3",
+      "source": "ElevenLabs_2026-12-13T15_30_08_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "durationSeconds": 3.291,
+      "sha256": "96873cb865a4eb7ec7e84ba221d16011e37ff53171adb96e6a207114c8a81eb0",
+      "transcript": "We look up at the Eiffel Tower in France.",
+      "verification": "FFmpeg giải mã thành công. Whisper xác nhận từ và nội dung câu."
+    },
+    {
+      "text": "My French friend Emma paints a picture.",
+      "file": "shared/answer-audio/countries-adam-20261213/sentences/french.mp3",
+      "source": "ElevenLabs_2026-12-13T15_30_12_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "durationSeconds": 3.004,
+      "sha256": "d1841e0124a728d5858441a1ad572525bdaf6589cfc609703ae04d6bc102daf1",
+      "transcript": "My French friend Emma paints a picture.",
+      "verification": "FFmpeg giải mã thành công. Whisper xác nhận từ và nội dung câu."
+    },
+    {
+      "text": "We see the Sydney Opera House in Australia.",
+      "file": "shared/answer-audio/countries-adam-20261213/sentences/australia.mp3",
+      "source": "ElevenLabs_2026-12-13T15_30_16_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "durationSeconds": 3.344,
+      "sha256": "ace68f9f834567325439ca46bbfb2eba5328d47b7cca958845b8f66a5bd57600",
+      "transcript": "We see the Sydney Opera House in Australia.",
+      "verification": "FFmpeg giải mã thành công. Whisper xác nhận từ và nội dung câu."
+    },
+    {
+      "text": "My Australian friend Lily watches a sailboat.",
+      "file": "shared/answer-audio/countries-adam-20261213/sentences/australian.mp3",
+      "source": "ElevenLabs_2026-12-13T15_30_20_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "durationSeconds": 3.657,
+      "sha256": "9d8de3d07e07fb39fcac35a0dba68e0f955dbd692c67e5ebf13de621c3754dbe",
+      "transcript": "My Australian friend Lily watches a sailboat.",
+      "verification": "FFmpeg giải mã thành công. Whisper xác nhận từ và nội dung câu."
+    },
+    {
+      "text": "We take a cable car up Sugarloaf Mountain in Brazil.",
+      "file": "shared/answer-audio/countries-adam-20261213/sentences/brazil.mp3",
+      "source": "ElevenLabs_2026-12-13T15_30_24_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "durationSeconds": 4.023,
+      "sha256": "a5a4e637056bfd5a46980086df8c1054b1954f14a9cc8bb0ec75e995211a0b10",
+      "transcript": "We take a cable car up Sugarloaf Mountain in Brazil.",
+      "verification": "FFmpeg giải mã thành công. Whisper xác nhận từ và nội dung câu."
+    },
+    {
+      "text": "My Brazilian friend Leo plays a small drum.",
+      "file": "shared/answer-audio/countries-adam-20261213/sentences/brazilian.mp3",
+      "source": "ElevenLabs_2026-12-13T15_30_28_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "durationSeconds": 3.657,
+      "sha256": "b70b2231b54b30b0d49a1f0ba0b6abc2ca0e9e2fdf1e4b726e5a826beb7bfd33",
+      "transcript": "My Brazilian friend Leo plays a small drum.",
+      "verification": "FFmpeg giải mã thành công. Whisper xác nhận từ và nội dung câu."
+    }
+  ]
+}

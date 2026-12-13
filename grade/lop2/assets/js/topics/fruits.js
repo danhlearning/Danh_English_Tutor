@@ -60,7 +60,7 @@
     return arr;
   }
 
-  /* DATA: 18 FRUITS */
+  /* FRUIT VOCABULARY */
   const fruitVocab = [
     { icon: '<svg class="vocab-photo" viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><image href="./assets/images/approved/fruits/apple-photo-v1.webp" width="120" height="120"/></svg>', name: 'Apple', plural: 'apples', ipa: '/ˈæp.əl/', meaning: 'Quả táo', hex: '#E53E3E', article: 'an' },
     { icon: '🍌', name: 'Banana', plural: 'bananas', ipa: '/bəˈnɑː.nə/', meaning: 'Quả chuối', hex: '#D69E2E', article: 'a' },
@@ -81,6 +81,16 @@
     { icon: '🍈', name: 'Papaya', plural: 'papayas', ipa: '/pəˈpaɪ.ə/', meaning: 'Quả đu đủ', hex: '#DD6B20', article: 'a' },
     { icon: '🍏', name: 'Guava', plural: 'guavas', ipa: '/ˈɡwɑː.və/', meaning: 'Quả ổi', hex: '#48BB78', article: 'a' },
     { name: "Raspberry", meaning: "quả mâm xôi đỏ", ipa: "/ˈræz.ber.i/", sentence: "It is a raspberry.", hex: "#508789", icon: "🍓", plural: "raspberries", article: "a" },
+    { name: "Dragon fruit", meaning: "quả thanh long", ipa: "/ˈdræɡ.ən ˌfruːt/", plural: "dragon fruits", article: "a", hex: "#A5386C", icon: "" },
+    { name: "Durian", meaning: "quả sầu riêng", ipa: "/ˈdʊr.i.ən/", plural: "durians", article: "a", hex: "#667039", icon: "" },
+    { name: "Jackfruit", meaning: "quả mít", ipa: "/ˈdʒæk.fruːt/", plural: "jackfruits", article: "a", hex: "#8D651C", icon: "" },
+    { name: "Rambutan", meaning: "quả chôm chôm", ipa: "/ræmˈbuː.tən/", plural: "rambutans", article: "a", hex: "#A33F49", icon: "" },
+    { name: "Mangosteen", meaning: "quả măng cụt", ipa: "/ˈmæŋ.ɡə.stiːn/", plural: "mangosteens", article: "a", hex: "#724667", icon: "" },
+    { name: "Lychee", meaning: "quả vải", ipa: "/ˈlaɪ.tʃiː/", plural: "lychees", article: "a", hex: "#9B4659", icon: "" },
+    { name: "Longan", meaning: "quả nhãn", ipa: "/ˈlɑːŋ.ɡən/", plural: "longans", article: "a", hex: "#865C34", icon: "" },
+    { name: "Pomelo", meaning: "quả bưởi", ipa: "/ˈpɑː.mə.loʊ/", plural: "pomelos", article: "a", hex: "#697439", icon: "" },
+    { name: "Star fruit", meaning: "quả khế", ipa: "/ˈstɑːr ˌfruːt/", plural: "star fruits", article: "a", hex: "#87601E", icon: "" },
+    { name: "Passion fruit", meaning: "quả chanh dây", ipa: "/ˈpæʃ.ən ˌfruːt/", plural: "passion fruits", article: "a", hex: "#79466F", icon: "" },
   ];
   window.DanhAdamVocabulary = fruitVocab;
   window.DanhPencil?.apply('fruits', fruitVocab);

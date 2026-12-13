@@ -1,6 +1,19 @@
 .g2-pencil #vocab-grid-container {
   grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));
 }
+.g2-pencil[data-topic="countries"] #vocab-grid-container {
+  /* Keep each pair on one row when the shared picture grid adds its own columns. */
+  grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+}
+.g2-pencil[data-topic="countries"] .g2-vocab-card {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+@media (min-width: 1050px) {
+  .g2-pencil[data-topic="countries"] #vocab-grid-container {
+    grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
+  }
+}
 .g2-pencil .learning-vocab-picture {
   display:grid; place-items:center; width:240px; max-width:100%; height:240px;
   padding:0; margin:0 auto; background:#fff; border:0; border-radius:16px;

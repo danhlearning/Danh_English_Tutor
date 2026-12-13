@@ -38,19 +38,6 @@
     }[kind];
     return svg(base + item, '#F9FCF4');
   }
-  function shapeVisual(kind) {
-    const shape = {
-      circle: circle(60, 60, 34, '#F27764', stroke),
-      square: rect(27, 27, 66, 66, '#65ACD9', 0, stroke),
-      triangle: `<path d="M60 22 100 94H20Z" fill="#EBC356" ${stroke}/>` ,
-      rectangle: rect(17, 39, 86, 48, '#70B98A', 0, stroke),
-      oval: `<ellipse cx="60" cy="60" rx="43" ry="27" fill="#B490D8" ${stroke}/>` ,
-      star: `<path d="m60 16 12 29 31 2-24 20 8 32-27-17-27 17 8-32-24-20 31-2Z" fill="#F5CA55" ${stroke}/>` ,
-      heart: `<path d="M60 99 22 65q-15-18 0-33 16-15 38 4 22-19 38-4 15 15 0 33Z" fill="#E97992" ${stroke}/>` ,
-      diamond: `<path d="M60 17 105 60 60 103 15 60Z" fill="#77BDD7" ${stroke}/>`
-    }[kind];
-    return svg(shape, '#FFFDF4');
-  }
   function toyVisual(kind) {
     const wheel = x => circle(x, 84, 10, '#3B4C61');
     const icons = {
@@ -123,15 +110,36 @@
     ['Hot','nóng','/hɒt/',adjectiveVisual('hot')], ['Cold','lạnh','/kəʊld/',adjectiveVisual('cold')],
     ['Fast','nhanh','/fɑːst/',adjectiveVisual('fast')], ['Slow','chậm','/sləʊ/',adjectiveVisual('slow')],
     ["Heavy", "nặng", "/ˈhev.i/", pencil("adjectives/heavy", "pencil-20261210")],
+    ["Light", "nhẹ", "/laɪt/", pencil("adjectives/light", "pencil-20261213")],
+    ["Soft", "mềm", "/sɔːft/", pencil("adjectives/soft", "pencil-20261213")],
+    ["Hard", "cứng", "/hɑːrd/", pencil("adjectives/hard", "pencil-20261213")],
+    ["Empty", "trống, không có gì bên trong", "/ˈemp.ti/", pencil("adjectives/empty", "pencil-20261213")],
+    ["Full", "đầy", "/fʊl/", pencil("adjectives/full", "pencil-20261213")],
+    ["Wet", "ướt", "/wet/", pencil("adjectives/wet", "pencil-20261213")],
+    ["Tall", "cao", "/tɔːl/", pencil("adjectives/tall", "pencil-20261213")],
+    ["Bright", "sáng", "/braɪt/", pencil("adjectives/bright", "pencil-20261213")],
+    ["Dark", "tối", "/dɑːrk/", pencil("adjectives/dark", "pencil-20261213")],
+    ["Thick", "dày", "/θɪk/", pencil("adjectives/thick", "pencil-20261213")],
   ];
-  const adjectiveNouns = { big:['ball','Quả bóng to.'], small:['ball','Quả bóng nhỏ.'], long:['pencil','Bút chì dài.'], short:['pencil','Bút chì ngắn.'], old:['box','Chiếc hộp cũ.'], new:['box','Chiếc hộp mới.'], clean:['box','Chiếc hộp sạch.'], dirty:['box','Chiếc hộp bẩn.'], hot:['tea','Trà nóng.'], cold:['water','Nước lạnh.'], fast:['car','Chiếc xe chạy nhanh.'], slow:['car','Chiếc xe chạy chậm.'], heavy:['book','Quyển sách này nặng.'] };
+  const adjectiveNouns = { big:['ball','Quả bóng to.'], small:['ball','Quả bóng nhỏ.'], long:['pencil','Bút chì dài.'], short:['pencil','Bút chì ngắn.'], old:['box','Chiếc hộp cũ.'], new:['box','Chiếc hộp mới.'], clean:['box','Chiếc hộp sạch.'], dirty:['box','Chiếc hộp bẩn.'], hot:['tea','Trà nóng.'], cold:['water','Nước lạnh.'], fast:['car','Chiếc xe chạy nhanh.'], slow:['car','Chiếc xe chạy chậm.'], heavy:['book','Quyển sách này nặng.'],
+    light: ["feather", "Chiếc lông vũ nhẹ."],
+    soft: ["cushion", "Chiếc gối tựa mềm."],
+    hard: ["rock", "Hòn đá cứng."],
+    empty: ["glass", "Chiếc cốc trống."],
+    full: ["glass", "Chiếc cốc đầy."],
+    wet: ["cloth", "Miếng vải ướt."],
+    tall: ["tree", "Cái cây cao."],
+    bright: ["flashlight", "Chiếc đèn pin sáng."],
+    dark: ["room", "Căn phòng tối."],
+    thick: ["book", "Quyển sách dày."],
+  };
   const adjectiveSentences = Object.entries(adjectiveNouns).map(([id, [noun, vietnamese]]) => [id, vietnamese, `The ${noun} is ${id}.`]);
   const shapes = [
-    ['Circle','hình tròn','/ˈsɜːkəl/',shapeVisual('circle')], ['Square','hình vuông','/skweə/',shapeVisual('square')],
-    ['Triangle','hình tam giác','/ˈtraɪæŋɡəl/',shapeVisual('triangle')], ['Rectangle','hình chữ nhật','/ˈrek.tæŋ.ɡəl/',shapeVisual('rectangle')],
-    ['Oval','hình bầu dục','/ˈəʊvəl/',shapeVisual('oval')], ['Star','hình ngôi sao','/stɑː/',shapeVisual('star')],
-    ['Heart','hình trái tim','/hɑːt/',shapeVisual('heart')], ['Diamond','hình thoi','/ˈdaɪəmənd/',shapeVisual('diamond')],
-    ["Hexagon", "hình lục giác", "/ˈhek.sə.ɡɑːn/", svg('<polygon points="34,16 86,16 110,60 86,104 34,104 10,60" fill="#b3cf92" stroke="#57744d" stroke-width="4"/>')],
+    ['Circle','hình tròn','/ˈsɜːkəl/',pencil("shapes/circle", "pencil-20261213")], ['Square','hình vuông','/skweə/',pencil("shapes/square", "pencil-20261213")],
+    ['Triangle','hình tam giác','/ˈtraɪæŋɡəl/',pencil("shapes/triangle", "pencil-20261213")], ['Rectangle','hình chữ nhật','/ˈrek.tæŋ.ɡəl/',pencil("shapes/rectangle", "pencil-20261213")],
+    ['Oval','hình bầu dục','/ˈəʊvəl/',pencil("shapes/oval", "pencil-20261213")], ['Star','hình ngôi sao','/stɑː/',pencil("shapes/star", "pencil-20261213")],
+    ['Heart','hình trái tim','/hɑːt/',pencil("shapes/heart", "pencil-20261213")], ['Diamond','hình thoi','/ˈdaɪəmənd/',pencil("shapes/diamond", "pencil-20261213")],
+    ["Hexagon", "hình lục giác", "/ˈhek.sə.ɡɑːn/", pencil("shapes/hexagon", "pencil-20261213")],
   ];
   const toys = [
     ['Ball','quả bóng','/bɔːl/',toyVisual('ball')], ['Doll','búp bê','/dɒl/',toyVisual('doll')],
@@ -204,18 +212,63 @@
     return make(id, title, icon, description, pattern, entries, sentences);
   }
 
+  // Place and nationality alternate so the two matching cards sit next to each other.
+  const countryRows = [
+    ['Vietnam', 'Việt Nam', '/ˌvjetˈnɑːm/', 'Chúng mình nhìn thấy đèn lồng bên bờ sông ở Việt Nam.', 'We see lanterns by the river in Vietnam.'],
+    ['Vietnamese', 'người Việt Nam', '/ˌvjet.nəˈmiːz/', 'Lan, bạn người Việt Nam của mình, đi xe đạp.', 'My Vietnamese friend Lan rides a bike.'],
+    ['Japan', 'Nhật Bản', '/dʒəˈpæn/', 'Chúng mình nhìn thấy núi Phú Sĩ ở Nhật Bản.', 'We spot Mount Fuji in Japan.'],
+    ['Japanese', 'người Nhật Bản', '/ˌdʒæp.əˈniːz/', 'Hana, bạn người Nhật của mình, thả một chiếc diều đỏ.', 'My Japanese friend Hana flies a red kite.'],
+    ['China', 'Trung Quốc', '/ˈtʃaɪ.nə/', 'Chúng mình đi bộ dọc Vạn Lý Trường Thành ở Trung Quốc.', 'We walk along the Great Wall in China.'],
+    ['Chinese', 'người Trung Quốc', '/ˌtʃaɪˈniːz/', 'Wei, bạn người Trung Quốc của mình, gấp một chiếc thuyền giấy.', 'My Chinese friend Wei folds a paper boat.'],
+    ['South Korea', 'Hàn Quốc', '/ˌsaʊθ kəˈriː.ə/', 'Chúng mình đi bộ ngang qua một cung điện ở Hàn Quốc.', 'We walk past a palace in South Korea.'],
+    ['South Korean', 'người Hàn Quốc', '/ˌsaʊθ kəˈriː.ən/', 'Minji, bạn người Hàn Quốc của mình, vẽ một bức tranh.', 'My South Korean friend Minji draws a picture.'],
+    ['Thailand', 'Thái Lan', '/ˈtaɪ.lænd/', 'Chúng mình đi thuyền ngang qua một ngôi chùa ở Thái Lan.', 'We take a boat past a temple in Thailand.'],
+    ['Thai', 'người Thái Lan', '/taɪ/', 'Mali, bạn người Thái Lan của mình, tưới cây.', 'My Thai friend Mali waters a plant.'],
+    ['India', 'Ấn Độ', '/ˈɪn.di.ə/', 'Chúng mình chụp ảnh đền Taj Mahal ở Ấn Độ.', 'We take a photo of the Taj Mahal in India.'],
+    ['Indian', 'người Ấn Độ', '/ˈɪn.di.ən/', 'Asha, bạn người Ấn Độ của mình, cầm một quả bóng.', 'My Indian friend Asha holds a soccer ball.'],
+    ['the United States', 'Hoa Kỳ', '/ðə juːˌnaɪ.t̬ɪd ˈsteɪts/', 'Chúng mình vẫy tay về phía Tượng Nữ thần Tự do ở Hoa Kỳ.', 'We wave at the Statue of Liberty in the United States.'],
+    ['American', 'người Mỹ', '/əˈmer.ɪ.kən/', 'Sam, bạn người Mỹ của mình, đọc truyện tranh.', 'My American friend Sam reads a comic.'],
+    ['Canada', 'Canada', '/ˈkæn.ə.də/', 'Chúng mình nghe tiếng thác Niagara đổ ầm ầm ở Canada.', 'We hear the roar of Niagara Falls in Canada.'],
+    ['Canadian', 'người Canada', '/kəˈneɪ.di.ən/', 'Noah, bạn người Canada của mình, chụp ảnh thác nước.', 'My Canadian friend Noah takes a photo of the falls.'],
+    ['the United Kingdom', 'Vương quốc Anh', '/ðə juːˌnaɪ.t̬ɪd ˈkɪŋ.dəm/', 'Chúng mình nghe chuông Big Ben ngân vang ở Vương quốc Anh.', 'We hear Big Ben ring in the United Kingdom.'],
+    ['British', 'người Vương quốc Anh', '/ˈbrɪt̬.ɪʃ/', 'Ben, bạn người Anh của mình, nhảy vào một vũng nước.', 'My British friend Ben jumps in a puddle.'],
+    ['France', 'Pháp', '/fræns/', 'Chúng mình ngước nhìn tháp Eiffel ở Pháp.', 'We look up at the Eiffel Tower in France.'],
+    ['French', 'người Pháp', '/frentʃ/', 'Emma, bạn người Pháp của mình, vẽ một bức tranh bằng màu.', 'My French friend Emma paints a picture.'],
+    ['Australia', 'Úc', '/ɑːˈstreɪl.jə/', 'Chúng mình nhìn thấy Nhà hát Opera Sydney ở Úc.', 'We see the Sydney Opera House in Australia.'],
+    ['Australian', 'người Úc', '/ɑːˈstreɪl.jən/', 'Lily, bạn người Úc của mình, ngắm một chiếc thuyền buồm.', 'My Australian friend Lily watches a sailboat.'],
+    ['Brazil', 'Brazil', '/brəˈzɪl/', 'Chúng mình đi cáp treo lên núi Sugarloaf ở Brazil.', 'We take a cable car up Sugarloaf Mountain in Brazil.'],
+    ['Brazilian', 'người Brazil', '/brəˈzɪl.jən/', 'Leo, bạn người Brazil của mình, chơi một chiếc trống nhỏ.', 'My Brazilian friend Leo plays a small drum.'],
+  ];
+  const countrySlug = name => name.toLowerCase().replaceAll(' ', '-');
+  const countryArt = name => pencil(`countries/${countrySlug(name)}`, 'pencil-20261213');
+
   const catalog = {
+    countries: extraTopic('countries', 'Countries & Nationalities', '🌍',
+      'Du lịch qua tranh, nghe tên nước và gọi tên quốc tịch của những người bạn mới.',
+      'in + tên nước · My + từ chỉ quốc tịch + friend + tên + hoạt động.',
+      countryRows.map(([name, meaning, ipa, vietnamese, sentence]) =>
+        [name, meaning, ipa, countryArt(name), vietnamese, sentence])),
     nouns: extraTopic('nouns', 'Basic Nouns', '🧺', 'Gọi tên đồ vật và cảnh vật quen thuộc.', 'I see a + danh từ số ít.', [
-      ["Basket", "cái giỏ", "/ˈbæs.kɪt/", pencil("nouns/basket", "pencil-20261210"), "Tôi thấy một cái giỏ.", "I see a basket."],
-      ["Bridge", "cây cầu", "/brɪdʒ/", pencil("nouns/bridge", "pencil-20261210"), "Tôi thấy một cây cầu.", "I see a bridge."],
-      ["Fence", "hàng rào", "/fens/", pencil("nouns/fence", "pencil-20261210"), "Tôi thấy một hàng rào.", "I see a fence."],
-      ["Key", "chìa khóa", "/kiː/", pencil("nouns/key", "pencil-20261210"), "Tôi thấy một chiếc chìa khóa.", "I see a key."],
-      ["Jar", "cái lọ", "/dʒɑːr/", pencil("nouns/jar", "pencil-20261210"), "Tôi thấy một cái lọ.", "I see a jar."],
-      ["Hill", "ngọn đồi", "/hɪl/", pencil("nouns/hill", "pencil-20261210"), "Tôi thấy một ngọn đồi.", "I see a hill."],
-      ["Seashell", "vỏ sò", "/ˈsiː.ʃel/", pencil("nouns/seashell", "pencil-20261210"), "Tôi thấy một chiếc vỏ sò.", "I see a seashell."],
-      ["Campfire", "đống lửa trại", "/ˈkæmp.faɪr/", pencil("nouns/campfire", "pencil-20261210"), "Tôi thấy một đống lửa trại.", "I see a campfire."],
-      ["Ladder", "cái thang", "/ˈlæd.ɚ/", pencil("nouns/ladder", "pencil-20261210"), "Tôi thấy một cái thang.", "I see a ladder."],
-      ["Wheelbarrow", "xe cút kít", "/ˈwiːlˌber.oʊ/", pencil("nouns/wheelbarrow", "pencil-20261210"), "Tôi thấy một chiếc xe cút kít.", "I see a wheelbarrow."],
+      ["Basket", "cái giỏ", "/ˈbæs.kɪt/", pencil("nouns/basket", "pencil-20261213"), "Tôi thấy một cái giỏ.", "I see a basket."],
+      ["Bridge", "cây cầu", "/brɪdʒ/", pencil("nouns/bridge", "pencil-20261213"), "Tôi thấy một cây cầu.", "I see a bridge."],
+      ["Fence", "hàng rào", "/fens/", pencil("nouns/fence", "pencil-20261213"), "Tôi thấy một hàng rào.", "I see a fence."],
+      ["Key", "chìa khóa", "/kiː/", pencil("nouns/key", "pencil-20261213"), "Tôi thấy một chiếc chìa khóa.", "I see a key."],
+      ["Jar", "cái lọ", "/dʒɑːr/", pencil("nouns/jar", "pencil-20261213"), "Tôi thấy một cái lọ.", "I see a jar."],
+      ["Hill", "ngọn đồi", "/hɪl/", pencil("nouns/hill", "pencil-20261213"), "Tôi thấy một ngọn đồi.", "I see a hill."],
+      ["Seashell", "vỏ sò", "/ˈsiː.ʃel/", pencil("nouns/seashell", "pencil-20261213"), "Tôi thấy một chiếc vỏ sò.", "I see a seashell."],
+      ["Campfire", "đống lửa trại", "/ˈkæmp.faɪr/", pencil("nouns/campfire", "pencil-20261213"), "Tôi thấy một đống lửa trại.", "I see a campfire."],
+      ["Ladder", "cái thang", "/ˈlæd.ɚ/", pencil("nouns/ladder", "pencil-20261213"), "Tôi thấy một cái thang.", "I see a ladder."],
+      ["Wheelbarrow", "xe cút kít", "/ˈwiːlˌber.oʊ/", pencil("nouns/wheelbarrow", "pencil-20261213"), "Tôi thấy một chiếc xe cút kít.", "I see a wheelbarrow."],
+      ["Broom", "cái chổi", "/bruːm/", pencil("nouns/broom", "pencil-20261213"), "Tôi thấy một cái chổi.", "I see a broom."],
+      ["Hammer", "cái búa", "/ˈhæm.ɚ/", pencil("nouns/hammer", "pencil-20261213"), "Tôi thấy một cái búa.", "I see a hammer."],
+      ["Candle", "cây nến", "/ˈkæn.dəl/", pencil("nouns/candle", "pencil-20261213"), "Tôi thấy một cây nến.", "I see a candle."],
+      ["Kettle", "ấm đun nước", "/ˈket̬.əl/", pencil("nouns/kettle", "pencil-20261213"), "Tôi thấy một ấm đun nước.", "I see a kettle."],
+      ["Bucket", "cái xô", "/ˈbʌk.ɪt/", pencil("nouns/bucket", "pencil-20261213"), "Tôi thấy một cái xô.", "I see a bucket."],
+      ["Spoon", "cái thìa", "/spuːn/", pencil("nouns/spoon", "pencil-20261213"), "Tôi thấy một cái thìa.", "I see a spoon."],
+      ["Bench", "ghế dài", "/bentʃ/", pencil("nouns/bench", "pencil-20261213"), "Tôi thấy một ghế dài.", "I see a bench."],
+      ["Towel", "cái khăn tắm", "/ˈtaʊ.əl/", pencil("nouns/towel", "pencil-20261213"), "Tôi thấy một cái khăn tắm.", "I see a towel."],
+      ["Rope", "sợi dây thừng", "/roʊp/", pencil("nouns/rope", "pencil-20261213"), "Tôi thấy một sợi dây thừng.", "I see a rope."],
+      ["Sponge", "miếng bọt biển", "/spʌndʒ/", pencil("nouns/sponge", "pencil-20261213"), "Tôi thấy một miếng bọt biển.", "I see a sponge."],
     ]),
     clocks: extraTopic('clocks', 'Time & Clocks', '🕒', 'Nhìn kim đồng hồ và nói giờ bằng tiếng Anh.', 'It is + cách đọc giờ.', [
       ["Two o'clock", 'hai giờ đúng', '/tuː əˈklɒk/', clockFace(2, 0), 'Bây giờ là hai giờ đúng.', "It is two o'clock.", ["It's two o'clock."]],
@@ -241,7 +294,7 @@
       ['Police officer', 'cảnh sát', '/pəˈliːs ˌɒf.ɪ.sə/', jobArt('police-officer'), 'Một cảnh sát giữ an toàn cho mọi người.', 'A police officer keeps people safe.'],
       ['Singer', 'ca sĩ', '/ˈsɪŋ.ə/', jobArt('singer'), 'Một ca sĩ hát trên sân khấu.', 'A singer sings on a stage.'],
       ['Dancer', 'vũ công', '/ˈdɑːn.sə/', jobArt('dancer'), 'Một vũ công nhảy theo nhạc.', 'A dancer dances to music.'],
-      ['Vet', 'bác sĩ thú y', '/vet/', jobArt('vet'), 'Một bác sĩ thú y chăm sóc động vật.', 'A vet takes care of animals.'],
+      ['Vet', 'bác sĩ thú y', '/vɛt/', jobArt('vet'), 'Một bác sĩ thú y chăm sóc động vật.', 'A vet takes care of animals.'],
       ['Artist', 'họa sĩ', '/ˈɑː.tɪst/', primary('artist'), 'Một họa sĩ vẽ tranh.', 'An artist paints pictures.'],
       ["Architect", "kiến trúc sư", "/ˈɑːr.kə.tekt/", pencil("jobs/architect", "pencil-20261210"), "Một kiến trúc sư giỏi thiết kế nhà.", "A good architect designs houses."],
       ["Astronaut", "phi hành gia", "/ˈæs.trə.nɑːt/", pencil("jobs/astronaut", "pencil-20261210"), "Một phi hành gia bay vào vũ trụ.", "An astronaut goes into space."],
@@ -337,13 +390,21 @@
     topic.sentenceRoundLimit = 8;
     topic.sentenceExampleLimit = topic.questions.length;
   }
+  const countryAudio = 'shared/answer-audio/countries-adam-20261213';
+  catalog.countries.wordRecordings = Object.fromEntries(countryRows.flatMap(([name, , , , sentence]) => {
+    const file = `${countrySlug(name)}.mp3`;
+    return [
+      [name.toLowerCase(), `${countryAudio}/${file}`],
+      [sentence.toLowerCase(), `${countryAudio}/sentences/${file}`],
+    ];
+  }));
   catalog.jobs.wordRecordings = {
     farmer: 'shared/answer-audio/adam-grade2-grade3-20261114/farmer-v2.mp3',
     teacher: 'shared/answer-audio/adam-grade2-grade3-20261114/teacher.mp3',
     nurse: 'shared/answer-audio/adam-grade2-grade3-20261114/nurse.mp3',
     'bus driver': 'shared/answer-audio/adam-grade2-grade3-20261114/bus-driver.mp3',
     mechanic: 'shared/answer-audio/adam-grade2-grade3-20261114/mechanic.mp3',
-    vet: 'shared/answer-audio/adam-grade2-grade3-20261114/vet.mp3',
+    vet: 'shared/answer-audio/grade2-adam-turbo-20261210/vet-v2.mp3',
     artist: 'shared/answer-audio/jobs-adam-20261114/artist.mp3',
     baker: 'shared/answer-audio/jobs-adam-20261114/baker.mp3',
     'police officer': 'shared/answer-audio/jobs-adam-20261114/police-officer.mp3',

@@ -11,6 +11,7 @@
     ['tickets', '🎫', 'Travel & Tickets', 'Chuyến đi và vé'],
     ['cooking', '🥣', 'Cooking & Recipes', 'Nấu ăn và công thức'],
     ['celebrations', '🏮', 'Celebrations & Traditions', 'Lễ hội và phong tục'],
+    ['countries', '🌍', 'Countries & Nationalities', 'Các quốc gia và quốc tịch'],
   ];
   const match=location.pathname.match(/\/grade\/lop(\d+)\/lop\d+\.html$/);if(!match)return;
   const grade=Number(match[1]);

@@ -8,7 +8,7 @@ const root = path.resolve(__dirname, '..');
 const context = { window: {} };
 vm.runInNewContext(fs.readFileSync(path.join(root, 'assets/data/extended-topics-data.js'), 'utf8'), context);
 const catalog = context.window.grade2ExtendedTopics;
-const expected = { adjectives: 13, shapes: 9, toys: 13, weather: 9, rooms: 8, transport: 13, clocks: 7, jobs: 26, music: 7, health: 7, safety: 7, plants: 7, stories: 7, tickets: 7, cooking: 7, celebrations: 7, nouns: 10 };
+const expected = { adjectives: 23, shapes: 9, toys: 13, weather: 9, rooms: 8, transport: 13, clocks: 7, jobs: 26, music: 7, health: 7, safety: 7, plants: 7, stories: 7, tickets: 7, cooking: 7, celebrations: 7, nouns: 20, countries: 24 };
 
 for (const [id, count] of Object.entries(expected)) {
   test(`${id}: dữ liệu từ, câu và hình thống nhất`, () => {
@@ -61,4 +61,18 @@ test('Câu đặc biệt dùng ngữ pháp phù hợp', () => {
   assert.equal(toy('yo-yo'), 'I have a yo-yo.');
   assert.equal(catalog.adjectives.questions.find(question => question.imageWordId === 'hot').answer, 'The tea is hot.');
   assert.equal(catalog.weather.questions.find(question => question.imageWordId === 'rainy').answer, 'It is rainy today.');
+});
+
+test('Quốc gia và quốc tịch đi theo từng cặp, mỗi từ và câu có bản thu riêng', () => {
+  const topic = catalog.countries;
+  const pairs = Array.from({ length: 12 }, (_, index) => topic.words.slice(index * 2, index * 2 + 2).map(word => word.name));
+  assert.equal(pairs.map(pair => pair.join(' / ')).join(', '),
+    'Vietnam / Vietnamese, Japan / Japanese, China / Chinese, South Korea / South Korean, Thailand / Thai, India / Indian, the United States / American, Canada / Canadian, the United Kingdom / British, France / French, Australia / Australian, Brazil / Brazilian');
+  assert.equal(topic.sentenceRoundLimit, 8);
+  const phrases = [...topic.words.map(word => word.name), ...topic.questions.map(question => question.answer)];
+  const files = phrases.map(text => topic.wordRecordings[text.toLowerCase()]);
+  assert.equal(new Set(files).size, 48);
+  for (const file of files) {
+    assert.ok(fs.existsSync(path.resolve(root, '../..', file)), file);
+  }
 });
