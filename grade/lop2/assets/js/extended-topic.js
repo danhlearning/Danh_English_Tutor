@@ -243,7 +243,18 @@
       const audio = document.createElement('button'); audio.type = 'button'; audio.className = 'g2-audio';
       audio.textContent = '🔊 Nghe'; audio.setAttribute('aria-label', `Nghe từ ${word.name}`);
       audio.addEventListener('click', () => speak(word.name));
-      card.append(image, english, ipa, meaning, audio); grid.append(card);
+      card.append(image);
+      if (word.flag) {
+        const flag = document.createElement('img');
+        flag.className = 'g2-country-flag';
+        flag.src = word.flag;
+        flag.alt = '';
+        flag.loading = 'lazy';
+        flag.decoding = 'async';
+        flag.draggable = false;
+        card.append(flag);
+      }
+      card.append(english, ipa, meaning, audio); grid.append(card);
     }
     el('sentence-pattern').textContent = topic.pattern;
     const list = el('sentence-examples');

@@ -8,7 +8,7 @@ const root = path.resolve(__dirname, '..');
 const context = { window: {} };
 vm.runInNewContext(fs.readFileSync(path.join(root, 'assets/data/extended-topics-data.js'), 'utf8'), context);
 const catalog = context.window.grade2ExtendedTopics;
-const expected = { adjectives: 23, shapes: 9, toys: 13, weather: 9, rooms: 8, transport: 13, clocks: 7, jobs: 26, music: 7, health: 7, safety: 7, plants: 7, stories: 7, tickets: 7, cooking: 7, celebrations: 7, nouns: 20, countries: 24 };
+const expected = { adjectives: 23, shapes: 9, toys: 13, weather: 9, rooms: 8, transport: 13, clocks: 7, jobs: 26, music: 7, health: 7, safety: 7, plants: 7, stories: 7, tickets: 7, cooking: 7, celebrations: 7, nouns: 20, countries: 18 };
 
 for (const [id, count] of Object.entries(expected)) {
   test(`${id}: dữ liệu từ, câu và hình thống nhất`, () => {
@@ -24,7 +24,7 @@ for (const [id, count] of Object.entries(expected)) {
       assert.match(word.id, /^[a-z0-9-]+$/);
       assert.ok(word.name && word.meaning && word.ipa);
       assert.match(word.color, /^#[0-9A-Fa-f]{6}$/);
-      assert.match(word.visual, /^<svg\b[^>]*viewBox=/);
+      assert.match(word.visual, id === 'countries' ? /^<img\b/ : /^<svg\b[^>]*viewBox=/);
       assert.ok(!word.visual.includes('<text'), `Hình ${word.id} chứa chữ có thể lộ đáp án`);
     }
     for (const question of topic.questions) {
@@ -63,15 +63,23 @@ test('Câu đặc biệt dùng ngữ pháp phù hợp', () => {
   assert.equal(catalog.weather.questions.find(question => question.imageWordId === 'rainy').answer, 'It is rainy today.');
 });
 
-test('Quốc gia và quốc tịch đi theo từng cặp, mỗi từ và câu có bản thu riêng', () => {
+test('Mỗi nước có một thẻ, đúng quốc kỳ, ảnh địa danh và bản thu riêng', () => {
   const topic = catalog.countries;
-  const pairs = Array.from({ length: 12 }, (_, index) => topic.words.slice(index * 2, index * 2 + 2).map(word => word.name));
-  assert.equal(pairs.map(pair => pair.join(' / ')).join(', '),
-    'Vietnam / Vietnamese, Japan / Japanese, China / Chinese, South Korea / South Korean, Thailand / Thai, India / Indian, the United States / American, Canada / Canadian, the United Kingdom / British, France / French, Australia / Australian, Brazil / Brazilian');
+  assert.equal(topic.words.map(word => word.name).join(', '),
+    'Vietnam, Japan, China, South Korea, Thailand, India, The United States, Canada, The United Kingdom, France, Australia, Brazil, Germany, Italy, Spain, Singapore, Mexico, Egypt');
+  const flagCodes = ['vn', 'jp', 'cn', 'kr', 'th', 'in', 'us', 'ca', 'gb', 'fr', 'au', 'br', 'de', 'it', 'es', 'sg', 'mx', 'eg'];
+  topic.words.forEach((word, index) => {
+    assert.equal(word.flag, `./assets/images/countries/flags/${flagCodes[index]}.png`);
+    const photo = word.visual.match(/src="([^"]+)"/)[1];
+    assert.equal(photo, `./assets/images/countries/${word.id}.webp`);
+    assert.ok(fs.existsSync(path.join(root, word.flag)), word.flag);
+    assert.ok(fs.existsSync(path.join(root, photo)), photo);
+    assert.equal(topic.questions[index].id, `countries-${index * 2 + 1}`);
+  });
   assert.equal(topic.sentenceRoundLimit, 8);
   const phrases = [...topic.words.map(word => word.name), ...topic.questions.map(question => question.answer)];
   const files = phrases.map(text => topic.wordRecordings[text.toLowerCase()]);
-  assert.equal(new Set(files).size, 48);
+  assert.equal(new Set(files).size, 36);
   for (const file of files) {
     assert.ok(fs.existsSync(path.resolve(root, '../..', file)), file);
   }

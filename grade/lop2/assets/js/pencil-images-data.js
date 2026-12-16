@@ -1,31 +1,5 @@
 /* Local, reviewed pencil artwork. */
 window.DanhGrade2PencilManifest = {
-  "countries": {
-    "vietnam": "countries/vietnam-pencil-20261213.webp",
-    "japan": "countries/japan-pencil-20261213.webp",
-    "china": "countries/china-pencil-20261213.webp",
-    "south korea": "countries/south-korea-pencil-20261213.webp",
-    "thailand": "countries/thailand-pencil-20261213.webp",
-    "india": "countries/india-pencil-20261213.webp",
-    "the united states": "countries/the-united-states-pencil-20261213.webp",
-    "canada": "countries/canada-pencil-20261213.webp",
-    "the united kingdom": "countries/the-united-kingdom-pencil-20261213.webp",
-    "france": "countries/france-pencil-20261213.webp",
-    "australia": "countries/australia-pencil-20261213.webp",
-    "brazil": "countries/brazil-pencil-20261213.webp",
-    "vietnamese": "countries/vietnamese-pencil-20261213.webp",
-    "japanese": "countries/japanese-pencil-20261213.webp",
-    "chinese": "countries/chinese-pencil-20261213.webp",
-    "south korean": "countries/south-korean-pencil-20261213.webp",
-    "thai": "countries/thai-pencil-20261213.webp",
-    "indian": "countries/indian-pencil-20261213.webp",
-    "american": "countries/american-pencil-20261213.webp",
-    "canadian": "countries/canadian-pencil-20261213.webp",
-    "british": "countries/british-pencil-20261213.webp",
-    "french": "countries/french-pencil-20261213.webp",
-    "australian": "countries/australian-pencil-20261213.webp",
-    "brazilian": "countries/brazilian-pencil-20261213.webp"
-  },
   "clothes": {
     "t-shirt": "clothes/t-shirt-pencil-20261114.webp",
     "shirt": "clothes/shirt-pencil-20261114.webp",

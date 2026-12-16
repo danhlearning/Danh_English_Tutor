@@ -212,40 +212,37 @@
     return make(id, title, icon, description, pattern, entries, sentences);
   }
 
-  // Place and nationality alternate so the two matching cards sit next to each other.
+  const originalCountryRows = [
+    ['Vietnam', 'Việt Nam', '/ˌvjetˈnɑːm/', 'Chúng mình nhìn thấy đèn lồng bên bờ sông ở Việt Nam.', 'We see lanterns by the river in Vietnam.', 'vn'],
+    ['Japan', 'Nhật Bản', '/dʒəˈpæn/', 'Chúng mình nhìn thấy núi Phú Sĩ ở Nhật Bản.', 'We spot Mount Fuji in Japan.', 'jp'],
+    ['China', 'Trung Quốc', '/ˈtʃaɪ.nə/', 'Chúng mình đi bộ dọc Vạn Lý Trường Thành ở Trung Quốc.', 'We walk along the Great Wall in China.', 'cn'],
+    ['South Korea', 'Hàn Quốc', '/ˌsaʊθ kəˈriː.ə/', 'Chúng mình đi bộ ngang qua một cung điện ở Hàn Quốc.', 'We walk past a palace in South Korea.', 'kr'],
+    ['Thailand', 'Thái Lan', '/ˈtaɪ.lænd/', 'Chúng mình đi thuyền ngang qua một ngôi chùa ở Thái Lan.', 'We take a boat past a temple in Thailand.', 'th'],
+    ['India', 'Ấn Độ', '/ˈɪn.di.ə/', 'Chúng mình chụp ảnh đền Taj Mahal ở Ấn Độ.', 'We take a photo of the Taj Mahal in India.', 'in'],
+    ['The United States', 'Hoa Kỳ', '/ðə juːˌnaɪ.t̬ɪd ˈsteɪts/', 'Chúng mình vẫy tay về phía Tượng Nữ thần Tự do ở Hoa Kỳ.', 'We wave at the Statue of Liberty in the United States.', 'us'],
+    ['Canada', 'Canada', '/ˈkæn.ə.də/', 'Chúng mình nghe tiếng thác Niagara đổ ầm ầm ở Canada.', 'We hear the roar of Niagara Falls in Canada.', 'ca'],
+    ['The United Kingdom', 'Vương quốc Anh', '/ðə juːˌnaɪ.t̬ɪd ˈkɪŋ.dəm/', 'Chúng mình nghe chuông Big Ben ngân vang ở Vương quốc Anh.', 'We hear Big Ben ring in the United Kingdom.', 'gb'],
+    ['France', 'Pháp', '/fræns/', 'Chúng mình ngước nhìn tháp Eiffel ở Pháp.', 'We look up at the Eiffel Tower in France.', 'fr'],
+    ['Australia', 'Úc', '/ɑːˈstreɪl.jə/', 'Chúng mình nhìn thấy Nhà hát Opera Sydney ở Úc.', 'We see the Sydney Opera House in Australia.', 'au'],
+    ['Brazil', 'Brazil', '/brəˈzɪl/', 'Chúng mình đi cáp treo lên núi Sugarloaf ở Brazil.', 'We take a cable car up Sugarloaf Mountain in Brazil.', 'br'],
+  ];
   const countryRows = [
-    ['Vietnam', 'Việt Nam', '/ˌvjetˈnɑːm/', 'Chúng mình nhìn thấy đèn lồng bên bờ sông ở Việt Nam.', 'We see lanterns by the river in Vietnam.'],
-    ['Vietnamese', 'người Việt Nam', '/ˌvjet.nəˈmiːz/', 'Lan, bạn người Việt Nam của mình, đi xe đạp.', 'My Vietnamese friend Lan rides a bike.'],
-    ['Japan', 'Nhật Bản', '/dʒəˈpæn/', 'Chúng mình nhìn thấy núi Phú Sĩ ở Nhật Bản.', 'We spot Mount Fuji in Japan.'],
-    ['Japanese', 'người Nhật Bản', '/ˌdʒæp.əˈniːz/', 'Hana, bạn người Nhật của mình, thả một chiếc diều đỏ.', 'My Japanese friend Hana flies a red kite.'],
-    ['China', 'Trung Quốc', '/ˈtʃaɪ.nə/', 'Chúng mình đi bộ dọc Vạn Lý Trường Thành ở Trung Quốc.', 'We walk along the Great Wall in China.'],
-    ['Chinese', 'người Trung Quốc', '/ˌtʃaɪˈniːz/', 'Wei, bạn người Trung Quốc của mình, gấp một chiếc thuyền giấy.', 'My Chinese friend Wei folds a paper boat.'],
-    ['South Korea', 'Hàn Quốc', '/ˌsaʊθ kəˈriː.ə/', 'Chúng mình đi bộ ngang qua một cung điện ở Hàn Quốc.', 'We walk past a palace in South Korea.'],
-    ['South Korean', 'người Hàn Quốc', '/ˌsaʊθ kəˈriː.ən/', 'Minji, bạn người Hàn Quốc của mình, vẽ một bức tranh.', 'My South Korean friend Minji draws a picture.'],
-    ['Thailand', 'Thái Lan', '/ˈtaɪ.lænd/', 'Chúng mình đi thuyền ngang qua một ngôi chùa ở Thái Lan.', 'We take a boat past a temple in Thailand.'],
-    ['Thai', 'người Thái Lan', '/taɪ/', 'Mali, bạn người Thái Lan của mình, tưới cây.', 'My Thai friend Mali waters a plant.'],
-    ['India', 'Ấn Độ', '/ˈɪn.di.ə/', 'Chúng mình chụp ảnh đền Taj Mahal ở Ấn Độ.', 'We take a photo of the Taj Mahal in India.'],
-    ['Indian', 'người Ấn Độ', '/ˈɪn.di.ən/', 'Asha, bạn người Ấn Độ của mình, cầm một quả bóng.', 'My Indian friend Asha holds a soccer ball.'],
-    ['the United States', 'Hoa Kỳ', '/ðə juːˌnaɪ.t̬ɪd ˈsteɪts/', 'Chúng mình vẫy tay về phía Tượng Nữ thần Tự do ở Hoa Kỳ.', 'We wave at the Statue of Liberty in the United States.'],
-    ['American', 'người Mỹ', '/əˈmer.ɪ.kən/', 'Sam, bạn người Mỹ của mình, đọc truyện tranh.', 'My American friend Sam reads a comic.'],
-    ['Canada', 'Canada', '/ˈkæn.ə.də/', 'Chúng mình nghe tiếng thác Niagara đổ ầm ầm ở Canada.', 'We hear the roar of Niagara Falls in Canada.'],
-    ['Canadian', 'người Canada', '/kəˈneɪ.di.ən/', 'Noah, bạn người Canada của mình, chụp ảnh thác nước.', 'My Canadian friend Noah takes a photo of the falls.'],
-    ['the United Kingdom', 'Vương quốc Anh', '/ðə juːˌnaɪ.t̬ɪd ˈkɪŋ.dəm/', 'Chúng mình nghe chuông Big Ben ngân vang ở Vương quốc Anh.', 'We hear Big Ben ring in the United Kingdom.'],
-    ['British', 'người Vương quốc Anh', '/ˈbrɪt̬.ɪʃ/', 'Ben, bạn người Anh của mình, nhảy vào một vũng nước.', 'My British friend Ben jumps in a puddle.'],
-    ['France', 'Pháp', '/fræns/', 'Chúng mình ngước nhìn tháp Eiffel ở Pháp.', 'We look up at the Eiffel Tower in France.'],
-    ['French', 'người Pháp', '/frentʃ/', 'Emma, bạn người Pháp của mình, vẽ một bức tranh bằng màu.', 'My French friend Emma paints a picture.'],
-    ['Australia', 'Úc', '/ɑːˈstreɪl.jə/', 'Chúng mình nhìn thấy Nhà hát Opera Sydney ở Úc.', 'We see the Sydney Opera House in Australia.'],
-    ['Australian', 'người Úc', '/ɑːˈstreɪl.jən/', 'Lily, bạn người Úc của mình, ngắm một chiếc thuyền buồm.', 'My Australian friend Lily watches a sailboat.'],
-    ['Brazil', 'Brazil', '/brəˈzɪl/', 'Chúng mình đi cáp treo lên núi Sugarloaf ở Brazil.', 'We take a cable car up Sugarloaf Mountain in Brazil.'],
-    ['Brazilian', 'người Brazil', '/brəˈzɪl.jən/', 'Leo, bạn người Brazil của mình, chơi một chiếc trống nhỏ.', 'My Brazilian friend Leo plays a small drum.'],
+    ...originalCountryRows,
+    ['Germany', 'Đức', '/ˈdʒɝː.mə.ni/', 'Chúng mình nhìn thấy Cổng Brandenburg ở Đức.', 'We see the Brandenburg Gate in Germany.', 'de'],
+    ['Italy', 'Ý', '/ˈɪt̬.əl.i/', 'Chúng mình tham quan Đấu trường Colosseum ở Ý.', 'We visit the Colosseum in Italy.', 'it'],
+    ['Spain', 'Tây Ban Nha', '/speɪn/', 'Chúng mình nhìn thấy cung điện Alhambra ở Tây Ban Nha.', 'We see the Alhambra in Spain.', 'es'],
+    ['Singapore', 'Singapore', '/ˈsɪŋ.ə.pɔːr/', 'Chúng mình nhìn thấy tượng Sư tử biển ở Singapore.', 'We see the Merlion in Singapore.', 'sg'],
+    ['Mexico', 'Mexico', '/ˈmek.sɪ.koʊ/', 'Chúng mình nhìn thấy một kim tự tháp tại Chichén Itzá ở Mexico.', 'We see a pyramid at Chichén Itzá in Mexico.', 'mx'],
+    ['Egypt', 'Ai Cập', '/ˈiː.dʒɪpt/', 'Chúng mình nhìn thấy Đại kim tự tháp ở Ai Cập.', 'We see the Great Pyramid in Egypt.', 'eg'],
   ];
   const countrySlug = name => name.toLowerCase().replaceAll(' ', '-');
-  const countryArt = name => pencil(`countries/${countrySlug(name)}`, 'pencil-20261213');
+  const countryImages = './assets/images/countries';
+  const countryArt = name => `<img class="g2-country-photo" src="${countryImages}/${countrySlug(name)}.webp" width="640" height="480" alt="" loading="lazy" decoding="async">`;
 
   const catalog = {
-    countries: extraTopic('countries', 'Countries & Nationalities', '🌍',
-      'Du lịch qua tranh, nghe tên nước và gọi tên quốc tịch của những người bạn mới.',
-      'in + tên nước · My + từ chỉ quốc tịch + friend + tên + hoạt động.',
+    countries: extraTopic('countries', 'Countries', '🌍',
+      'Chạm thẻ để nghe tên nước. Nhìn quốc kỳ và ảnh địa danh để ghi nhớ.',
+      'in + tên nước',
       countryRows.map(([name, meaning, ipa, vietnamese, sentence]) =>
         [name, meaning, ipa, countryArt(name), vietnamese, sentence])),
     nouns: extraTopic('nouns', 'Basic Nouns', '🧺', 'Gọi tên đồ vật và cảnh vật quen thuộc.', 'I see a + danh từ số ít.', [
@@ -390,8 +387,14 @@
     topic.sentenceRoundLimit = 8;
     topic.sentenceExampleLimit = topic.questions.length;
   }
-  const countryAudio = 'shared/answer-audio/countries-adam-20261213';
-  catalog.countries.wordRecordings = Object.fromEntries(countryRows.flatMap(([name, , , , sentence]) => {
+  countryRows.forEach(([, , , , , flag], index) => {
+    catalog.countries.words[index].flag = `${countryImages}/flags/${flag}.png`;
+    // Keep the original IDs for the country sentences from the paired deck.
+    catalog.countries.questions[index].id = `countries-${index * 2 + 1}`;
+  });
+  catalog.countries.wordRecordings = Object.fromEntries(countryRows.flatMap(([name, , , , sentence], index) => {
+    const bank = index < originalCountryRows.length ? 'countries-adam-20261213' : 'countries-adam-20261216';
+    const countryAudio = `shared/answer-audio/${bank}`;
     const file = `${countrySlug(name)}.mp3`;
     return [
       [name.toLowerCase(), `${countryAudio}/${file}`],

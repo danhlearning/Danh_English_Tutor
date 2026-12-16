@@ -436,6 +436,114 @@
       "sha256": "b70b2231b54b30b0d49a1f0ba0b6abc2ca0e9e2fdf1e4b726e5a826beb7bfd33",
       "transcript": "My Brazilian friend Leo plays a small drum.",
       "verification": "FFmpeg giải mã thành công. Whisper xác nhận từ và nội dung câu."
+    },
+    {
+      "text": "Germany",
+      "file": "shared/answer-audio/countries-adam-20261216/germany.mp3",
+      "source": "ElevenLabs_2026-12-16T06_19_06_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "durationSeconds": 1.149,
+      "sha256": "2bfa6002b0616269bbabea89b2e7c185bc7ddb3f2f63d18fe599b0205e95c8ae",
+      "transcript": "Germany.",
+      "verification": "FFmpeg giải mã thành công. Whisper xác nhận từ hoặc câu; đối chiếu biến thể chính tả của địa danh."
+    },
+    {
+      "text": "Italy",
+      "file": "shared/answer-audio/countries-adam-20261216/italy.mp3",
+      "source": "ElevenLabs_2026-12-16T06_19_28_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "durationSeconds": 1.019,
+      "sha256": "9c75fec01f584d4a1be913b934f7ee61b8ac3946e7c062c8509228a4ac390104",
+      "transcript": "Italy",
+      "verification": "FFmpeg giải mã thành công. Whisper xác nhận từ hoặc câu; đối chiếu biến thể chính tả của địa danh."
+    },
+    {
+      "text": "Spain",
+      "file": "shared/answer-audio/countries-adam-20261216/spain.mp3",
+      "source": "ElevenLabs_2026-12-16T06_19_32_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "durationSeconds": 0.914,
+      "sha256": "4843a03bf974de242a0f0be3c63227ec9f362566e075209eb0d296c893563037",
+      "transcript": "Spain",
+      "verification": "FFmpeg giải mã thành công. Whisper xác nhận từ hoặc câu; đối chiếu biến thể chính tả của địa danh."
+    },
+    {
+      "text": "Singapore",
+      "file": "shared/answer-audio/countries-adam-20261216/singapore.mp3",
+      "source": "ElevenLabs_2026-12-16T06_19_38_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "durationSeconds": 1.28,
+      "sha256": "3aee182b0703e6b799438e48d82897bc2f6e74f5e851e4e7c661c83a5ec7ed7d",
+      "transcript": "Singapore",
+      "verification": "FFmpeg giải mã thành công. Whisper xác nhận từ hoặc câu; đối chiếu biến thể chính tả của địa danh."
+    },
+    {
+      "text": "Mexico",
+      "file": "shared/answer-audio/countries-adam-20261216/mexico.mp3",
+      "source": "ElevenLabs_2026-12-16T06_19_42_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "durationSeconds": 1.202,
+      "sha256": "73422ccb6ace950188464eda5bb8f013d2f62fe5570f84f0026ba76ef2b56338",
+      "transcript": "Mexico",
+      "verification": "FFmpeg giải mã thành công. Whisper xác nhận từ hoặc câu; đối chiếu biến thể chính tả của địa danh."
+    },
+    {
+      "text": "Egypt",
+      "file": "shared/answer-audio/countries-adam-20261216/egypt.mp3",
+      "source": "ElevenLabs_2026-12-16T06_19_46_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "durationSeconds": 0.967,
+      "sha256": "fbf1166a608b5429d00e0ffed2a1af95a0d10bb6607ef065b9165a2e47d8ca13",
+      "transcript": "Egypt.",
+      "verification": "FFmpeg giải mã thành công. Whisper xác nhận từ hoặc câu; đối chiếu biến thể chính tả của địa danh."
+    },
+    {
+      "text": "We see the Brandenburg Gate in Germany.",
+      "file": "shared/answer-audio/countries-adam-20261216/sentences/germany.mp3",
+      "source": "ElevenLabs_2026-12-16T06_19_59_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "durationSeconds": 3.004,
+      "sha256": "fad1d4dbdd5100546c2f13639a85c023c8d4ac4b7e8b1b0db2f9fbe21ba7462b",
+      "transcript": "We see the Brandenburg Gate in Germany.",
+      "verification": "FFmpeg giải mã thành công. Whisper xác nhận từ hoặc câu; đối chiếu biến thể chính tả của địa danh."
+    },
+    {
+      "text": "We visit the Colosseum in Italy.",
+      "file": "shared/answer-audio/countries-adam-20261216/sentences/italy.mp3",
+      "source": "ElevenLabs_2026-12-16T06_20_03_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "durationSeconds": 2.691,
+      "sha256": "e65599222c8611a5eaf3076dc531801eff3ea4cc35e96fe62570474451ee8715",
+      "transcript": "We visit the Coliseum in Italy.",
+      "verification": "FFmpeg giải mã thành công. Whisper xác nhận từ hoặc câu; đối chiếu biến thể chính tả của địa danh."
+    },
+    {
+      "text": "We see the Alhambra in Spain.",
+      "file": "shared/answer-audio/countries-adam-20261216/sentences/spain.mp3",
+      "source": "ElevenLabs_2026-12-16T06_20_08_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "durationSeconds": 2.508,
+      "sha256": "0dc381a072abe49f22fb0ae6986925f141606dbbecce7015969d0315fb8b1ddf",
+      "transcript": "We see the Alhambra in Spain.",
+      "verification": "FFmpeg giải mã thành công. Whisper xác nhận từ hoặc câu; đối chiếu biến thể chính tả của địa danh."
+    },
+    {
+      "text": "We see the Merlion in Singapore.",
+      "file": "shared/answer-audio/countries-adam-20261216/sentences/singapore.mp3",
+      "source": "ElevenLabs_2026-12-16T06_20_12_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "durationSeconds": 2.743,
+      "sha256": "20978a3ca08668de81fdc4742081fbbbab3af7bc48c304c211ed34bdcff97ba1",
+      "transcript": "We see the Merlion in Singapore.",
+      "verification": "FFmpeg giải mã thành công. Whisper xác nhận từ hoặc câu; đối chiếu biến thể chính tả của địa danh."
+    },
+    {
+      "text": "We see a pyramid at Chichén Itzá in Mexico.",
+      "file": "shared/answer-audio/countries-adam-20261216/sentences/mexico.mp3",
+      "source": "ElevenLabs_2026-12-16T06_20_17_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "durationSeconds": 3.474,
+      "sha256": "8be623b090852a4fb1c8c0c6a23e7228d9485565172dd7a543dacbe87233106c",
+      "transcript": "We see a pyramid at Chichen Itza in Mexico.",
+      "verification": "FFmpeg giải mã thành công. Whisper xác nhận từ hoặc câu; đối chiếu biến thể chính tả của địa danh."
+    },
+    {
+      "text": "We see the Great Pyramid in Egypt.",
+      "file": "shared/answer-audio/countries-adam-20261216/sentences/egypt.mp3",
+      "source": "ElevenLabs_2026-12-16T06_20_21_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "durationSeconds": 2.743,
+      "sha256": "c0d99b7815dbc46d7c05fddb45716627b3d432263a561fd8ff3860489493a7f8",
+      "transcript": "We see the Great Pyramid in Egypt.",
+      "verification": "FFmpeg giải mã thành công. Whisper xác nhận từ hoặc câu; đối chiếu biến thể chính tả của địa danh."
     }
   ]
 }
