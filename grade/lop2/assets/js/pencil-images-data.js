@@ -463,7 +463,7 @@ window.DanhGrade2PencilManifest = {
   },
   "nouns": {
     "basket": "nouns/basket-pencil-20261213.webp",
-    "bridge": "nouns/bridge-pencil-20261213.webp",
+    "bridge": "nouns/bridge-pencil-20261215.webp",
     "fence": "nouns/fence-pencil-20261213.webp",
     "key": "nouns/key-pencil-20261213.webp",
     "jar": "nouns/jar-pencil-20261213.webp",

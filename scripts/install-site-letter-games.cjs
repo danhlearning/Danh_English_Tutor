@@ -60,6 +60,8 @@ function transform(html,file){
   if(file==='grade/lop2/weather.html'&&asset.endsWith('/pencil-images-data.js'))version='weather-original-art-20261211';
   if(file==='grade/lop2/music.html'&&asset.endsWith('/extended-topics-data.js'))version='flute-audio-20261211';
   if(file==='grade/lop2/countries.html')version='grade2-countries-20261216-3';
+  if(file==='grade/lop2/nouns.html'&&/\/(?:pencil-images-data|extended-topics-data)\.js$/.test(asset))version='bridge-art-20261215';
+  if(file==='grade/lop2/nouns.html'&&asset.endsWith('/learner-profile.js'))version='grade2-vocabulary-20261213';
   return `${asset}?v=${version}${quote}`;
  });
 }

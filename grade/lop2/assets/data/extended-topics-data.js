@@ -247,7 +247,7 @@
         [name, meaning, ipa, countryArt(name), vietnamese, sentence])),
     nouns: extraTopic('nouns', 'Basic Nouns', '🧺', 'Gọi tên đồ vật và cảnh vật quen thuộc.', 'I see a + danh từ số ít.', [
       ["Basket", "cái giỏ", "/ˈbæs.kɪt/", pencil("nouns/basket", "pencil-20261213"), "Tôi thấy một cái giỏ.", "I see a basket."],
-      ["Bridge", "cây cầu", "/brɪdʒ/", pencil("nouns/bridge", "pencil-20261213"), "Tôi thấy một cây cầu.", "I see a bridge."],
+      ["Bridge", "cây cầu", "/brɪdʒ/", pencil("nouns/bridge", "pencil-20261215"), "Tôi thấy một cây cầu.", "I see a bridge."],
       ["Fence", "hàng rào", "/fens/", pencil("nouns/fence", "pencil-20261213"), "Tôi thấy một hàng rào.", "I see a fence."],
       ["Key", "chìa khóa", "/kiː/", pencil("nouns/key", "pencil-20261213"), "Tôi thấy một chiếc chìa khóa.", "I see a key."],
       ["Jar", "cái lọ", "/dʒɑːr/", pencil("nouns/jar", "pencil-20261213"), "Tôi thấy một cái lọ.", "I see a jar."],
