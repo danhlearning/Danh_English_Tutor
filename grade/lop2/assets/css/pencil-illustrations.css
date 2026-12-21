@@ -16,7 +16,7 @@ body[data-topic="countries"] #vocab-grid-container > .g2-vocab-card > :is(.g2-vo
   border-radius: 12px;
   overflow: hidden;
 }
-.g2-country-photo {
+.g2-country-art {
   display: block;
   width: 100%;
   height: 100%;

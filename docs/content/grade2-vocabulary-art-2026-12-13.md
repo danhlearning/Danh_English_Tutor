@@ -1,5 +1,7 @@
 # Hình từ vựng lớp 2 ngày 13/12/2026
 
+Bản Shapes ngày 21/12/2026 dùng chín tranh Canva tạo riêng từng hình và để lề trống quanh mỗi hình. Các trang học và game dùng tệp `-pencil-20261221.webp` thay cho các ô cắt lệch từ ảnh ghép dưới đây.
+
 Học sinh nghe mẫu, nhận diện nghĩa qua tranh và luyện nhớ từ bằng các game hiện có. Mẫu câu dùng `The … is …`, `I see a …` và `It is a …`. Chủ đề Hình dạng giữ mục tiêu phân biệt hình theo cạnh, góc và đường cong.
 
 Game tiếp tục dùng ngân hàng từ và mẫu câu của chủ đề. Khi sai, học sinh có thể tự sửa hoặc xem đáp án. Lượt kết thúc theo giới hạn của từng game. Kết quả đúng ngay, tự sửa và xem đáp án được ghi riêng theo luồng hiện có.

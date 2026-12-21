@@ -63,17 +63,17 @@ test('Câu đặc biệt dùng ngữ pháp phù hợp', () => {
   assert.equal(catalog.weather.questions.find(question => question.imageWordId === 'rainy').answer, 'It is rainy today.');
 });
 
-test('Mỗi nước có một thẻ, đúng quốc kỳ, ảnh địa danh và bản thu riêng', () => {
+test('Mỗi nước có một thẻ, đúng quốc kỳ, tranh địa danh và bản thu riêng', () => {
   const topic = catalog.countries;
   assert.equal(topic.words.map(word => word.name).join(', '),
     'Vietnam, Japan, China, South Korea, Thailand, India, The United States, Canada, The United Kingdom, France, Australia, Brazil, Germany, Italy, Spain, Singapore, Mexico, Egypt');
   const flagCodes = ['vn', 'jp', 'cn', 'kr', 'th', 'in', 'us', 'ca', 'gb', 'fr', 'au', 'br', 'de', 'it', 'es', 'sg', 'mx', 'eg'];
   topic.words.forEach((word, index) => {
     assert.equal(word.flag, `./assets/images/countries/flags/${flagCodes[index]}.png`);
-    const photo = word.visual.match(/src="([^"]+)"/)[1];
-    assert.equal(photo, `./assets/images/countries/${word.id}.webp`);
+    const art = word.visual.match(/src="([^"]+)"/)[1];
+    assert.ok(art.endsWith(`/${word.id}-pencil-${index < 12 ? '20261213' : '20261221'}.webp`), art);
     assert.ok(fs.existsSync(path.join(root, word.flag)), word.flag);
-    assert.ok(fs.existsSync(path.join(root, photo)), photo);
+    assert.ok(fs.existsSync(path.join(root, art)), art);
     assert.equal(topic.questions[index].id, `countries-${index * 2 + 1}`);
   });
   assert.equal(topic.sentenceRoundLimit, 8);

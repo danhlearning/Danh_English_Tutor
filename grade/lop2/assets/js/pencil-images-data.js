@@ -286,15 +286,15 @@ window.DanhGrade2PencilManifest = {
     "thick": "adjectives/thick-pencil-20261213.webp"
   },
   "shapes": {
-    "circle": "shapes/circle-pencil-20261213.webp",
-    "square": "shapes/square-pencil-20261213.webp",
-    "triangle": "shapes/triangle-pencil-20261213.webp",
-    "rectangle": "shapes/rectangle-pencil-20261213.webp",
-    "oval": "shapes/oval-pencil-20261213.webp",
-    "star": "shapes/star-pencil-20261213.webp",
-    "heart": "shapes/heart-pencil-20261213.webp",
-    "diamond": "shapes/diamond-pencil-20261213.webp",
-    "hexagon": "shapes/hexagon-pencil-20261213.webp"
+    "circle": "shapes/circle-pencil-20261221.webp",
+    "square": "shapes/square-pencil-20261221.webp",
+    "triangle": "shapes/triangle-pencil-20261221.webp",
+    "rectangle": "shapes/rectangle-pencil-20261221.webp",
+    "oval": "shapes/oval-pencil-20261221.webp",
+    "star": "shapes/star-pencil-20261221.webp",
+    "heart": "shapes/heart-pencil-20261221.webp",
+    "diamond": "shapes/diamond-pencil-20261221.webp",
+    "hexagon": "shapes/hexagon-pencil-20261221.webp"
   },
   "toys": {
     "ball": "toys/ball-pencil-20261114.webp",

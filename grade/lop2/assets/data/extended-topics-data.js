@@ -135,11 +135,11 @@
   };
   const adjectiveSentences = Object.entries(adjectiveNouns).map(([id, [noun, vietnamese]]) => [id, vietnamese, `The ${noun} is ${id}.`]);
   const shapes = [
-    ['Circle','hình tròn','/ˈsɜːkəl/',pencil("shapes/circle", "pencil-20261213")], ['Square','hình vuông','/skweə/',pencil("shapes/square", "pencil-20261213")],
-    ['Triangle','hình tam giác','/ˈtraɪæŋɡəl/',pencil("shapes/triangle", "pencil-20261213")], ['Rectangle','hình chữ nhật','/ˈrek.tæŋ.ɡəl/',pencil("shapes/rectangle", "pencil-20261213")],
-    ['Oval','hình bầu dục','/ˈəʊvəl/',pencil("shapes/oval", "pencil-20261213")], ['Star','hình ngôi sao','/stɑː/',pencil("shapes/star", "pencil-20261213")],
-    ['Heart','hình trái tim','/hɑːt/',pencil("shapes/heart", "pencil-20261213")], ['Diamond','hình thoi','/ˈdaɪəmənd/',pencil("shapes/diamond", "pencil-20261213")],
-    ["Hexagon", "hình lục giác", "/ˈhek.sə.ɡɑːn/", pencil("shapes/hexagon", "pencil-20261213")],
+    ['Circle','hình tròn','/ˈsɜːkəl/',pencil("shapes/circle", "pencil-20261221")], ['Square','hình vuông','/skweə/',pencil("shapes/square", "pencil-20261221")],
+    ['Triangle','hình tam giác','/ˈtraɪæŋɡəl/',pencil("shapes/triangle", "pencil-20261221")], ['Rectangle','hình chữ nhật','/ˈrek.tæŋ.ɡəl/',pencil("shapes/rectangle", "pencil-20261221")],
+    ['Oval','hình bầu dục','/ˈəʊvəl/',pencil("shapes/oval", "pencil-20261221")], ['Star','hình ngôi sao','/stɑː/',pencil("shapes/star", "pencil-20261221")],
+    ['Heart','hình trái tim','/hɑːt/',pencil("shapes/heart", "pencil-20261221")], ['Diamond','hình thoi','/ˈdaɪəmənd/',pencil("shapes/diamond", "pencil-20261221")],
+    ["Hexagon", "hình lục giác", "/ˈhek.sə.ɡɑːn/", pencil("shapes/hexagon", "pencil-20261221")],
   ];
   const toys = [
     ['Ball','quả bóng','/bɔːl/',toyVisual('ball')], ['Doll','búp bê','/dɒl/',toyVisual('doll')],
@@ -237,14 +237,20 @@
   ];
   const countrySlug = name => name.toLowerCase().replaceAll(' ', '-');
   const countryImages = './assets/images/countries';
-  const countryArt = name => `<img class="g2-country-photo" src="${countryImages}/${countrySlug(name)}.webp" width="640" height="480" alt="" loading="lazy" decoding="async">`;
+  function countryArt(name, index) {
+    const slug = countrySlug(name);
+    const src = index < originalCountryRows.length
+      ? `./assets/images/pencil/compact/countries/${slug}-pencil-20261213.webp`
+      : `${countryImages}/${slug}-pencil-20261221.webp`;
+    return `<img class="g2-country-art" src="${src}" width="480" height="480" alt="" loading="lazy" decoding="async" draggable="false">`;
+  }
 
   const catalog = {
     countries: extraTopic('countries', 'Countries', '🌍',
-      'Chạm thẻ để nghe tên nước. Nhìn quốc kỳ và ảnh địa danh để ghi nhớ.',
+      'Chạm thẻ để nghe tên nước. Nhìn quốc kỳ và tranh địa danh để ghi nhớ.',
       'in + tên nước',
-      countryRows.map(([name, meaning, ipa, vietnamese, sentence]) =>
-        [name, meaning, ipa, countryArt(name), vietnamese, sentence])),
+      countryRows.map(([name, meaning, ipa, vietnamese, sentence], index) =>
+        [name, meaning, ipa, countryArt(name, index), vietnamese, sentence])),
     nouns: extraTopic('nouns', 'Basic Nouns', '🧺', 'Gọi tên đồ vật và cảnh vật quen thuộc.', 'I see a + danh từ số ít.', [
       ["Basket", "cái giỏ", "/ˈbæs.kɪt/", pencil("nouns/basket", "pencil-20261213"), "Tôi thấy một cái giỏ.", "I see a basket."],
       ["Bridge", "cây cầu", "/brɪdʒ/", pencil("nouns/bridge", "pencil-20261215"), "Tôi thấy một cây cầu.", "I see a bridge."],
