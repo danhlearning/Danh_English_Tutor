@@ -11,7 +11,7 @@
    const key=JSON.stringify([name.toLowerCase(),meaning.toLowerCase()]);
    if(bank.has(key))continue;
    const id='w-'+hash(key)+'-'+hash('\u0001'+key);
-   bank.set(key,{id,name,meaning,ipa:raw.ipa||'',image:raw.image,visual:raw.visual||raw.svg||'<span aria-hidden="true" style="font-size:38px">✏️</span>',example:raw.example});
+   bank.set(key,{id,name,meaning,ipa:raw.ipa||'',image:raw.image,visual:raw.visual||raw.svg||(raw.image?undefined:'<span aria-hidden="true" style="font-size:38px">✏️</span>'),example:raw.example});
   }
   return [...bank.values()];
  }
