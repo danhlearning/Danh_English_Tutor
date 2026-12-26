@@ -1,0 +1,866 @@
+[
+  {
+    "unit": "unit1",
+    "id": 1,
+    "term": "knitting",
+    "image": "./assets/images/pencil/unit1/knitting-v1.webp",
+    "source": "exec-128698f1-2950-4eb0-a7bc-2e47ebbb1b72.png",
+    "prompt": "Square educational vocabulary card illustration of two knitting needles actively interlocking loops on a partly knitted scarf beside a ball of wool. Hand-drawn 2D colored-pencil illustration for a Vietnamese middle-school English course, visible pencil strokes and soft hatching on warm ivory paper. One clear vignette centered, all hands, props, shadows and subjects entirely contained, leave at least 15% plain ivory margin on all four sides, gently fade background into paper, no outer frame or bleed, no letters, numbers, labels or typography. Clear at thumbnail size.",
+    "sha256": "00f8622db069fec9520919ace0f382403d7204fa227f41b13b8c60b006fced98"
+  },
+  {
+    "unit": "unit1",
+    "id": 2,
+    "term": "origami",
+    "image": "./assets/images/pencil/unit1/origami-v1.webp",
+    "source": "exec-babd9e00-1de1-470f-8036-1ef0d411d04f.png",
+    "prompt": "Square educational vocabulary card illustration of a pair of hands folding a white paper crane from a square sheet, with one complete paper crane beside it. Hand-drawn 2D colored-pencil illustration for a Vietnamese middle-school English course, visible pencil strokes and soft hatching on warm ivory paper. One clear vignette centered, all hands, props, shadows and subjects entirely contained, leave at least 15% plain ivory margin on all four sides, gently fade background into paper, no outer frame or bleed, no letters, numbers, labels or typography. Clear at thumbnail size.",
+    "sha256": "85dafac4d1c994b922731b45aff6b568f6c537598590c3588b0373b6477d1f7c"
+  },
+  {
+    "unit": "unit1",
+    "id": 3,
+    "term": "leisure",
+    "image": "./assets/images/pencil/unit1/leisure-v1.webp",
+    "source": "exec-24160b78-4d3b-4297-ad9d-bc6fcc2c1f47.png",
+    "prompt": "Square educational vocabulary card illustration of relaxed teen reading a comic in an armchair beside a cup, sunny afternoon. Hand-drawn 2D colored-pencil illustration for a Vietnamese middle-school English course, visible pencil strokes and soft hatching on warm ivory paper. One clear vignette centered, all hands, props, shadows and subjects entirely contained, leave at least 15% plain ivory margin on all four sides, gently fade background into paper, no outer frame or bleed, no letters, numbers, labels or typography. Clear at thumbnail size.",
+    "sha256": "565f610641cfbba50589ed241a64f91ba0213f807992d2f7f75910e778aa873c"
+  },
+  {
+    "unit": "unit1",
+    "id": 4,
+    "term": "craft kit",
+    "image": "./assets/images/pencil/unit1/craft-kit-v1.webp",
+    "source": "exec-d65a0d79-1d31-4ba2-aa03-862102d46c6f.png",
+    "prompt": "Square educational vocabulary card illustration of open small craft supply box neatly containing child-safe scissors, glue, colored paper and craft sticks. Hand-drawn 2D colored-pencil illustration for a Vietnamese middle-school English course, visible pencil strokes and soft hatching on warm ivory paper. One clear vignette centered, all hands, props, shadows and subjects entirely contained, leave at least 15% plain ivory margin on all four sides, gently fade background into paper, no outer frame or bleed, no letters, numbers, labels or typography. Clear at thumbnail size.",
+    "sha256": "8bb1d87e60d1c99bc2c34116d570764f47e37d19b09ad6c6ec90637f39a436a2"
+  },
+  {
+    "unit": "unit1",
+    "id": 5,
+    "term": "cycling",
+    "image": "./assets/images/pencil/unit1/cycling-v1.webp",
+    "source": "exec-05cc16d1-ec20-441a-9707-aebd27fac482.png",
+    "prompt": "Square educational vocabulary card illustration of helmeted teen riding a bicycle, full rider and both entire wheels visible. Hand-drawn 2D colored-pencil illustration for a Vietnamese middle-school English course, visible pencil strokes and soft hatching on warm ivory paper. One clear vignette centered, all hands, props, shadows and subjects entirely contained, leave at least 15% plain ivory margin on all four sides, gently fade background into paper, no outer frame or bleed, no letters, numbers, labels or typography. Clear at thumbnail size.",
+    "sha256": "a61b0fcd6fca9461487559f1243232b1399f2120a743877abb57887561e4f444"
+  },
+  {
+    "unit": "unit1",
+    "id": 6,
+    "term": "gardening",
+    "image": "./assets/images/pencil/unit1/gardening-v1.webp",
+    "source": "exec-5492a0fa-178b-47d9-a43e-302c18cc12d2.png",
+    "prompt": "Square educational vocabulary card illustration of teen kneeling to plant a seedling, full figure, small watering can and gardening trowel. Hand-drawn 2D colored-pencil illustration for a Vietnamese middle-school English course, visible pencil strokes and soft hatching on warm ivory paper. One clear vignette centered, all hands, props, shadows and subjects entirely contained, leave at least 15% plain ivory margin on all four sides, gently fade background into paper, no outer frame or bleed, no letters, numbers, labels or typography. Clear at thumbnail size.",
+    "sha256": "c0abb70561335e3d6682dd35b296156b296d7a66ad0b006c2f4822c5cef8ba96"
+  },
+  {
+    "unit": "unit1",
+    "id": 7,
+    "term": "board game",
+    "image": "./assets/images/pencil/unit1/board-game-v1.webp",
+    "source": "exec-bc93215e-dea0-47eb-bbcd-c7ef554e14b6.png",
+    "prompt": "Square educational vocabulary card illustration of two teens moving pieces on a board game with dice at a small table, complete composition. Hand-drawn 2D colored-pencil illustration for a Vietnamese middle-school English course, visible pencil strokes and soft hatching on warm ivory paper. One clear vignette centered, all hands, props, shadows and subjects entirely contained, leave at least 15% plain ivory margin on all four sides, gently fade background into paper, no outer frame or bleed, no letters, numbers, labels or typography. Clear at thumbnail size.",
+    "sha256": "7eb4c91eaa60213e42d0f9251c1e1e2fd51689d683fd1ec218f606ecd4c5b9c6"
+  },
+  {
+    "unit": "unit1",
+    "id": 8,
+    "term": "be keen on",
+    "image": "./assets/images/pencil/unit1/be-keen-on-v1.webp",
+    "source": "exec-c766dd8a-ace5-4682-95fa-9a983f036e56.png",
+    "prompt": "Square educational vocabulary card illustration of enthusiastic teen choosing art supplies and eagerly beginning to draw, visibly delighted. Hand-drawn 2D colored-pencil illustration for a Vietnamese middle-school English course, visible pencil strokes and soft hatching on warm ivory paper. One clear vignette centered, all hands, props, shadows and subjects entirely contained, leave at least 15% plain ivory margin on all four sides, gently fade background into paper, no outer frame or bleed, no letters, numbers, labels or typography. Clear at thumbnail size.",
+    "sha256": "ff1e030687687be9e07d085c7e5fff6f90dc1be8f2180cf554c6a6d023a9ead7"
+  },
+  {
+    "unit": "unit2",
+    "id": 1,
+    "term": "paddy field",
+    "image": "./assets/images/pencil/unit2/paddy-field-v1.webp",
+    "source": "exec-67290f06-c490-4801-92ff-13fb82544d15.png",
+    "prompt": "Square educational vocabulary card for a Vietnamese middle-school English course. Draw a small vignette of flooded Vietnamese rice paddies with neat rows of young green rice reflected in water. Hand-drawn 2D colored-pencil with visible paper grain, fine graphite-like contours and soft color hatching on warm ivory paper. One clear centered vignette, keep every figure, limb, object and shadow completely inside the image with a 15% blank paper margin on all four sides. Gently fade peripheral scenery into the paper. No outer frame, text, numerals, logos or typography. Thumbnail-readable.",
+    "sha256": "51acbe7076715034968316d269d939d2610d548c8f314164bedc44988592c63a"
+  },
+  {
+    "unit": "unit2",
+    "id": 2,
+    "term": "herd",
+    "image": "./assets/images/pencil/unit2/herd-v1.webp",
+    "source": "exec-00b4a42d-9cb3-4f64-8e9a-586088b0a4da.png",
+    "prompt": "Square educational vocabulary card for a Vietnamese middle-school English course. Draw a rural Vietnamese farmer gently guiding a group of cattle together along a path. Hand-drawn 2D colored-pencil with visible paper grain, fine graphite-like contours and soft color hatching on warm ivory paper. One clear centered vignette, keep every figure, limb, object and shadow completely inside the image with a 15% blank paper margin on all four sides. Gently fade peripheral scenery into the paper. No outer frame, text, numerals, logos or typography. Thumbnail-readable.",
+    "sha256": "c1bc4c53e99f608939e6be3bf85987698c7db0b4cb88c0d2e9a683a7cea0a466"
+  },
+  {
+    "unit": "unit2",
+    "id": 3,
+    "term": "harvest",
+    "image": "./assets/images/pencil/unit2/harvest-v1.webp",
+    "source": "exec-7fd4c191-9bb5-44aa-b9d0-c595117b7bc8.png",
+    "prompt": "Square educational vocabulary card for a Vietnamese middle-school English course. Draw a farmer collecting ripe golden rice stalks into a basket at harvest time. Hand-drawn 2D colored-pencil with visible paper grain, fine graphite-like contours and soft color hatching on warm ivory paper. One clear centered vignette, keep every figure, limb, object and shadow completely inside the image with a 15% blank paper margin on all four sides. Gently fade peripheral scenery into the paper. No outer frame, text, numerals, logos or typography. Thumbnail-readable.",
+    "sha256": "23e4ca1072ad2d523da514e3a4c7f0875196e9d441bdd4357b89e3283266dee4"
+  },
+  {
+    "unit": "unit2",
+    "id": 4,
+    "term": "orchard",
+    "image": "./assets/images/pencil/unit2/orchard-v1.webp",
+    "source": "exec-34dfd7ff-e862-415b-97f4-39a069731c19.png",
+    "prompt": "Square educational vocabulary card for a Vietnamese middle-school English course. Draw several neatly spaced fruit trees with ripe red fruit, a small basket under the foremost tree. Hand-drawn 2D colored-pencil with visible paper grain, fine graphite-like contours and soft color hatching on warm ivory paper. One clear centered vignette, keep every figure, limb, object and shadow completely inside the image with a 15% blank paper margin on all four sides. Gently fade peripheral scenery into the paper. No outer frame, text, numerals, logos or typography. Thumbnail-readable.",
+    "sha256": "36b7d78fd396f464f197a9f43f077b40464c7586e7d6bc44174f4b86a90e1d8c"
+  },
+  {
+    "unit": "unit2",
+    "id": 5,
+    "term": "village",
+    "image": "./assets/images/pencil/unit2/village-v1.webp",
+    "source": "exec-467de449-4c95-4392-8f09-1a3b5738890a.png",
+    "prompt": "Square educational vocabulary card for a Vietnamese middle-school English course. Draw a cluster of little rural Vietnamese homes around a quiet lane, trees and distant hills. Hand-drawn 2D colored-pencil with visible paper grain, fine graphite-like contours and soft color hatching on warm ivory paper. One clear centered vignette, keep every figure, limb, object and shadow completely inside the image with a 15% blank paper margin on all four sides. Gently fade peripheral scenery into the paper. No outer frame, text, numerals, logos or typography. Thumbnail-readable.",
+    "sha256": "01d1d53ec15b794500d5fd0ce855ab5340c728d7ccb7b33fc63ad52ec274c34f"
+  },
+  {
+    "unit": "unit2",
+    "id": 6,
+    "term": "farmer",
+    "image": "./assets/images/pencil/unit2/farmer-v1.webp",
+    "source": "exec-d6188cbf-98e6-44c0-8aae-64093975e7d4.png",
+    "prompt": "Square educational vocabulary card for a Vietnamese middle-school English course. Draw one smiling Vietnamese farmer in a conical hat carrying a basket of vegetables. Hand-drawn 2D colored-pencil with visible paper grain, fine graphite-like contours and soft color hatching on warm ivory paper. One clear centered vignette, keep every figure, limb, object and shadow completely inside the image with a 15% blank paper margin on all four sides. Gently fade peripheral scenery into the paper. No outer frame, text, numerals, logos or typography. Thumbnail-readable.",
+    "sha256": "9678441588e362c617f151c4f2a112692efe5515c403760edffbd0db55c900ff"
+  },
+  {
+    "unit": "unit2",
+    "id": 7,
+    "term": "peaceful",
+    "image": "./assets/images/pencil/unit2/peaceful-v1.webp",
+    "source": "grade/lop6/assets/images/pencil/unit4/peaceful-v1.webp",
+    "prompt": null,
+    "sha256": "7dfd6b3dcb0b75038996ed275c2c52e8352340b3f9796d5f37f298654671e04c"
+  },
+  {
+    "unit": "unit2",
+    "id": 8,
+    "term": "buffalo",
+    "image": "./assets/images/pencil/unit2/buffalo-v1.webp",
+    "source": "exec-eff78309-e745-4e88-94e4-e84e875fbd93.png",
+    "prompt": "Square educational vocabulary card for a Vietnamese middle-school English course. Draw a full-body Vietnamese water buffalo with crescent horns. Hand-drawn 2D colored-pencil with visible paper grain, fine graphite-like contours and soft color hatching on warm ivory paper. One clear centered vignette, keep every figure, limb, object and shadow completely inside the image with a 15% blank paper margin on all four sides. Gently fade peripheral scenery into the paper. No outer frame, text, numerals, logos or typography. Thumbnail-readable.",
+    "sha256": "672ff571b43d5de0e495bf96588483bfa69e486cb07946d8ef67c1f683bf3036"
+  },
+  {
+    "unit": "unit3",
+    "id": 1,
+    "term": "teenager",
+    "image": "./assets/images/pencil/unit3/teenager-v1.webp",
+    "source": "exec-a2d4f4df-c636-498f-8923-46f0becbc8f2.png",
+    "prompt": "Square educational vocabulary card for a Vietnamese middle-school English course. Draw a friendly 14-year-old Vietnamese student, full body, carrying a backpack. Hand-drawn 2D colored-pencil with visible paper grain, fine graphite-like contours and soft color hatching on warm ivory paper. One clear centered vignette, keep every figure, limb, object and shadow completely inside the image with a 15% blank paper margin on all four sides. Gently fade peripheral scenery into the paper. No outer frame, text, numerals, logos or typography. Thumbnail-readable.",
+    "sha256": "2f1060bef9e12539fe4df5b85a4ac5b0f886552dae85702a9712d4c0ba6c4675"
+  },
+  {
+    "unit": "unit3",
+    "id": 2,
+    "term": "peer pressure",
+    "image": "./assets/images/pencil/unit3/peer-pressure-v1.webp",
+    "source": "exec-1a9e591b-8435-45e7-9952-d5eefe14ed84.png",
+    "prompt": "Square educational vocabulary card for a Vietnamese middle-school English course. Draw a hesitant teenager as two classmates insistently gesture for them to join a distracting phone game. Hand-drawn 2D colored-pencil with visible paper grain, fine graphite-like contours and soft color hatching on warm ivory paper. One clear centered vignette, keep every figure, limb, object and shadow completely inside the image with a 15% blank paper margin on all four sides. Gently fade peripheral scenery into the paper. No outer frame, text, numerals, logos or typography. Thumbnail-readable.",
+    "sha256": "7934fcc4a5d606cf4647fd0e0466777b004ecb0c32af461f1b5766e98d1463e7"
+  },
+  {
+    "unit": "unit3",
+    "id": 3,
+    "term": "school club",
+    "image": "./assets/images/pencil/unit3/school-club-v1.webp",
+    "source": "exec-43561d29-6779-4140-9587-a317962993c0.png",
+    "prompt": "Square educational vocabulary card for a Vietnamese middle-school English course. Draw a small group of Vietnamese students collaborating on a handmade model after school. Hand-drawn 2D colored-pencil with visible paper grain, fine graphite-like contours and soft color hatching on warm ivory paper. One clear centered vignette, keep every figure, limb, object and shadow completely inside the image with a 15% blank paper margin on all four sides. Gently fade peripheral scenery into the paper. No outer frame, text, numerals, logos or typography. Thumbnail-readable.",
+    "sha256": "390917c320b5be616d3458e2cfdd5a80a9a20835b9344cb1e53b2e3adb04f62e"
+  },
+  {
+    "unit": "unit3",
+    "id": 4,
+    "term": "concentrate",
+    "image": "./assets/images/pencil/unit3/concentrate-v1.webp",
+    "source": "exec-5369bd48-9106-4909-82f0-fd00b9f864c2.png",
+    "prompt": "Square educational vocabulary card for a Vietnamese middle-school English course. Draw one student focusing intently on an exercise book and ignoring a nearby ringing phone. Hand-drawn 2D colored-pencil with visible paper grain, fine graphite-like contours and soft color hatching on warm ivory paper. One clear centered vignette, keep every figure, limb, object and shadow completely inside the image with a 15% blank paper margin on all four sides. Gently fade peripheral scenery into the paper. No outer frame, text, numerals, logos or typography. Thumbnail-readable.",
+    "sha256": "d24682256fbbc3aed2b654da26f93a4fe1af67fff883a93ce9817439a8c6ebd4"
+  },
+  {
+    "unit": "unit3",
+    "id": 5,
+    "term": "bullying",
+    "image": "./assets/images/pencil/unit3/bullying-v1.webp",
+    "source": "exec-37dbac6a-fb87-49dd-bcba-d128ae65707f.png",
+    "prompt": "Square educational vocabulary card for a Vietnamese middle-school English course. Draw two schoolmates mockingly pointing at an upset teen while another teen stands supportively nearby, no physical contact. Hand-drawn 2D colored-pencil with visible paper grain, fine graphite-like contours and soft color hatching on warm ivory paper. One clear centered vignette, keep every figure, limb, object and shadow completely inside the image with a 15% blank paper margin on all four sides. Gently fade peripheral scenery into the paper. No outer frame, text, numerals, logos or typography. Thumbnail-readable.",
+    "sha256": "439c6ba66089fca551cd27165b8d5458b89ea38a6b2c1c905123eeebad189265"
+  },
+  {
+    "unit": "unit3",
+    "id": 6,
+    "term": "forum",
+    "image": "./assets/images/pencil/unit3/forum-v1.webp",
+    "source": "exec-e0f0a291-30b3-46a5-a273-e05804188c11.png",
+    "prompt": "Square educational vocabulary card for a Vietnamese middle-school English course. Draw a computer displaying several stacked discussion posts with avatar circles and simple symbol-only reply bubbles, no fake text. Hand-drawn 2D colored-pencil with visible paper grain, fine graphite-like contours and soft color hatching on warm ivory paper. One clear centered vignette, keep every figure, limb, object and shadow completely inside the image with a 15% blank paper margin on all four sides. Gently fade peripheral scenery into the paper. No outer frame, text, numerals, logos or typography. Thumbnail-readable.",
+    "sha256": "8c69e91e524164470f84512e258432c91ff08a44fa1401b4778d8328b5aef628"
+  },
+  {
+    "unit": "unit3",
+    "id": 7,
+    "term": "stress",
+    "image": "./assets/images/pencil/unit3/stress-v1.webp",
+    "source": "exec-472efa67-818b-4730-a75d-9d6d912906ec.png",
+    "prompt": "Square educational vocabulary card for a Vietnamese middle-school English course. Draw a worried student with hands at temples in front of a stack of homework and a small clock. Hand-drawn 2D colored-pencil with visible paper grain, fine graphite-like contours and soft color hatching on warm ivory paper. One clear centered vignette, keep every figure, limb, object and shadow completely inside the image with a 15% blank paper margin on all four sides. Gently fade peripheral scenery into the paper. No outer frame, text, numerals, logos or typography. Thumbnail-readable.",
+    "sha256": "99da3b51e28d3bda4f68ae601b27bc1bf8961e16a7e469010001336752b01046"
+  },
+  {
+    "unit": "unit3",
+    "id": 8,
+    "term": "notification",
+    "image": "./assets/images/pencil/unit3/notification-v1.webp",
+    "source": "exec-8f76f35a-23eb-4477-b877-0db0738e8772.png",
+    "prompt": "Square educational vocabulary card for a Vietnamese middle-school English course. Draw a smartphone with a simple bright bell notification and a small alert dot, no letters. Hand-drawn 2D colored-pencil with visible paper grain, fine graphite-like contours and soft color hatching on warm ivory paper. One clear centered vignette, keep every figure, limb, object and shadow completely inside the image with a 15% blank paper margin on all four sides. Gently fade peripheral scenery into the paper. No outer frame, text, numerals, logos or typography. Thumbnail-readable.",
+    "sha256": "d2ab0412fb8cff86907438afb0cb0f7c87780cb292d2f2038e0656d65a5b2908"
+  },
+  {
+    "unit": "unit4",
+    "id": 1,
+    "term": "stilt house",
+    "image": "./assets/images/pencil/unit4/stilt-house-v1.webp",
+    "source": "exec-f07a67c9-6b83-42e0-ba19-40251aff0aa7.png",
+    "prompt": "Square school vocabulary illustration: a complete traditional Vietnamese stilt house with raised wooden platform and steps. Warm ivory paper, visible hand-drawn colored-pencil texture and soft hatching, clear centered vignette. Keep everything including silhouettes and props inside a blank margin of at least 15% on all four sides. Gently fade backgrounds into the paper. No lettering, logos, numbers, borders, or cropping. Readable at thumbnail size.",
+    "sha256": "11667fb4a9f4885e4ace7957b4efcfdba0f4b72fb98909bf9092406ead690e1f"
+  },
+  {
+    "unit": "unit4",
+    "id": 2,
+    "term": "communal house",
+    "image": "./assets/images/pencil/unit4/communal-house-v1.webp",
+    "source": "exec-dcdfe005-16fe-46f1-94aa-f145f860b7ce.png",
+    "prompt": "Square school vocabulary illustration: a tiled Vietnamese village communal hall with people gathering at the entrance. Warm ivory paper, visible hand-drawn colored-pencil texture and soft hatching, clear centered vignette. Keep everything including silhouettes and props inside a blank margin of at least 15% on all four sides. Gently fade backgrounds into the paper. No lettering, logos, numbers, borders, or cropping. Readable at thumbnail size.",
+    "sha256": "86559a6afaf256e685c8696c335fae04f2f2980bace3f29a01626704bfe856f8"
+  },
+  {
+    "unit": "unit4",
+    "id": 3,
+    "term": "ethnic group",
+    "image": "./assets/images/pencil/unit4/ethnic-group-v1.webp",
+    "source": "exec-bc279119-08df-4fc4-8e9a-0798cdbfa260.png",
+    "prompt": "Square school vocabulary illustration: a small gathering of Vietnamese adults and teens in traditional embroidered clothing at a cultural celebration. Warm ivory paper, visible hand-drawn colored-pencil texture and soft hatching, clear centered vignette. Keep everything including silhouettes and props inside a blank margin of at least 15% on all four sides. Gently fade backgrounds into the paper. No lettering, logos, numbers, borders, or cropping. Readable at thumbnail size.",
+    "sha256": "f865e4145659412b141553ecd529830127c7f3005da0810b4383db53ec1484c0"
+  },
+  {
+    "unit": "unit4",
+    "id": 4,
+    "term": "costume",
+    "image": "./assets/images/pencil/unit4/costume-v1.webp",
+    "source": "exec-f5068a60-ada0-48f4-ad9e-88a69ed8d578.png",
+    "prompt": "Square school vocabulary illustration: a complete embroidered Vietnamese festival outfit on a dress stand. Warm ivory paper, visible hand-drawn colored-pencil texture and soft hatching, clear centered vignette. Keep everything including silhouettes and props inside a blank margin of at least 15% on all four sides. Gently fade backgrounds into the paper. No lettering, logos, numbers, borders, or cropping. Readable at thumbnail size.",
+    "sha256": "7e3e7787cc9c7f272dacce68feacb99006b4ef5c5a78e77a5da30d59b6094ff6"
+  },
+  {
+    "unit": "unit4",
+    "id": 5,
+    "term": "weave",
+    "image": "./assets/images/pencil/unit4/weave-v1.webp",
+    "source": "exec-5ab390b3-8088-4e16-b7f1-2198f97ee3b8.png",
+    "prompt": "Square school vocabulary illustration: hands drawing colored thread through a wooden handloom with visible warp and weft. Warm ivory paper, visible hand-drawn colored-pencil texture and soft hatching, clear centered vignette. Keep everything including silhouettes and props inside a blank margin of at least 15% on all four sides. Gently fade backgrounds into the paper. No lettering, logos, numbers, borders, or cropping. Readable at thumbnail size.",
+    "sha256": "76093ee46b2c2fb4cd84cebf9ac36026147c5685b9ba6e52af84a1a00f242a0d"
+  },
+  {
+    "unit": "unit4",
+    "id": 6,
+    "term": "terraced field",
+    "image": "./assets/images/pencil/unit4/terraced-field-v1.webp",
+    "source": "exec-014e6fc9-cebc-4baf-8a4c-25a748128954.png",
+    "prompt": "Square school vocabulary illustration: a small hillside of curved stair-step green rice terraces. Warm ivory paper, visible hand-drawn colored-pencil texture and soft hatching, clear centered vignette. Keep everything including silhouettes and props inside a blank margin of at least 15% on all four sides. Gently fade backgrounds into the paper. No lettering, logos, numbers, borders, or cropping. Readable at thumbnail size.",
+    "sha256": "dd38d5f5c48a4bac3f3080b786abdcd54cbfea536c9c62be5f59138d61c69b4b"
+  },
+  {
+    "unit": "unit4",
+    "id": 7,
+    "term": "gong",
+    "image": "./assets/images/pencil/unit4/gong-v1.webp",
+    "source": "exec-bd112bbf-439d-41ce-8853-9fd241b5e997.png",
+    "prompt": "Square school vocabulary illustration: a bronze gong suspended on a wooden stand with a padded mallet. Warm ivory paper, visible hand-drawn colored-pencil texture and soft hatching, clear centered vignette. Keep everything including silhouettes and props inside a blank margin of at least 15% on all four sides. Gently fade backgrounds into the paper. No lettering, logos, numbers, borders, or cropping. Readable at thumbnail size.",
+    "sha256": "2aca0ae23172d2f1b4e266a89d00008ff40088054ab6ebaac85b8383652122c5"
+  },
+  {
+    "unit": "unit4",
+    "id": 8,
+    "term": "mountain",
+    "image": "./assets/images/pencil/unit4/mountain-v1.webp",
+    "source": "grade/lop6/assets/images/pencil/unit5/mountain-v1.webp",
+    "prompt": null,
+    "sha256": "b3d5c40e3e1b698885fe823cf496584fb59191913d38d91d103d289a9b68faba"
+  },
+  {
+    "unit": "unit5",
+    "id": 1,
+    "term": "custom",
+    "image": "./assets/images/pencil/unit5/custom-v1.webp",
+    "source": "exec-ce8a50cb-ace9-406c-b392-d3ea8a6d959f.png",
+    "prompt": "Square school vocabulary illustration: a young Vietnamese visitor politely removing shoes at a home entrance. Warm ivory paper, visible hand-drawn colored-pencil texture and soft hatching, clear centered vignette. Keep everything including silhouettes and props inside a blank margin of at least 15% on all four sides. Gently fade backgrounds into the paper. No lettering, logos, numbers, borders, or cropping. Readable at thumbnail size.",
+    "sha256": "86bb0fcf311280924e806764d8438c2f5bca2381582e73a48e091b9289d314af"
+  },
+  {
+    "unit": "unit5",
+    "id": 2,
+    "term": "tradition",
+    "image": "./assets/images/pencil/unit5/tradition-v1.webp",
+    "source": "exec-dc237468-34b0-4277-991a-5cd8c9fafc77.png",
+    "prompt": "Square school vocabulary illustration: a Vietnamese grandparent teaching a teen to wrap bánh chưng in leaves. Warm ivory paper, visible hand-drawn colored-pencil texture and soft hatching, clear centered vignette. Keep everything including silhouettes and props inside a blank margin of at least 15% on all four sides. Gently fade backgrounds into the paper. No lettering, logos, numbers, borders, or cropping. Readable at thumbnail size.",
+    "sha256": "9931dfc505c43427589be2d0fa47ebb52ce1b40e03e25d039b214cc16c8115df"
+  },
+  {
+    "unit": "unit5",
+    "id": 3,
+    "term": "ancestor",
+    "image": "./assets/images/pencil/unit5/ancestor-v1.webp",
+    "source": "exec-15a9d5bd-a012-4d2b-bc30-e990377fa6a5.png",
+    "prompt": "Square school vocabulary illustration: a respectfully displayed framed portrait of an ancestor in a Vietnamese home. Warm ivory paper, visible hand-drawn colored-pencil texture and soft hatching, clear centered vignette. Keep everything including silhouettes and props inside a blank margin of at least 15% on all four sides. Gently fade backgrounds into the paper. No lettering, logos, numbers, borders, or cropping. Readable at thumbnail size.",
+    "sha256": "6d0eb1069bb6cbb7837a2d45c1de6a88e10344805953fcaadb70734951d55496"
+  },
+  {
+    "unit": "unit5",
+    "id": 4,
+    "term": "reunion",
+    "image": "./assets/images/pencil/unit5/reunion-v1.webp",
+    "source": "exec-1df9fdfc-3ff2-47e5-a992-a10b94d6f7fe.png",
+    "prompt": "Square school vocabulary illustration: an arriving family member welcomed with hugs by the rest of their family. Warm ivory paper, visible hand-drawn colored-pencil texture and soft hatching, clear centered vignette. Keep everything including silhouettes and props inside a blank margin of at least 15% on all four sides. Gently fade backgrounds into the paper. No lettering, logos, numbers, borders, or cropping. Readable at thumbnail size.",
+    "sha256": "b7cadf098b43a2f012739a09c9ed05e7d441dea135e850939dad289ecdcdd898"
+  },
+  {
+    "unit": "unit5",
+    "id": 5,
+    "term": "lantern",
+    "image": "./assets/images/pencil/unit5/lantern-v1.webp",
+    "source": "exec-55c82f52-79bb-473f-9271-07e2b416c117.png",
+    "prompt": "Square school vocabulary illustration: a complete colorful Hội An silk lantern and hanging loop. Warm ivory paper, visible hand-drawn colored-pencil texture and soft hatching, clear centered vignette. Keep everything including silhouettes and props inside a blank margin of at least 15% on all four sides. Gently fade backgrounds into the paper. No lettering, logos, numbers, borders, or cropping. Readable at thumbnail size.",
+    "sha256": "d2b522d356d28fcbea769af711c2d5ce2b8809adb9a60d33d257f007a204a024"
+  },
+  {
+    "unit": "unit5",
+    "id": 6,
+    "term": "offering",
+    "image": "./assets/images/pencil/unit5/offering-v1.webp",
+    "source": "exec-5eca2d72-1500-49f2-8104-1cf0178d96e5.png",
+    "prompt": "Square school vocabulary illustration: a Vietnamese ancestral offering tray with fruit, flowers and a small ceramic cup. Warm ivory paper, visible hand-drawn colored-pencil texture and soft hatching, clear centered vignette. Keep everything including silhouettes and props inside a blank margin of at least 15% on all four sides. Gently fade backgrounds into the paper. No lettering, logos, numbers, borders, or cropping. Readable at thumbnail size.",
+    "sha256": "cdc2e7f30e048e319715b746b21a85bf60486e96db5d6c9bab79061d3578f50b"
+  },
+  {
+    "unit": "unit5",
+    "id": 7,
+    "term": "respect",
+    "image": "./assets/images/pencil/unit5/respect-v1.webp",
+    "source": "exec-cb917d45-4c0b-4ae3-8d8d-e4d861386804.png",
+    "prompt": "Square school vocabulary illustration: a young Vietnamese teen politely greeting an elderly relative with a slight bow. Warm ivory paper, visible hand-drawn colored-pencil texture and soft hatching, clear centered vignette. Keep everything including silhouettes and props inside a blank margin of at least 15% on all four sides. Gently fade backgrounds into the paper. No lettering, logos, numbers, borders, or cropping. Readable at thumbnail size.",
+    "sha256": "d6082fe5a5a86d3a61ad6bdfd70c247bd38585690b420e6fe03a293b2a9d9415"
+  },
+  {
+    "unit": "unit5",
+    "id": 8,
+    "term": "family meal",
+    "image": "./assets/images/pencil/unit5/family-meal-v1.webp",
+    "source": "exec-88fe082f-f824-409b-9800-1da1c5da4c13.png",
+    "prompt": "Square school vocabulary illustration: three generations of a Vietnamese family eating together around a small table. Warm ivory paper, visible hand-drawn colored-pencil texture and soft hatching, clear centered vignette. Keep everything including silhouettes and props inside a blank margin of at least 15% on all four sides. Gently fade backgrounds into the paper. No lettering, logos, numbers, borders, or cropping. Readable at thumbnail size.",
+    "sha256": "69e032687d8a8b2a786ab808a91974fc414daa0adfecdc3d8f5d29b7491a0024"
+  },
+  {
+    "unit": "unit6",
+    "id": 1,
+    "term": "lifestyle",
+    "image": "./assets/images/pencil/unit6/lifestyle-v1.webp",
+    "source": "exec-9f3d38d8-f6cb-4e6e-a2e2-2c366e11879a.png",
+    "prompt": "Square school vocabulary illustration: a teen walking with a water bottle, beside a small vignette of balanced food and sleeping routine. Warm ivory paper, visible hand-drawn colored-pencil texture and soft hatching, clear centered vignette. Keep everything including silhouettes and props inside a blank margin of at least 15% on all four sides. Gently fade backgrounds into the paper. No lettering, logos, numbers, borders, or cropping. Readable at thumbnail size.",
+    "sha256": "f87dbde157bc327a0fb127408e2da9b0ced15d9bc2945a1b0d310577b2672bf2"
+  },
+  {
+    "unit": "unit6",
+    "id": 2,
+    "term": "habit",
+    "image": "./assets/images/pencil/unit6/habit-v1.webp",
+    "source": "exec-6f8f7d97-f8ef-4907-a0af-d3504a3ec4e9.png",
+    "prompt": "Square school vocabulary illustration: a teen brushing teeth beside a sink with a small repeated sequence of sun icons. Warm ivory paper, visible hand-drawn colored-pencil texture and soft hatching, clear centered vignette. Keep everything including silhouettes and props inside a blank margin of at least 15% on all four sides. Gently fade backgrounds into the paper. No lettering, logos, numbers, borders, or cropping. Readable at thumbnail size.",
+    "sha256": "a3fceb228c53725e13e1c324913c5e27d6d5595802d6c4c9bb6ecc3e7e13c24c"
+  },
+  {
+    "unit": "unit6",
+    "id": 3,
+    "term": "greet",
+    "image": "./assets/images/pencil/unit6/greet-v1.webp",
+    "source": "exec-f8ee5704-65d5-4689-b4ae-d931756979b9.png",
+    "prompt": "Square school vocabulary illustration: two teenagers smiling and waving to each other upon meeting. Warm ivory paper, visible hand-drawn colored-pencil texture and soft hatching, clear centered vignette. Keep everything including silhouettes and props inside a blank margin of at least 15% on all four sides. Gently fade backgrounds into the paper. No lettering, logos, numbers, borders, or cropping. Readable at thumbnail size.",
+    "sha256": "6c97740628a9be6fa8220089dfb1f754cb256bc1f93f27fe28b2e925e2b40a3f"
+  },
+  {
+    "unit": "unit6",
+    "id": 4,
+    "term": "punctual",
+    "image": "./assets/images/pencil/unit6/punctual-v1.webp",
+    "source": "exec-f4c9fec8-32a8-4864-a2b0-e8de401d5265.png",
+    "prompt": "Square school vocabulary illustration: a teen arriving exactly at the meeting time indicated by an analog clock. Warm ivory paper, visible hand-drawn colored-pencil texture and soft hatching, clear centered vignette. Keep everything including silhouettes and props inside a blank margin of at least 15% on all four sides. Gently fade backgrounds into the paper. No lettering, logos, numbers, borders, or cropping. Readable at thumbnail size.",
+    "sha256": "51f25399301b56c0ab8c4bb528ce90beae71449ee33e1cee07754ffc27610d25"
+  },
+  {
+    "unit": "unit6",
+    "id": 5,
+    "term": "independent",
+    "image": "./assets/images/pencil/unit6/independent-v1.webp",
+    "source": "exec-144508db-2f84-43c9-b35d-cad63926f471.png",
+    "prompt": "Square school vocabulary illustration: a Vietnamese teenager making a simple meal at the stove by themself. Warm ivory paper, visible hand-drawn colored-pencil texture and soft hatching, clear centered vignette. Keep everything including silhouettes and props inside a blank margin of at least 15% on all four sides. Gently fade backgrounds into the paper. No lettering, logos, numbers, borders, or cropping. Readable at thumbnail size.",
+    "sha256": "bc4b30f12e8648b5489031111e25fe0c4efb54dc202526f95ca976db9e3af4be"
+  },
+  {
+    "unit": "unit6",
+    "id": 6,
+    "term": "online learning",
+    "image": "./assets/images/pencil/unit6/online-learning-v1.webp",
+    "source": "exec-659d498d-9b30-4ca7-b6f4-7b1c211f7685.png",
+    "prompt": "Square school vocabulary illustration: a student joining an online lesson with a teacher on a laptop. Warm ivory paper, visible hand-drawn colored-pencil texture and soft hatching, clear centered vignette. Keep everything including silhouettes and props inside a blank margin of at least 15% on all four sides. Gently fade backgrounds into the paper. No lettering, logos, numbers, borders, or cropping. Readable at thumbnail size.",
+    "sha256": "875d5199032d5d2581e1ea875fdf4d4d09f1c67ae3cecddf9c891101f9e85f05"
+  },
+  {
+    "unit": "unit6",
+    "id": 7,
+    "term": "exercise",
+    "image": "./assets/images/pencil/unit6/exercise-v1.webp",
+    "source": "exec-bb76ada2-5224-4a87-92dd-d8d3c919821f.png",
+    "prompt": "Square school vocabulary illustration: a teen doing a jumping jack with full hands and feet visible. Warm ivory paper, visible hand-drawn colored-pencil texture and soft hatching, clear centered vignette. Keep everything including silhouettes and props inside a blank margin of at least 15% on all four sides. Gently fade backgrounds into the paper. No lettering, logos, numbers, borders, or cropping. Readable at thumbnail size.",
+    "sha256": "2f926ef2bd85b45bccb56a7c7b99efcec7cb1e8ee2888c84efaafc3003dbf156"
+  },
+  {
+    "unit": "unit6",
+    "id": 8,
+    "term": "gathering",
+    "image": "./assets/images/pencil/unit6/gathering-v1.webp",
+    "source": "exec-5479cab4-c369-4be3-b2cd-87a2d20f39c1.png",
+    "prompt": "Square school vocabulary illustration: a group of friends gathered in a small circle outdoors. Warm ivory paper, visible hand-drawn colored-pencil texture and soft hatching, clear centered vignette. Keep everything including silhouettes and props inside a blank margin of at least 15% on all four sides. Gently fade backgrounds into the paper. No lettering, logos, numbers, borders, or cropping. Readable at thumbnail size.",
+    "sha256": "e339eff5d03764c2ab76cd4cf5e4176b3df59ebad9813d8809a50db0bc203625"
+  },
+  {
+    "unit": "unit7",
+    "id": 1,
+    "term": "habitat",
+    "image": "./assets/images/pencil/unit7/habitat-v1.webp",
+    "source": "exec-b6f06c5a-5086-4caf-bb87-956ff258d008.png",
+    "prompt": "Square school vocabulary illustration: a frog in its natural pond habitat with reeds, water and lily pads. Warm ivory paper, visible hand-drawn colored-pencil texture and soft hatching, clear centered vignette. Keep everything including silhouettes and props inside a blank margin of at least 15% on all four sides. Gently fade backgrounds into the paper. No lettering, logos, numbers, borders, or cropping. Readable at thumbnail size.",
+    "sha256": "ac72488e2de05d949969dc8dc468cdb1bb3ca57ff2eb2d147b7c9416648579a1"
+  },
+  {
+    "unit": "unit7",
+    "id": 2,
+    "term": "pollution",
+    "image": "./assets/images/pencil/unit7/pollution-v1.webp",
+    "source": "grade/lop6/assets/images/pencil/unit11/pollution-v1.webp",
+    "prompt": null,
+    "sha256": "7ad6119c60fee62b6add396289893443735022fce1b6194c0656697bc931afdf"
+  },
+  {
+    "unit": "unit7",
+    "id": 3,
+    "term": "recycle",
+    "image": "./assets/images/pencil/unit7/recycle-v1.webp",
+    "source": "grade/lop6/assets/images/pencil/unit11/recycle-v1.webp",
+    "prompt": null,
+    "sha256": "e3b2fc7a6e5924fa3bc643e629ca3bb791051e75748054360be59e184ba60942"
+  },
+  {
+    "unit": "unit7",
+    "id": 4,
+    "term": "endangered species",
+    "image": "./assets/images/pencil/unit7/endangered-species-v1.webp",
+    "source": "exec-6f6dfd57-e845-496e-832d-80c56e9ba7fe.png",
+    "prompt": "Square school vocabulary illustration: a recognizable endangered saola in a quiet forest vignette. Warm ivory paper, visible hand-drawn colored-pencil texture and soft hatching, clear centered vignette. Keep everything including silhouettes and props inside a blank margin of at least 15% on all four sides. Gently fade backgrounds into the paper. No lettering, logos, numbers, borders, or cropping. Readable at thumbnail size.",
+    "sha256": "6ee2fab49aefd20a2f7ff95d9dc1a63aa59e2cd5774c0021cef596283d33f7c0"
+  },
+  {
+    "unit": "unit7",
+    "id": 5,
+    "term": "carbon footprint",
+    "image": "./assets/images/pencil/unit7/carbon-footprint-v1.webp",
+    "source": "exec-73d11917-16cd-4e1f-b847-9c465b67f2f1.png",
+    "prompt": "Square school vocabulary illustration: a footprint composed of a car, factories and cloudlike emissions. Warm ivory paper, visible hand-drawn colored-pencil texture and soft hatching, clear centered vignette. Keep everything including silhouettes and props inside a blank margin of at least 15% on all four sides. Gently fade backgrounds into the paper. No lettering, logos, numbers, borders, or cropping. Readable at thumbnail size.",
+    "sha256": "4a530bb65bc01028c858a56a8bba89611049b96538c4d61aec2e46aaaf387bf2"
+  },
+  {
+    "unit": "unit7",
+    "id": 6,
+    "term": "protect",
+    "image": "./assets/images/pencil/unit7/protect-v1.webp",
+    "source": "exec-38328e00-c4d5-4bd8-935e-389e4c4bbc62.png",
+    "prompt": "Square school vocabulary illustration: a person putting a small protective garden guard around a sapling. Warm ivory paper, visible hand-drawn colored-pencil texture and soft hatching, clear centered vignette. Keep everything including silhouettes and props inside a blank margin of at least 15% on all four sides. Gently fade backgrounds into the paper. No lettering, logos, numbers, borders, or cropping. Readable at thumbnail size.",
+    "sha256": "a1dce8890351edfdbfa4442dee82288a9174d3a6cca78a8a992bcb5511a4844b"
+  },
+  {
+    "unit": "unit7",
+    "id": 7,
+    "term": "river",
+    "image": "./assets/images/pencil/unit7/river-v1.webp",
+    "source": "grade/lop6/assets/images/pencil/unit5/river-v1.webp",
+    "prompt": null,
+    "sha256": "74b0c65675f9d3d685c9655db907c4d80d7794d5a4d205aaf2fe765b68ee8697"
+  },
+  {
+    "unit": "unit7",
+    "id": 8,
+    "term": "reusable bag",
+    "image": "./assets/images/pencil/unit7/reusable-bag-v1.webp",
+    "source": "exec-fe356e02-c674-40b9-8d82-b7b40a8c6252.png",
+    "prompt": "Square school vocabulary illustration: one sturdy fabric tote bag holding unpackaged groceries. Warm ivory paper, visible hand-drawn colored-pencil texture and soft hatching, clear centered vignette. Keep everything including silhouettes and props inside a blank margin of at least 15% on all four sides. Gently fade backgrounds into the paper. No lettering, logos, numbers, borders, or cropping. Readable at thumbnail size.",
+    "sha256": "e01437a57c82aa3051b127337932c8e716c6d1fa5f18e2040e35162245bd176f"
+  },
+  {
+    "unit": "unit8",
+    "id": 1,
+    "term": "bargain",
+    "image": "./assets/images/pencil/unit8/bargain-v1.webp",
+    "source": "exec-717e9e73-69e6-4b78-931c-ee17df7f0924.png",
+    "prompt": "Square middle-school vocabulary illustration: a pleased shopper finding an excellent deal at a market stall, coins and a small plain price tag. Warm ivory paper, visible hand-drawn colored pencil and soft hatching, clear centered vignette. Keep all main silhouettes and props entirely inside at least 15% calm paper margin on all sides. Soft fade for any scenery. No lettering, numbers, logos, frames or crop. Clear at thumbnail size.",
+    "sha256": "2c9f6877aacaba2ff620d24af1e900c67b595aead3d2511625c3e52716427d46"
+  },
+  {
+    "unit": "unit8",
+    "id": 2,
+    "term": "price tag",
+    "image": "./assets/images/pencil/unit8/price-tag-v1.webp",
+    "source": "exec-c6feb7e9-9dac-46d9-8925-4146025fa374.png",
+    "prompt": "Square middle-school vocabulary illustration: one blank hanging price tag with string attached to a folded piece of clothing. Warm ivory paper, visible hand-drawn colored pencil and soft hatching, clear centered vignette. Keep all main silhouettes and props entirely inside at least 15% calm paper margin on all sides. Soft fade for any scenery. No lettering, numbers, logos, frames or crop. Clear at thumbnail size.",
+    "sha256": "7316d23c673599d49922a1471107245be18a5215925ed0feaf4f27d38649869c"
+  },
+  {
+    "unit": "unit8",
+    "id": 3,
+    "term": "discount",
+    "image": "./assets/images/pencil/unit8/discount-v1.webp",
+    "source": "exec-b8662927-064f-421c-8f7f-263910346f11.png",
+    "prompt": "Square middle-school vocabulary illustration: a shop tag with a down arrow next to two shrinking stacks of coins. Warm ivory paper, visible hand-drawn colored pencil and soft hatching, clear centered vignette. Keep all main silhouettes and props entirely inside at least 15% calm paper margin on all sides. Soft fade for any scenery. No lettering, numbers, logos, frames or crop. Clear at thumbnail size.",
+    "sha256": "77adb0426e78d88064e8ef4603edcccd0dde795aa50d86df01750c0c970bb119"
+  },
+  {
+    "unit": "unit8",
+    "id": 4,
+    "term": "receipt",
+    "image": "./assets/images/pencil/unit8/receipt-v1.webp",
+    "source": "exec-cf4c4c66-b81e-4892-a27e-44dda3774a67.png",
+    "prompt": "Square middle-school vocabulary illustration: a cashier handing a narrow receipt to a shopper, tiny abstract marks only, no readable text. Warm ivory paper, visible hand-drawn colored pencil and soft hatching, clear centered vignette. Keep all main silhouettes and props entirely inside at least 15% calm paper margin on all sides. Soft fade for any scenery. No lettering, numbers, logos, frames or crop. Clear at thumbnail size.",
+    "sha256": "70700e5836fc1eb6b8fc0c6b37f00a7cb5d48f059c6bfcb3b468e94c64f9c11c"
+  },
+  {
+    "unit": "unit8",
+    "id": 5,
+    "term": "customer",
+    "image": "./assets/images/pencil/unit8/customer-v1.webp",
+    "source": "exec-3bcac44e-5252-40bd-bbad-7a6549869746.png",
+    "prompt": "Square middle-school vocabulary illustration: a shopper receiving a bag from a shopkeeper across a small counter. Warm ivory paper, visible hand-drawn colored pencil and soft hatching, clear centered vignette. Keep all main silhouettes and props entirely inside at least 15% calm paper margin on all sides. Soft fade for any scenery. No lettering, numbers, logos, frames or crop. Clear at thumbnail size.",
+    "sha256": "fecc8ba9e8104e2b1c343abd34e76b732a3da9046e73b0002641ab0e21568624"
+  },
+  {
+    "unit": "unit8",
+    "id": 6,
+    "term": "convenience store",
+    "image": "./assets/images/pencil/unit8/convenience-store-v1.webp",
+    "source": "exec-5d97ebfd-49fc-4a4d-88a6-1801c8009f8d.png",
+    "prompt": "Square middle-school vocabulary illustration: complete exterior of a tiny neighborhood convenience shop with shelves of everyday goods visible. Warm ivory paper, visible hand-drawn colored pencil and soft hatching, clear centered vignette. Keep all main silhouettes and props entirely inside at least 15% calm paper margin on all sides. Soft fade for any scenery. No lettering, numbers, logos, frames or crop. Clear at thumbnail size.",
+    "sha256": "d6f7a0d91fbe2bb933e9f258595b1277f48b5b52a9b99ee3547e2ec5292d70c8"
+  },
+  {
+    "unit": "unit8",
+    "id": 7,
+    "term": "supermarket",
+    "image": "./assets/images/pencil/unit8/supermarket-v1.webp",
+    "source": "exec-1dcd299d-64ed-4b23-9f4e-f1ff423dff80.png",
+    "prompt": "Square middle-school vocabulary illustration: a shopper with a shopping trolley in a large well-stocked grocery aisle, vignette on paper. Warm ivory paper, visible hand-drawn colored pencil and soft hatching, clear centered vignette. Keep all main silhouettes and props entirely inside at least 15% calm paper margin on all sides. Soft fade for any scenery. No lettering, numbers, logos, frames or crop. Clear at thumbnail size.",
+    "sha256": "b3cca599196b410f3b15cdbdfd9fbb5f02e4c7d23c817215bed40373e873c4cf"
+  },
+  {
+    "unit": "unit8",
+    "id": 8,
+    "term": "shopping centre",
+    "image": "./assets/images/pencil/unit8/shopping-centre-v1.webp",
+    "source": "exec-fd6eb56f-d332-4459-8154-0bd596445c13.png",
+    "prompt": "Square middle-school vocabulary illustration: a miniature indoor shopping mall with distinct storefronts and a central escalator. Warm ivory paper, visible hand-drawn colored pencil and soft hatching, clear centered vignette. Keep all main silhouettes and props entirely inside at least 15% calm paper margin on all sides. Soft fade for any scenery. No lettering, numbers, logos, frames or crop. Clear at thumbnail size.",
+    "sha256": "6e679fbf29e988f4f4402f3a92b37d85cd4ef7be3155ee58ce75f80759308a24"
+  },
+  {
+    "unit": "unit9",
+    "id": 1,
+    "term": "flood",
+    "image": "./assets/images/pencil/unit9/flood-v1.webp",
+    "source": "exec-c5669f8b-5a21-4e0b-8d39-f2709a683967.png",
+    "prompt": "Square middle-school vocabulary illustration: miniature cluster of houses surrounded by rising floodwater, no people in danger. Warm ivory paper, visible hand-drawn colored pencil and soft hatching, clear centered vignette. Keep all main silhouettes and props entirely inside at least 15% calm paper margin on all sides. Soft fade for any scenery. No lettering, numbers, logos, frames or crop. Clear at thumbnail size.",
+    "sha256": "642d20331295761b16b571eb4c0b1160b7f9a19b00b692da63b275d499edc539"
+  },
+  {
+    "unit": "unit9",
+    "id": 2,
+    "term": "earthquake",
+    "image": "./assets/images/pencil/unit9/earthquake-v1.webp",
+    "source": "exec-f7039571-31a0-4255-acfc-8be5f6dc63e3.png",
+    "prompt": "Square middle-school vocabulary illustration: a house visibly shaking with jagged cracks in the ground, gentle educational depiction. Warm ivory paper, visible hand-drawn colored pencil and soft hatching, clear centered vignette. Keep all main silhouettes and props entirely inside at least 15% calm paper margin on all sides. Soft fade for any scenery. No lettering, numbers, logos, frames or crop. Clear at thumbnail size.",
+    "sha256": "d7588544afef9ca363ba8514c202b5d7f57cf39f6f4d0ef77fba0c13e82bf288"
+  },
+  {
+    "unit": "unit9",
+    "id": 3,
+    "term": "typhoon",
+    "image": "./assets/images/pencil/unit9/typhoon-v1.webp",
+    "source": "exec-4952a84b-0db7-453e-91dc-e9f13c2c653d.png",
+    "prompt": "Square middle-school vocabulary illustration: strong circular tropical storm winds with bent palms and driving rain, contained vignette. Warm ivory paper, visible hand-drawn colored pencil and soft hatching, clear centered vignette. Keep all main silhouettes and props entirely inside at least 15% calm paper margin on all sides. Soft fade for any scenery. No lettering, numbers, logos, frames or crop. Clear at thumbnail size.",
+    "sha256": "bb09f292b544e43e231cd5cf92ba22fb6acbaafc6be3197016ce90a6f2371045"
+  },
+  {
+    "unit": "unit9",
+    "id": 4,
+    "term": "landslide",
+    "image": "./assets/images/pencil/unit9/landslide-v1.webp",
+    "source": "exec-2f4796d9-7119-4d20-b01e-837041460286.png",
+    "prompt": "Square middle-school vocabulary illustration: mud and rocks sliding downhill on a steep slope after rain. Warm ivory paper, visible hand-drawn colored pencil and soft hatching, clear centered vignette. Keep all main silhouettes and props entirely inside at least 15% calm paper margin on all sides. Soft fade for any scenery. No lettering, numbers, logos, frames or crop. Clear at thumbnail size.",
+    "sha256": "fe2b5e3849c6f0c76cecbb59a21be338cf19451915fcb92970327fa1670e5f5f"
+  },
+  {
+    "unit": "unit9",
+    "id": 5,
+    "term": "rescue worker",
+    "image": "./assets/images/pencil/unit9/rescue-worker-v1.webp",
+    "source": "exec-ab91789e-3249-427b-93e3-bb398fa91dfd.png",
+    "prompt": "Square middle-school vocabulary illustration: full-length uniformed rescue worker wearing a helmet carrying a first-aid bag, no insignia. Warm ivory paper, visible hand-drawn colored pencil and soft hatching, clear centered vignette. Keep all main silhouettes and props entirely inside at least 15% calm paper margin on all sides. Soft fade for any scenery. No lettering, numbers, logos, frames or crop. Clear at thumbnail size.",
+    "sha256": "7c937972c63bbbc7a8a8b8ffa29ec1db7f855bc05a7c74d6ff8d63a9c16d4ca1"
+  },
+  {
+    "unit": "unit9",
+    "id": 6,
+    "term": "shelter",
+    "image": "./assets/images/pencil/unit9/shelter-v1.webp",
+    "source": "exec-a7a80cae-3295-4f74-b044-0a5d7d1287e4.png",
+    "prompt": "Square middle-school vocabulary illustration: a sturdy temporary relief tent, complete guy ropes and entrance. Warm ivory paper, visible hand-drawn colored pencil and soft hatching, clear centered vignette. Keep all main silhouettes and props entirely inside at least 15% calm paper margin on all sides. Soft fade for any scenery. No lettering, numbers, logos, frames or crop. Clear at thumbnail size.",
+    "sha256": "aa1b29a27cedbd2737e03def1ce29ad136a7b752b1142efc78ceacb4d1885d31"
+  },
+  {
+    "unit": "unit9",
+    "id": 7,
+    "term": "storm",
+    "image": "./assets/images/pencil/unit9/storm-v1.webp",
+    "source": "exec-88338649-817d-452e-a37c-a1b83827939d.png",
+    "prompt": "Square middle-school vocabulary illustration: dark storm cloud with lightning and wind-driven rain over a small tree, contained vignette. Warm ivory paper, visible hand-drawn colored pencil and soft hatching, clear centered vignette. Keep all main silhouettes and props entirely inside at least 15% calm paper margin on all sides. Soft fade for any scenery. No lettering, numbers, logos, frames or crop. Clear at thumbnail size.",
+    "sha256": "5607b26a64f91df94278b1171ac0a89cf93b7c0e828cf70c9729c03443f1abe7"
+  },
+  {
+    "unit": "unit9",
+    "id": 8,
+    "term": "emergency kit",
+    "image": "./assets/images/pencil/unit9/emergency-kit-v1.webp",
+    "source": "exec-389d62b9-8dd5-4ab6-8d52-a9d4b0f2b7ee.png",
+    "prompt": "Square middle-school vocabulary illustration: open emergency kit showing torch, bottled water, bandages and battery radio. Warm ivory paper, visible hand-drawn colored pencil and soft hatching, clear centered vignette. Keep all main silhouettes and props entirely inside at least 15% calm paper margin on all sides. Soft fade for any scenery. No lettering, numbers, logos, frames or crop. Clear at thumbnail size.",
+    "sha256": "5380db7091faff5e127c7f203dc4494071427d2066b43b2944efc6243ff2648a"
+  },
+  {
+    "unit": "unit10",
+    "id": 1,
+    "term": "video call",
+    "image": "./assets/images/pencil/unit10/video-call-v1.webp",
+    "source": "exec-ce41f3bd-c361-46b8-ad63-4106d312e1a7.png",
+    "prompt": "Square middle-school vocabulary illustration: a teen waving at a person visible on a laptop video call. Warm ivory paper, visible hand-drawn colored pencil and soft hatching, clear centered vignette. Keep all main silhouettes and props entirely inside at least 15% calm paper margin on all sides. Soft fade for any scenery. No lettering, numbers, logos, frames or crop. Clear at thumbnail size.",
+    "sha256": "5870394a5942daa68bd5d14a3a127c2b0b265202826771b72c5663ddc9662ce0"
+  },
+  {
+    "unit": "unit10",
+    "id": 2,
+    "term": "hologram",
+    "image": "./assets/images/pencil/unit10/hologram-v1.webp",
+    "source": "exec-4eaa03b6-d08a-482d-823c-d9bdc145e859.png",
+    "prompt": "Square middle-school vocabulary illustration: small projector showing a luminous translucent 3D globe floating above it. Warm ivory paper, visible hand-drawn colored pencil and soft hatching, clear centered vignette. Keep all main silhouettes and props entirely inside at least 15% calm paper margin on all sides. Soft fade for any scenery. No lettering, numbers, logos, frames or crop. Clear at thumbnail size.",
+    "sha256": "e33ba1dd6de1b61a99a26d57388cc95f33e301b3b5a0460f5d2c75a1d7c97c7b"
+  },
+  {
+    "unit": "unit10",
+    "id": 3,
+    "term": "translation",
+    "image": "./assets/images/pencil/unit10/translation-v1.webp",
+    "source": "exec-4ca878f2-76c0-4168-b5ff-7c6612a1e4c1.png",
+    "prompt": "Square middle-school vocabulary illustration: two people connected by a translation app, different speech symbols using simple pictures only. Warm ivory paper, visible hand-drawn colored pencil and soft hatching, clear centered vignette. Keep all main silhouettes and props entirely inside at least 15% calm paper margin on all sides. Soft fade for any scenery. No lettering, numbers, logos, frames or crop. Clear at thumbnail size.",
+    "sha256": "07106604b6cf943b842d6e17e560381a9f1f2853feb41734ea072b31befb1fe9"
+  },
+  {
+    "unit": "unit10",
+    "id": 4,
+    "term": "message",
+    "image": "./assets/images/pencil/unit10/message-v1.webp",
+    "source": "exec-e266cce3-d2af-447e-8883-2ebdf5d062ed.png",
+    "prompt": "Square middle-school vocabulary illustration: two overlapping smartphone chat bubbles with simple dots, no typography. Warm ivory paper, visible hand-drawn colored pencil and soft hatching, clear centered vignette. Keep all main silhouettes and props entirely inside at least 15% calm paper margin on all sides. Soft fade for any scenery. No lettering, numbers, logos, frames or crop. Clear at thumbnail size.",
+    "sha256": "038c6f6a6deef2723c6a9ff8154d8dc0ab692e4ba0cae270172ebe5d736cd295"
+  },
+  {
+    "unit": "unit10",
+    "id": 5,
+    "term": "connection",
+    "image": "./assets/images/pencil/unit10/connection-v1.webp",
+    "source": "exec-9ae3ef34-85d3-4d54-9ba6-d0b3b6610f72.png",
+    "prompt": "Square middle-school vocabulary illustration: two connected computers with a clear linking signal between them. Warm ivory paper, visible hand-drawn colored pencil and soft hatching, clear centered vignette. Keep all main silhouettes and props entirely inside at least 15% calm paper margin on all sides. Soft fade for any scenery. No lettering, numbers, logos, frames or crop. Clear at thumbnail size.",
+    "sha256": "b96f4e5e87251567aec5d625e5f00cd1e30fac90a2e185fe77447f8db11507fe"
+  },
+  {
+    "unit": "unit10",
+    "id": 6,
+    "term": "webcam",
+    "image": "./assets/images/pencil/unit10/webcam-v1.webp",
+    "source": "exec-c7a69b99-e422-43e0-ad56-2487b8be1211.png",
+    "prompt": "Square middle-school vocabulary illustration: small standalone webcam on top of a computer monitor. Warm ivory paper, visible hand-drawn colored pencil and soft hatching, clear centered vignette. Keep all main silhouettes and props entirely inside at least 15% calm paper margin on all sides. Soft fade for any scenery. No lettering, numbers, logos, frames or crop. Clear at thumbnail size.",
+    "sha256": "8cda86590f2c952e31ab4828e6ddde99fb3640350911d96da6171fbb127d7586"
+  },
+  {
+    "unit": "unit10",
+    "id": 7,
+    "term": "headset",
+    "image": "./assets/images/pencil/unit10/headset-v1.webp",
+    "source": "exec-1c682880-cf40-4db4-ba5b-acea7659557e.png",
+    "prompt": "Square middle-school vocabulary illustration: a complete pair of over-ear headphones with attached microphone boom. Warm ivory paper, visible hand-drawn colored pencil and soft hatching, clear centered vignette. Keep all main silhouettes and props entirely inside at least 15% calm paper margin on all sides. Soft fade for any scenery. No lettering, numbers, logos, frames or crop. Clear at thumbnail size.",
+    "sha256": "56faeac0a0194bdaea1a4b48ae8226b8888cd3cd0cb6cb5d198ffc846227b634"
+  },
+  {
+    "unit": "unit10",
+    "id": 8,
+    "term": "communicate",
+    "image": "./assets/images/pencil/unit10/communicate-v1.webp",
+    "source": "exec-7f0eba49-6aed-4290-b7ff-bac68713b600.png",
+    "prompt": "Square middle-school vocabulary illustration: two teenagers engaged in face-to-face conversation, both listening and gesturing naturally. Warm ivory paper, visible hand-drawn colored pencil and soft hatching, clear centered vignette. Keep all main silhouettes and props entirely inside at least 15% calm paper margin on all sides. Soft fade for any scenery. No lettering, numbers, logos, frames or crop. Clear at thumbnail size.",
+    "sha256": "4630b38529268cd599861d922c098f698946e181ff9bdcf3cd9a81942ae838fb"
+  },
+  {
+    "unit": "unit11",
+    "id": 1,
+    "term": "invention",
+    "image": "./assets/images/pencil/unit11/invention-v1.webp",
+    "source": "exec-46127fb6-f395-4e87-8754-a0db915f4317.png",
+    "prompt": "Square middle-school vocabulary illustration: teen inventor presenting a finished creative mechanical device made in a small workshop. Warm ivory paper, visible hand-drawn colored pencil and soft hatching, clear centered vignette. Keep all main silhouettes and props entirely inside at least 15% calm paper margin on all sides. Soft fade for any scenery. No lettering, numbers, logos, frames or crop. Clear at thumbnail size.",
+    "sha256": "a9a3e6670d17036668542dbb97e83f10adc33f8149f237e1ffd3a5b6ae4ca7e3"
+  },
+  {
+    "unit": "unit11",
+    "id": 2,
+    "term": "experiment",
+    "image": "./assets/images/pencil/unit11/experiment-v1.webp",
+    "source": "exec-030e52fd-a958-4332-b9ba-f4ec1c79e758.png",
+    "prompt": "Square middle-school vocabulary illustration: student wearing safety goggles conducting a simple experiment with vials at a bench. Warm ivory paper, visible hand-drawn colored pencil and soft hatching, clear centered vignette. Keep all main silhouettes and props entirely inside at least 15% calm paper margin on all sides. Soft fade for any scenery. No lettering, numbers, logos, frames or crop. Clear at thumbnail size.",
+    "sha256": "aa49de908bea0ad7ff8a54a1d83b4b837a32d3c4725bb5f9b1254f984734783b"
+  },
+  {
+    "unit": "unit11",
+    "id": 3,
+    "term": "scientist",
+    "image": "./assets/images/pencil/unit11/scientist-v1.webp",
+    "source": "exec-953b4c2d-ef88-4336-8a8e-04e2e5fbcf1d.png",
+    "prompt": "Square middle-school vocabulary illustration: a scientist in goggles and lab coat looking down a microscope, contained vignette. Warm ivory paper, visible hand-drawn colored pencil and soft hatching, clear centered vignette. Keep all main silhouettes and props entirely inside at least 15% calm paper margin on all sides. Soft fade for any scenery. No lettering, numbers, logos, frames or crop. Clear at thumbnail size.",
+    "sha256": "4cb93c88ffcbb1cc905b018b13386b0566231af63cc95328fb34329665fcf2bc"
+  },
+  {
+    "unit": "unit11",
+    "id": 4,
+    "term": "robot",
+    "image": "./assets/images/pencil/unit11/robot-v1.webp",
+    "source": "grade/lop6/assets/images/pencil/unit12/robot-v1.webp",
+    "prompt": null,
+    "sha256": "abd82ae44072902e9f5b25d014ad5c0ad2389caeaffaf734d1b7144190655b93"
+  },
+  {
+    "unit": "unit11",
+    "id": 5,
+    "term": "technology",
+    "image": "./assets/images/pencil/unit11/technology-v1.webp",
+    "source": "grade/lop6/assets/images/pencil/unit12/technology-v1.webp",
+    "prompt": null,
+    "sha256": "ffbfc33b9c9c344b71c3d39e8cb2a725c55785032feede509724f280e7058276"
+  },
+  {
+    "unit": "unit11",
+    "id": 6,
+    "term": "laboratory",
+    "image": "./assets/images/pencil/unit11/laboratory-v1.webp",
+    "source": "exec-d6fd6c75-c6ed-4c9d-8d42-57a32dc4a821.png",
+    "prompt": "Square middle-school vocabulary illustration: complete vignette of a science lab with worktop, glassware and microscope. Warm ivory paper, visible hand-drawn colored pencil and soft hatching, clear centered vignette. Keep all main silhouettes and props entirely inside at least 15% calm paper margin on all sides. Soft fade for any scenery. No lettering, numbers, logos, frames or crop. Clear at thumbnail size.",
+    "sha256": "4236e2529b4ba884c4c409ae93a4e867891a376da33d4442ed824880f07657c8"
+  },
+  {
+    "unit": "unit11",
+    "id": 7,
+    "term": "device",
+    "image": "./assets/images/pencil/unit11/device-v1.webp",
+    "source": "exec-7e02c387-f72a-48fe-a306-844ecdd06962.png",
+    "prompt": "Square middle-school vocabulary illustration: one recognizable handheld electronic device, shown as a compact digital recorder with buttons. Warm ivory paper, visible hand-drawn colored pencil and soft hatching, clear centered vignette. Keep all main silhouettes and props entirely inside at least 15% calm paper margin on all sides. Soft fade for any scenery. No lettering, numbers, logos, frames or crop. Clear at thumbnail size.",
+    "sha256": "4fbc5a93af034a8a3a9b01d841b06daf45e7499c6ffd88d2ccab77b49a492f70"
+  },
+  {
+    "unit": "unit11",
+    "id": 8,
+    "term": "discover",
+    "image": "./assets/images/pencil/unit11/discover-v1.webp",
+    "source": "exec-aab49a1e-3059-4d6f-8bda-3241ef37ba95.png",
+    "prompt": "Square middle-school vocabulary illustration: a young researcher finding a fossil in a rock layer and pointing at it excitedly. Warm ivory paper, visible hand-drawn colored pencil and soft hatching, clear centered vignette. Keep all main silhouettes and props entirely inside at least 15% calm paper margin on all sides. Soft fade for any scenery. No lettering, numbers, logos, frames or crop. Clear at thumbnail size.",
+    "sha256": "f69bf8b4d2314820b88e8646e565107c8e6b81f1c9c7699b36b1a4235ddd804f"
+  },
+  {
+    "unit": "unit12",
+    "id": 1,
+    "term": "planet",
+    "image": "./assets/images/pencil/unit12/planet-v1.webp",
+    "source": "exec-4578c6f9-183f-4c2d-bf77-04d4daaf9d8c.png",
+    "prompt": "Square middle-school vocabulary illustration: one rocky spherical planet with its whole outline visible. Warm ivory paper, visible hand-drawn colored pencil and soft hatching, clear centered vignette. Keep all main silhouettes and props entirely inside at least 15% calm paper margin on all sides. Soft fade for any scenery. No lettering, numbers, logos, frames or crop. Clear at thumbnail size.",
+    "sha256": "6203730dfbe843cdfc4d0a4b31cab8b4e0e882d6d0e15c3cac7575dd953af04b"
+  },
+  {
+    "unit": "unit12",
+    "id": 2,
+    "term": "alien",
+    "image": "./assets/images/pencil/unit12/alien-v1.webp",
+    "source": "exec-19b6c2c1-70a4-4512-bdcb-53d1ec0c7500.png",
+    "prompt": "Square middle-school vocabulary illustration: one friendly original fictional alien with three eyes, whole body visible. Warm ivory paper, visible hand-drawn colored pencil and soft hatching, clear centered vignette. Keep all main silhouettes and props entirely inside at least 15% calm paper margin on all sides. Soft fade for any scenery. No lettering, numbers, logos, frames or crop. Clear at thumbnail size.",
+    "sha256": "d00953a183366336cb14f40d0825f61f9e8334602b919faad3c16977f34fc022"
+  },
+  {
+    "unit": "unit12",
+    "id": 3,
+    "term": "spaceship",
+    "image": "./assets/images/pencil/unit12/spaceship-v1.webp",
+    "source": "exec-e0974383-99c3-41d9-99ca-d4f82d8929d0.png",
+    "prompt": "Square middle-school vocabulary illustration: one complete original spaceship in flight with a small moon behind it. Warm ivory paper, visible hand-drawn colored pencil and soft hatching, clear centered vignette. Keep all main silhouettes and props entirely inside at least 15% calm paper margin on all sides. Soft fade for any scenery. No lettering, numbers, logos, frames or crop. Clear at thumbnail size.",
+    "sha256": "5a394c3a59b745fd175d96dee462a32a7ac6998d04ac9518ae99888eeb6cf773"
+  },
+  {
+    "unit": "unit12",
+    "id": 4,
+    "term": "astronaut",
+    "image": "./assets/images/pencil/unit12/astronaut-v1.webp",
+    "source": "exec-60b59c41-082e-466f-950c-53637cdb5a95.png",
+    "prompt": "Square middle-school vocabulary illustration: whole-body person in a spacesuit with helmet and backpack, gently floating. Warm ivory paper, visible hand-drawn colored pencil and soft hatching, clear centered vignette. Keep all main silhouettes and props entirely inside at least 15% calm paper margin on all sides. Soft fade for any scenery. No lettering, numbers, logos, frames or crop. Clear at thumbnail size.",
+    "sha256": "e8d0920adfe0d643511c31bcb792a9c403ebdafd0360665cbb0029720e19406d"
+  },
+  {
+    "unit": "unit12",
+    "id": 5,
+    "term": "gravity",
+    "image": "./assets/images/pencil/unit12/gravity-v1.webp",
+    "source": "exec-0cb1c694-7c46-497a-ac88-73f7251526ef.png",
+    "prompt": "Square middle-school vocabulary illustration: a falling apple with a clean downward motion cue above the ground. Warm ivory paper, visible hand-drawn colored pencil and soft hatching, clear centered vignette. Keep all main silhouettes and props entirely inside at least 15% calm paper margin on all sides. Soft fade for any scenery. No lettering, numbers, logos, frames or crop. Clear at thumbnail size.",
+    "sha256": "6e07a8812f1d0bc37276550db0d94ef22a31b07dbbb59e230ef966cd706b2dfe"
+  },
+  {
+    "unit": "unit12",
+    "id": 6,
+    "term": "surface",
+    "image": "./assets/images/pencil/unit12/surface-v1.webp",
+    "source": "exec-fa43f876-215f-4bbe-93fa-9cf2781f146b.png",
+    "prompt": "Square middle-school vocabulary illustration: the textured rocky outside of a moon with a few complete craters, contained vignette. Warm ivory paper, visible hand-drawn colored pencil and soft hatching, clear centered vignette. Keep all main silhouettes and props entirely inside at least 15% calm paper margin on all sides. Soft fade for any scenery. No lettering, numbers, logos, frames or crop. Clear at thumbnail size.",
+    "sha256": "ba406d22628bd029a0989dc5a5f566ffc79c4fc26e96e622b5b5ce97f2560e1c"
+  },
+  {
+    "unit": "unit12",
+    "id": 7,
+    "term": "oxygen",
+    "image": "./assets/images/pencil/unit12/oxygen-v1.webp",
+    "source": "exec-8bfe038a-ad2a-471d-a454-12d9ad70ee20.png",
+    "prompt": "Square middle-school vocabulary illustration: an oxygen cylinder with a mask and clear tubing, plain unlabeled surfaces. Warm ivory paper, visible hand-drawn colored pencil and soft hatching, clear centered vignette. Keep all main silhouettes and props entirely inside at least 15% calm paper margin on all sides. Soft fade for any scenery. No lettering, numbers, logos, frames or crop. Clear at thumbnail size.",
+    "sha256": "af05be810e7f0d49cae541f2c6601c37738b40077e3eef8a32b3a0d1fdeee4fb"
+  },
+  {
+    "unit": "unit12",
+    "id": 8,
+    "term": "galaxy",
+    "image": "./assets/images/pencil/unit12/galaxy-v1.webp",
+    "source": "exec-f22dfe21-a4f7-4b78-a162-3a5c1c6414f6.png",
+    "prompt": "Square middle-school vocabulary illustration: one complete luminous spiral galaxy with well-defined spiral arms. Warm ivory paper, visible hand-drawn colored pencil and soft hatching, clear centered vignette. Keep all main silhouettes and props entirely inside at least 15% calm paper margin on all sides. Soft fade for any scenery. No lettering, numbers, logos, frames or crop. Clear at thumbnail size.",
+    "sha256": "6394c490710458181f2e98437eb477513e19bc2bf0e7f467cc80f5fa193ad6a5"
+  }
+]
