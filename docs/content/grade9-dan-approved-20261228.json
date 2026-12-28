@@ -1,0 +1,490 @@
+{
+  "provider": "ElevenLabs",
+  "voice": "Dan - Friendly, Relaxed & Real",
+  "model": "Eleven Turbo v2",
+  "speed": 0.7,
+  "stability": 0.95,
+  "review": "Người dùng duyệt toàn bộ, không nghe thử",
+  "items": [
+    {
+      "term": "artisan",
+      "file": "grade/lop9/assets/audio/dan-20261228/artisan.mp3",
+      "source": "C:\\Users\\Admin\\Downloads\\ElevenLabs_2026-12-28T09_33_51_Dan - Friendly, Relaxed & Real_pvc_s50_t2.mp3"
+    },
+    {
+      "term": "pottery",
+      "file": "grade/lop9/assets/audio/dan-20261228/pottery.mp3",
+      "source": "C:\\Users\\Admin\\Downloads\\ElevenLabs_2026-12-28T09_33_56_Dan - Friendly, Relaxed & Real_pvc_s50_t2.mp3"
+    },
+    {
+      "term": "handicraft",
+      "file": "grade/lop9/assets/audio/dan-20261228/handicraft.mp3",
+      "source": "C:\\Users\\Admin\\Downloads\\ElevenLabs_2026-12-28T09_34_00_Dan - Friendly, Relaxed & Real_pvc_s50_t2.mp3"
+    },
+    {
+      "term": "community helper",
+      "file": "grade/lop9/assets/audio/dan-20261228/community-helper.mp3",
+      "source": "C:\\Users\\Admin\\Downloads\\ElevenLabs_2026-12-28T09_34_04_Dan - Friendly, Relaxed & Real_pvc_s50_t2.mp3"
+    },
+    {
+      "term": "delivery worker",
+      "file": "grade/lop9/assets/audio/dan-20261228/delivery-worker.mp3",
+      "source": "C:\\Users\\Admin\\Downloads\\ElevenLabs_2026-12-28T09_34_09_Dan - Friendly, Relaxed & Real_pvc_s50_t2.mp3"
+    },
+    {
+      "term": "firefighter",
+      "file": "grade/lop9/assets/audio/dan-20261228/firefighter.mp3",
+      "source": "C:\\Users\\Admin\\Downloads\\ElevenLabs_2026-12-28T09_34_13_Dan - Friendly, Relaxed & Real_pvc_s50_t2.mp3"
+    },
+    {
+      "term": "look after",
+      "file": "grade/lop9/assets/audio/dan-20261228/look-after.mp3",
+      "source": "C:\\Users\\Admin\\Downloads\\ElevenLabs_2026-12-28T09_34_17_Dan - Friendly, Relaxed & Real_pvc_s50_t2.mp3"
+    },
+    {
+      "term": "hand down",
+      "file": "grade/lop9/assets/audio/dan-20261228/hand-down.mp3",
+      "source": "C:\\Users\\Admin\\Downloads\\ElevenLabs_2026-12-28T09_34_22_Dan - Friendly, Relaxed & Real_pvc_s50_t2.mp3"
+    },
+    {
+      "term": "traffic congestion",
+      "file": "grade/lop9/assets/audio/dan-20261228/traffic-congestion.mp3",
+      "source": "C:\\Users\\Admin\\Downloads\\ElevenLabs_2026-12-28T09_34_34_Dan - Friendly, Relaxed & Real_pvc_s50_t2.mp3"
+    },
+    {
+      "term": "skytrain",
+      "file": "grade/lop9/assets/audio/dan-20261228/skytrain.mp3",
+      "source": "C:\\Users\\Admin\\Downloads\\ElevenLabs_2026-12-28T09_34_38_Dan - Friendly, Relaxed & Real_pvc_s50_t2.mp3"
+    },
+    {
+      "term": "concrete jungle",
+      "file": "grade/lop9/assets/audio/dan-20261228/concrete-jungle.mp3",
+      "source": "C:\\Users\\Admin\\Downloads\\ElevenLabs_2026-12-28T09_34_42_Dan - Friendly, Relaxed & Real_pvc_s50_t2.mp3"
+    },
+    {
+      "term": "public transport",
+      "file": "grade/lop9/assets/audio/dan-20261228/public-transport.mp3",
+      "source": "C:\\Users\\Admin\\Downloads\\ElevenLabs_2026-12-28T09_34_47_Dan - Friendly, Relaxed & Real_pvc_s50_t2.mp3"
+    },
+    {
+      "term": "pedestrian zone",
+      "file": "grade/lop9/assets/audio/dan-20261228/pedestrian-zone.mp3",
+      "source": "C:\\Users\\Admin\\Downloads\\ElevenLabs_2026-12-28T09_34_51_Dan - Friendly, Relaxed & Real_pvc_s50_t2.mp3"
+    },
+    {
+      "term": "bus stop",
+      "file": "grade/lop9/assets/audio/dan-20261228/bus-stop.mp3",
+      "source": "C:\\Users\\Admin\\Downloads\\ElevenLabs_2026-12-28T09_34_55_Dan - Friendly, Relaxed & Real_pvc_s50_t2.mp3"
+    },
+    {
+      "term": "amenity",
+      "file": "grade/lop9/assets/audio/dan-20261228/amenity.mp3",
+      "source": "C:\\Users\\Admin\\Downloads\\ElevenLabs_2026-12-28T09_35_00_Dan - Friendly, Relaxed & Real_pvc_s50_t2.mp3"
+    },
+    {
+      "term": "crowded",
+      "file": "grade/lop9/assets/audio/dan-20261228/crowded.mp3",
+      "source": "C:\\Users\\Admin\\Downloads\\ElevenLabs_2026-12-28T09_35_04_Dan - Friendly, Relaxed & Real_pvc_s50_t2.mp3"
+    },
+    {
+      "term": "balanced diet",
+      "file": "grade/lop9/assets/audio/dan-20261228/balanced-diet.mp3",
+      "source": "grade/lop7/assets/audio/dan-20261227/balanced-diet.mp3"
+    },
+    {
+      "term": "mental health",
+      "file": "grade/lop9/assets/audio/dan-20261228/mental-health.mp3",
+      "source": "C:\\Users\\Admin\\Downloads\\ElevenLabs_2026-12-28T09_35_18_Dan - Friendly, Relaxed & Real_pvc_s50_t2.mp3"
+    },
+    {
+      "term": "time management",
+      "file": "grade/lop9/assets/audio/dan-20261228/time-management.mp3",
+      "source": "C:\\Users\\Admin\\Downloads\\ElevenLabs_2026-12-28T09_35_23_Dan - Friendly, Relaxed & Real_pvc_s50_t2.mp3"
+    },
+    {
+      "term": "priority",
+      "file": "grade/lop9/assets/audio/dan-20261228/priority.mp3",
+      "source": "C:\\Users\\Admin\\Downloads\\ElevenLabs_2026-12-28T09_35_27_Dan - Friendly, Relaxed & Real_pvc_s50_t2.mp3"
+    },
+    {
+      "term": "distraction",
+      "file": "grade/lop9/assets/audio/dan-20261228/distraction.mp3",
+      "source": "C:\\Users\\Admin\\Downloads\\ElevenLabs_2026-12-28T09_35_31_Dan - Friendly, Relaxed & Real_pvc_s50_t2.mp3"
+    },
+    {
+      "term": "deadline",
+      "file": "grade/lop9/assets/audio/dan-20261228/deadline.mp3",
+      "source": "C:\\Users\\Admin\\Downloads\\ElevenLabs_2026-12-28T09_35_35_Dan - Friendly, Relaxed & Real_pvc_s50_t2.mp3"
+    },
+    {
+      "term": "sleep",
+      "file": "grade/lop9/assets/audio/dan-20261228/sleep.mp3",
+      "source": "grade/lop7/assets/audio/dan-20261227/sleep.mp3"
+    },
+    {
+      "term": "physical activity",
+      "file": "grade/lop9/assets/audio/dan-20261228/physical-activity.mp3",
+      "source": "C:\\Users\\Admin\\Downloads\\ElevenLabs_2026-12-28T09_35_39_Dan - Friendly, Relaxed & Real_pvc_s50_t2.mp3"
+    },
+    {
+      "term": "heritage",
+      "file": "grade/lop9/assets/audio/dan-20261228/heritage.mp3",
+      "source": "C:\\Users\\Admin\\Downloads\\ElevenLabs_2026-12-28T09_35_43_Dan - Friendly, Relaxed & Real_pvc_s50_t2.mp3"
+    },
+    {
+      "term": "monument",
+      "file": "grade/lop9/assets/audio/dan-20261228/monument.mp3",
+      "source": "C:\\Users\\Admin\\Downloads\\ElevenLabs_2026-12-28T09_35_47_Dan - Friendly, Relaxed & Real_pvc_s50_t2.mp3"
+    },
+    {
+      "term": "generation",
+      "file": "grade/lop9/assets/audio/dan-20261228/generation.mp3",
+      "source": "C:\\Users\\Admin\\Downloads\\ElevenLabs_2026-12-28T09_35_51_Dan - Friendly, Relaxed & Real_pvc_s50_t2.mp3"
+    },
+    {
+      "term": "preserve",
+      "file": "grade/lop9/assets/audio/dan-20261228/preserve.mp3",
+      "source": "C:\\Users\\Admin\\Downloads\\ElevenLabs_2026-12-28T09_35_56_Dan - Friendly, Relaxed & Real_pvc_s50_t2.mp3"
+    },
+    {
+      "term": "ancient",
+      "file": "grade/lop9/assets/audio/dan-20261228/ancient.mp3",
+      "source": "C:\\Users\\Admin\\Downloads\\ElevenLabs_2026-12-28T09_35_59_Dan - Friendly, Relaxed & Real_pvc_s50_t2.mp3"
+    },
+    {
+      "term": "memory",
+      "file": "grade/lop9/assets/audio/dan-20261228/memory.mp3",
+      "source": "C:\\Users\\Admin\\Downloads\\ElevenLabs_2026-12-28T09_36_03_Dan - Friendly, Relaxed & Real_pvc_s50_t2.mp3"
+    },
+    {
+      "term": "museum",
+      "file": "grade/lop9/assets/audio/dan-20261228/museum.mp3",
+      "source": "grade/lop6/assets/audio/dan-20261226/museum.mp3"
+    },
+    {
+      "term": "historical site",
+      "file": "grade/lop9/assets/audio/dan-20261228/historical-site.mp3",
+      "source": "C:\\Users\\Admin\\Downloads\\ElevenLabs_2026-12-28T09_36_07_Dan - Friendly, Relaxed & Real_pvc_s50_t2.mp3"
+    },
+    {
+      "term": "experience",
+      "file": "grade/lop9/assets/audio/dan-20261228/experience.mp3",
+      "source": "C:\\Users\\Admin\\Downloads\\ElevenLabs_2026-12-28T09_36_22_Dan - Friendly, Relaxed & Real_pvc_s50_t2.mp3"
+    },
+    {
+      "term": "embarrassing",
+      "file": "grade/lop9/assets/audio/dan-20261228/embarrassing.mp3",
+      "source": "C:\\Users\\Admin\\Downloads\\ElevenLabs_2026-12-28T09_36_26_Dan - Friendly, Relaxed & Real_pvc_s50_t2.mp3"
+    },
+    {
+      "term": "thrilling",
+      "file": "grade/lop9/assets/audio/dan-20261228/thrilling.mp3",
+      "source": "C:\\Users\\Admin\\Downloads\\ElevenLabs_2026-12-28T09_36_30_Dan - Friendly, Relaxed & Real_pvc_s50_t2.mp3"
+    },
+    {
+      "term": "memorable",
+      "file": "grade/lop9/assets/audio/dan-20261228/memorable.mp3",
+      "source": "C:\\Users\\Admin\\Downloads\\ElevenLabs_2026-12-28T09_36_35_Dan - Friendly, Relaxed & Real_pvc_s50_t2.mp3"
+    },
+    {
+      "term": "explore",
+      "file": "grade/lop9/assets/audio/dan-20261228/explore.mp3",
+      "source": "C:\\Users\\Admin\\Downloads\\ElevenLabs_2026-12-28T09_36_40_Dan - Friendly, Relaxed & Real_pvc_s50_t2.mp3"
+    },
+    {
+      "term": "camping",
+      "file": "grade/lop9/assets/audio/dan-20261228/camping.mp3",
+      "source": "C:\\Users\\Admin\\Downloads\\ElevenLabs_2026-12-28T09_36_44_Dan - Friendly, Relaxed & Real_pvc_s50_t2.mp3"
+    },
+    {
+      "term": "confidence",
+      "file": "grade/lop9/assets/audio/dan-20261228/confidence.mp3",
+      "source": "C:\\Users\\Admin\\Downloads\\ElevenLabs_2026-12-28T09_36_48_Dan - Friendly, Relaxed & Real_pvc_s50_t2.mp3"
+    },
+    {
+      "term": "achievement",
+      "file": "grade/lop9/assets/audio/dan-20261228/achievement.mp3",
+      "source": "C:\\Users\\Admin\\Downloads\\ElevenLabs_2026-12-28T09_36_52_Dan - Friendly, Relaxed & Real_pvc_s50_t2.mp3"
+    },
+    {
+      "term": "extended family",
+      "file": "grade/lop9/assets/audio/dan-20261228/extended-family.mp3",
+      "source": "C:\\Users\\Admin\\Downloads\\ElevenLabs_2026-12-28T09_36_57_Dan - Friendly, Relaxed & Real_pvc_s50_t2.mp3"
+    },
+    {
+      "term": "nuclear family",
+      "file": "grade/lop9/assets/audio/dan-20261228/nuclear-family.mp3",
+      "source": "C:\\Users\\Admin\\Downloads\\ElevenLabs_2026-12-28T09_37_01_Dan - Friendly, Relaxed & Real_pvc_s50_t2.mp3"
+    },
+    {
+      "term": "privacy",
+      "file": "grade/lop9/assets/audio/dan-20261228/privacy.mp3",
+      "source": "C:\\Users\\Admin\\Downloads\\ElevenLabs_2026-12-28T09_37_05_Dan - Friendly, Relaxed & Real_pvc_s50_t2.mp3"
+    },
+    {
+      "term": "household appliance",
+      "file": "grade/lop9/assets/audio/dan-20261228/household-appliance.mp3",
+      "source": "C:\\Users\\Admin\\Downloads\\ElevenLabs_2026-12-28T09_37_09_Dan - Friendly, Relaxed & Real_pvc_s50_t2.mp3"
+    },
+    {
+      "term": "convenient",
+      "file": "grade/lop9/assets/audio/dan-20261228/convenient.mp3",
+      "source": "grade/lop6/assets/audio/dan-20261226/convenient.mp3"
+    },
+    {
+      "term": "generation gap",
+      "file": "grade/lop9/assets/audio/dan-20261228/generation-gap.mp3",
+      "source": "C:\\Users\\Admin\\Downloads\\ElevenLabs_2026-12-28T09_37_13_Dan - Friendly, Relaxed & Real_pvc_s50_t2.mp3"
+    },
+    {
+      "term": "living standard",
+      "file": "grade/lop9/assets/audio/dan-20261228/living-standard.mp3",
+      "source": "C:\\Users\\Admin\\Downloads\\ElevenLabs_2026-12-28T09_37_17_Dan - Friendly, Relaxed & Real_pvc_s50_t2.mp3"
+    },
+    {
+      "term": "family gathering",
+      "file": "grade/lop9/assets/audio/dan-20261228/family-gathering.mp3",
+      "source": "C:\\Users\\Admin\\Downloads\\ElevenLabs_2026-12-28T09_37_22_Dan - Friendly, Relaxed & Real_pvc_s50_t2.mp3"
+    },
+    {
+      "term": "waterfall",
+      "file": "grade/lop9/assets/audio/dan-20261228/waterfall.mp3",
+      "source": "grade/lop6/assets/audio/dan-20261226/waterfall.mp3"
+    },
+    {
+      "term": "cave",
+      "file": "grade/lop9/assets/audio/dan-20261228/cave.mp3",
+      "source": "grade/lop6/assets/audio/dan-20261226/cave.mp3"
+    },
+    {
+      "term": "landscape",
+      "file": "grade/lop9/assets/audio/dan-20261228/landscape.mp3",
+      "source": "C:\\Users\\Admin\\Downloads\\ElevenLabs_2026-12-28T09_37_37_Dan - Friendly, Relaxed & Real_pvc_s50_t2.mp3"
+    },
+    {
+      "term": "rainforest",
+      "file": "grade/lop9/assets/audio/dan-20261228/rainforest.mp3",
+      "source": "C:\\Users\\Admin\\Downloads\\ElevenLabs_2026-12-28T09_37_41_Dan - Friendly, Relaxed & Real_pvc_s50_t2.mp3"
+    },
+    {
+      "term": "coral reef",
+      "file": "grade/lop9/assets/audio/dan-20261228/coral-reef.mp3",
+      "source": "C:\\Users\\Admin\\Downloads\\ElevenLabs_2026-12-28T09_37_46_Dan - Friendly, Relaxed & Real_pvc_s50_t2.mp3"
+    },
+    {
+      "term": "spectacular",
+      "file": "grade/lop9/assets/audio/dan-20261228/spectacular.mp3",
+      "source": "C:\\Users\\Admin\\Downloads\\ElevenLabs_2026-12-28T09_37_50_Dan - Friendly, Relaxed & Real_pvc_s50_t2.mp3"
+    },
+    {
+      "term": "limestone",
+      "file": "grade/lop9/assets/audio/dan-20261228/limestone.mp3",
+      "source": "C:\\Users\\Admin\\Downloads\\ElevenLabs_2026-12-28T09_37_55_Dan - Friendly, Relaxed & Real_pvc_s50_t2.mp3"
+    },
+    {
+      "term": "conservation",
+      "file": "grade/lop9/assets/audio/dan-20261228/conservation.mp3",
+      "source": "C:\\Users\\Admin\\Downloads\\ElevenLabs_2026-12-28T09_37_59_Dan - Friendly, Relaxed & Real_pvc_s50_t2.mp3"
+    },
+    {
+      "term": "itinerary",
+      "file": "grade/lop9/assets/audio/dan-20261228/itinerary.mp3",
+      "source": "C:\\Users\\Admin\\Downloads\\ElevenLabs_2026-12-28T09_38_04_Dan - Friendly, Relaxed & Real_pvc_s50_t2.mp3"
+    },
+    {
+      "term": "destination",
+      "file": "grade/lop9/assets/audio/dan-20261228/destination.mp3",
+      "source": "C:\\Users\\Admin\\Downloads\\ElevenLabs_2026-12-28T09_38_08_Dan - Friendly, Relaxed & Real_pvc_s50_t2.mp3"
+    },
+    {
+      "term": "accommodation",
+      "file": "grade/lop9/assets/audio/dan-20261228/accommodation.mp3",
+      "source": "C:\\Users\\Admin\\Downloads\\ElevenLabs_2026-12-28T09_38_13_Dan - Friendly, Relaxed & Real_pvc_s50_t2.mp3"
+    },
+    {
+      "term": "package holiday",
+      "file": "grade/lop9/assets/audio/dan-20261228/package-holiday.mp3",
+      "source": "C:\\Users\\Admin\\Downloads\\ElevenLabs_2026-12-28T09_38_17_Dan - Friendly, Relaxed & Real_pvc_s50_t2.mp3"
+    },
+    {
+      "term": "tour guide",
+      "file": "grade/lop9/assets/audio/dan-20261228/tour-guide.mp3",
+      "source": "C:\\Users\\Admin\\Downloads\\ElevenLabs_2026-12-28T09_38_21_Dan - Friendly, Relaxed & Real_pvc_s50_t2.mp3"
+    },
+    {
+      "term": "souvenir",
+      "file": "grade/lop9/assets/audio/dan-20261228/souvenir.mp3",
+      "source": "C:\\Users\\Admin\\Downloads\\ElevenLabs_2026-12-28T09_38_25_Dan - Friendly, Relaxed & Real_pvc_s50_t2.mp3"
+    },
+    {
+      "term": "eco-tourism",
+      "file": "grade/lop9/assets/audio/dan-20261228/eco-tourism.mp3",
+      "source": "C:\\Users\\Admin\\Downloads\\ElevenLabs_2026-12-28T09_38_29_Dan - Friendly, Relaxed & Real_pvc_s50_t2.mp3"
+    },
+    {
+      "term": "local cuisine",
+      "file": "grade/lop9/assets/audio/dan-20261228/local-cuisine.mp3",
+      "source": "C:\\Users\\Admin\\Downloads\\ElevenLabs_2026-12-28T09_38_32_Dan - Friendly, Relaxed & Real_pvc_s50_t2.mp3"
+    },
+    {
+      "term": "accent",
+      "file": "grade/lop9/assets/audio/dan-20261228/accent.mp3",
+      "source": "C:\\Users\\Admin\\Downloads\\ElevenLabs_2026-12-28T09_38_48_Dan - Friendly, Relaxed & Real_pvc_s50_t2.mp3"
+    },
+    {
+      "term": "fluency",
+      "file": "grade/lop9/assets/audio/dan-20261228/fluency.mp3",
+      "source": "C:\\Users\\Admin\\Downloads\\ElevenLabs_2026-12-28T09_38_51_Dan - Friendly, Relaxed & Real_pvc_s50_t2.mp3"
+    },
+    {
+      "term": "vocabulary",
+      "file": "grade/lop9/assets/audio/dan-20261228/vocabulary.mp3",
+      "source": "C:\\Users\\Admin\\Downloads\\ElevenLabs_2026-12-28T09_38_56_Dan - Friendly, Relaxed & Real_pvc_s50_t2.mp3"
+    },
+    {
+      "term": "pronunciation",
+      "file": "grade/lop9/assets/audio/dan-20261228/pronunciation.mp3",
+      "source": "C:\\Users\\Admin\\Downloads\\ElevenLabs_2026-12-28T09_39_01_Dan - Friendly, Relaxed & Real_pvc_s50_t2.mp3"
+    },
+    {
+      "term": "official language",
+      "file": "grade/lop9/assets/audio/dan-20261228/official-language.mp3",
+      "source": "C:\\Users\\Admin\\Downloads\\ElevenLabs_2026-12-28T09_39_05_Dan - Friendly, Relaxed & Real_pvc_s50_t2.mp3"
+    },
+    {
+      "term": "bilingual",
+      "file": "grade/lop9/assets/audio/dan-20261228/bilingual.mp3",
+      "source": "C:\\Users\\Admin\\Downloads\\ElevenLabs_2026-12-28T09_39_09_Dan - Friendly, Relaxed & Real_pvc_s50_t2.mp3"
+    },
+    {
+      "term": "mother tongue",
+      "file": "grade/lop9/assets/audio/dan-20261228/mother-tongue.mp3",
+      "source": "C:\\Users\\Admin\\Downloads\\ElevenLabs_2026-12-28T09_39_12_Dan - Friendly, Relaxed & Real_pvc_s50_t2.mp3"
+    },
+    {
+      "term": "communication",
+      "file": "grade/lop9/assets/audio/dan-20261228/communication.mp3",
+      "source": "C:\\Users\\Admin\\Downloads\\ElevenLabs_2026-12-28T09_39_16_Dan - Friendly, Relaxed & Real_pvc_s50_t2.mp3"
+    },
+    {
+      "term": "ocean",
+      "file": "grade/lop9/assets/audio/dan-20261228/ocean.mp3",
+      "source": "C:\\Users\\Admin\\Downloads\\ElevenLabs_2026-12-28T09_39_20_Dan - Friendly, Relaxed & Real_pvc_s50_t2.mp3"
+    },
+    {
+      "term": "continent",
+      "file": "grade/lop9/assets/audio/dan-20261228/continent.mp3",
+      "source": "grade/lop6/assets/audio/dan-20261226/continent.mp3"
+    },
+    {
+      "term": "ecosystem",
+      "file": "grade/lop9/assets/audio/dan-20261228/ecosystem.mp3",
+      "source": "C:\\Users\\Admin\\Downloads\\ElevenLabs_2026-12-28T09_39_25_Dan - Friendly, Relaxed & Real_pvc_s50_t2.mp3"
+    },
+    {
+      "term": "climate change",
+      "file": "grade/lop9/assets/audio/dan-20261228/climate-change.mp3",
+      "source": "C:\\Users\\Admin\\Downloads\\ElevenLabs_2026-12-28T09_39_29_Dan - Friendly, Relaxed & Real_pvc_s50_t2.mp3"
+    },
+    {
+      "term": "wildlife",
+      "file": "grade/lop9/assets/audio/dan-20261228/wildlife.mp3",
+      "source": "C:\\Users\\Admin\\Downloads\\ElevenLabs_2026-12-28T09_39_33_Dan - Friendly, Relaxed & Real_pvc_s50_t2.mp3"
+    },
+    {
+      "term": "natural resource",
+      "file": "grade/lop9/assets/audio/dan-20261228/natural-resource.mp3",
+      "source": "C:\\Users\\Admin\\Downloads\\ElevenLabs_2026-12-28T09_39_37_Dan - Friendly, Relaxed & Real_pvc_s50_t2.mp3"
+    },
+    {
+      "term": "biodiversity",
+      "file": "grade/lop9/assets/audio/dan-20261228/biodiversity.mp3",
+      "source": "C:\\Users\\Admin\\Downloads\\ElevenLabs_2026-12-28T09_39_41_Dan - Friendly, Relaxed & Real_pvc_s50_t2.mp3"
+    },
+    {
+      "term": "polar region",
+      "file": "grade/lop9/assets/audio/dan-20261228/polar-region.mp3",
+      "source": "C:\\Users\\Admin\\Downloads\\ElevenLabs_2026-12-28T09_39_45_Dan - Friendly, Relaxed & Real_pvc_s50_t2.mp3"
+    },
+    {
+      "term": "touchscreen",
+      "file": "grade/lop9/assets/audio/dan-20261228/touchscreen.mp3",
+      "source": "C:\\Users\\Admin\\Downloads\\ElevenLabs_2026-12-28T09_39_58_Dan - Friendly, Relaxed & Real_pvc_s50_t2.mp3"
+    },
+    {
+      "term": "charger",
+      "file": "grade/lop9/assets/audio/dan-20261228/charger.mp3",
+      "source": "C:\\Users\\Admin\\Downloads\\ElevenLabs_2026-12-28T09_40_02_Dan - Friendly, Relaxed & Real_pvc_s50_t2.mp3"
+    },
+    {
+      "term": "tablet",
+      "file": "grade/lop9/assets/audio/dan-20261228/tablet.mp3",
+      "source": "C:\\Users\\Admin\\Downloads\\ElevenLabs_2026-12-28T09_40_06_Dan - Friendly, Relaxed & Real_pvc_s50_t2.mp3"
+    },
+    {
+      "term": "keyboard",
+      "file": "grade/lop9/assets/audio/dan-20261228/keyboard.mp3",
+      "source": "C:\\Users\\Admin\\Downloads\\ElevenLabs_2026-12-28T09_40_10_Dan - Friendly, Relaxed & Real_pvc_s50_t2.mp3"
+    },
+    {
+      "term": "battery life",
+      "file": "grade/lop9/assets/audio/dan-20261228/battery-life.mp3",
+      "source": "C:\\Users\\Admin\\Downloads\\ElevenLabs_2026-12-28T09_40_14_Dan - Friendly, Relaxed & Real_pvc_s50_t2.mp3"
+    },
+    {
+      "term": "portable",
+      "file": "grade/lop9/assets/audio/dan-20261228/portable.mp3",
+      "source": "C:\\Users\\Admin\\Downloads\\ElevenLabs_2026-12-28T09_40_18_Dan - Friendly, Relaxed & Real_pvc_s50_t2.mp3"
+    },
+    {
+      "term": "smartwatch",
+      "file": "grade/lop9/assets/audio/dan-20261228/smartwatch.mp3",
+      "source": "C:\\Users\\Admin\\Downloads\\ElevenLabs_2026-12-28T09_40_22_Dan - Friendly, Relaxed & Real_pvc_s50_t2.mp3"
+    },
+    {
+      "term": "application",
+      "file": "grade/lop9/assets/audio/dan-20261228/application.mp3",
+      "source": "C:\\Users\\Admin\\Downloads\\ElevenLabs_2026-12-28T09_40_26_Dan - Friendly, Relaxed & Real_pvc_s50_t2.mp3"
+    },
+    {
+      "term": "career",
+      "file": "grade/lop9/assets/audio/dan-20261228/career.mp3",
+      "source": "C:\\Users\\Admin\\Downloads\\ElevenLabs_2026-12-28T09_40_30_Dan - Friendly, Relaxed & Real_pvc_s50_t2.mp3"
+    },
+    {
+      "term": "qualification",
+      "file": "grade/lop9/assets/audio/dan-20261228/qualification.mp3",
+      "source": "C:\\Users\\Admin\\Downloads\\ElevenLabs_2026-12-28T09_40_34_Dan - Friendly, Relaxed & Real_pvc_s50_t2.mp3"
+    },
+    {
+      "term": "engineer",
+      "file": "grade/lop9/assets/audio/dan-20261228/engineer.mp3",
+      "source": "C:\\Users\\Admin\\Downloads\\ElevenLabs_2026-12-28T09_40_38_Dan - Friendly, Relaxed & Real_pvc_s50_t2.mp3"
+    },
+    {
+      "term": "architect",
+      "file": "grade/lop9/assets/audio/dan-20261228/architect.mp3",
+      "source": "C:\\Users\\Admin\\Downloads\\ElevenLabs_2026-12-28T09_40_42_Dan - Friendly, Relaxed & Real_pvc_s50_t2.mp3"
+    },
+    {
+      "term": "chef",
+      "file": "grade/lop9/assets/audio/dan-20261228/chef.mp3",
+      "source": "C:\\Users\\Admin\\Downloads\\ElevenLabs_2026-12-28T09_40_46_Dan - Friendly, Relaxed & Real_pvc_s50_t2.mp3"
+    },
+    {
+      "term": "interview",
+      "file": "grade/lop9/assets/audio/dan-20261228/interview.mp3",
+      "source": "C:\\Users\\Admin\\Downloads\\ElevenLabs_2026-12-28T09_40_50_Dan - Friendly, Relaxed & Real_pvc_s50_t2.mp3"
+    },
+    {
+      "term": "strength",
+      "file": "grade/lop9/assets/audio/dan-20261228/strength.mp3",
+      "source": "C:\\Users\\Admin\\Downloads\\ElevenLabs_2026-12-28T09_40_54_Dan - Friendly, Relaxed & Real_pvc_s50_t2.mp3"
+    },
+    {
+      "term": "vocational training",
+      "file": "grade/lop9/assets/audio/dan-20261228/vocational-training.mp3",
+      "source": "C:\\Users\\Admin\\Downloads\\ElevenLabs_2026-12-28T09_40_58_Dan - Friendly, Relaxed & Real_pvc_s50_t2.mp3"
+    }
+  ]
+}
