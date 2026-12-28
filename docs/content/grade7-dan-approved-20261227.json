@@ -1,0 +1,325 @@
+{
+  "provider": "ElevenLabs",
+  "voice": "Dan - Friendly, Relaxed & Real",
+  "model": "Eleven Turbo v2",
+  "speed": 0.7,
+  "stability": 0.95,
+  "reviewedAt": "2026-12-26T19:27:38.163Z",
+  "items": [
+    {
+      "term": "hobby",
+      "file": "grade/lop7/assets/audio/dan-20261227/hobby.mp3",
+      "review": "keep"
+    },
+    {
+      "term": "gardening",
+      "file": "grade/lop7/assets/audio/dan-20261227/gardening.mp3",
+      "review": "keep"
+    },
+    {
+      "term": "collecting coins",
+      "file": "grade/lop7/assets/audio/dan-20261227/collecting-coins.mp3",
+      "review": "keep"
+    },
+    {
+      "term": "making models",
+      "file": "grade/lop7/assets/audio/dan-20261227/making-models.mp3",
+      "review": "keep"
+    },
+    {
+      "term": "building dollhouses",
+      "file": "grade/lop7/assets/audio/dan-20261227/building-dollhouses.mp3",
+      "review": "keep"
+    },
+    {
+      "term": "cycling",
+      "file": "grade/lop7/assets/audio/dan-20261227/cycling.mp3",
+      "review": "keep"
+    },
+    {
+      "term": "taking photos",
+      "file": "grade/lop7/assets/audio/dan-20261227/taking-photos.mp3",
+      "review": "keep"
+    },
+    {
+      "term": "school gate",
+      "file": "grade/lop7/assets/audio/dan-20261227/school-gate.mp3",
+      "review": "keep"
+    },
+    {
+      "term": "classroom",
+      "file": "grade/lop7/assets/audio/dan-20261227/classroom.mp3",
+      "review": "keep"
+    },
+    {
+      "term": "laboratory",
+      "file": "grade/lop7/assets/audio/dan-20261227/laboratory.mp3",
+      "review": "keep"
+    },
+    {
+      "term": "library",
+      "file": "grade/lop7/assets/audio/dan-20261227/library.mp3",
+      "review": "keep"
+    },
+    {
+      "term": "computer room",
+      "file": "grade/lop7/assets/audio/dan-20261227/computer-room.mp3",
+      "review": "keep"
+    },
+    {
+      "term": "playground",
+      "file": "grade/lop7/assets/audio/dan-20261227/playground.mp3",
+      "review": "keep"
+    },
+    {
+      "term": "school uniform",
+      "file": "grade/lop7/assets/audio/dan-20261227/school-uniform.mp3",
+      "review": "keep"
+    },
+    {
+      "term": "entrance examination",
+      "file": "grade/lop7/assets/audio/dan-20261227/entrance-examination.mp3",
+      "review": "keep"
+    },
+    {
+      "term": "traffic light",
+      "file": "grade/lop7/assets/audio/dan-20261227/traffic-light.mp3",
+      "review": "keep"
+    },
+    {
+      "term": "helmet",
+      "file": "grade/lop7/assets/audio/dan-20261227/helmet.mp3",
+      "review": "keep"
+    },
+    {
+      "term": "seat belt",
+      "file": "grade/lop7/assets/audio/dan-20261227/seat-belt.mp3",
+      "review": "keep"
+    },
+    {
+      "term": "pavement",
+      "file": "grade/lop7/assets/audio/dan-20261227/pavement.mp3",
+      "review": "keep"
+    },
+    {
+      "term": "pedestrian",
+      "file": "grade/lop7/assets/audio/dan-20261227/pedestrian.mp3",
+      "review": "keep"
+    },
+    {
+      "term": "zebra crossing",
+      "file": "grade/lop7/assets/audio/dan-20261227/zebra-crossing.mp3",
+      "review": "keep"
+    },
+    {
+      "term": "road sign",
+      "file": "grade/lop7/assets/audio/dan-20261227/road-sign.mp3",
+      "review": "keep"
+    },
+    {
+      "term": "traffic jam",
+      "file": "grade/lop7/assets/audio/dan-20261227/traffic-jam.mp3",
+      "review": "keep"
+    },
+    {
+      "term": "comedy",
+      "file": "grade/lop7/assets/audio/dan-20261227/comedy.mp3",
+      "review": "keep"
+    },
+    {
+      "term": "cartoon",
+      "file": "grade/lop7/assets/audio/dan-20261227/cartoon.mp3",
+      "review": "keep"
+    },
+    {
+      "term": "documentary",
+      "file": "grade/lop7/assets/audio/dan-20261227/documentary.mp3",
+      "review": "keep"
+    },
+    {
+      "term": "actor",
+      "file": "grade/lop7/assets/audio/dan-20261227/actor.mp3",
+      "review": "keep"
+    },
+    {
+      "term": "actress",
+      "file": "grade/lop7/assets/audio/dan-20261227/actress.mp3",
+      "review": "keep"
+    },
+    {
+      "term": "cinema",
+      "file": "grade/lop7/assets/audio/dan-20261227/cinema.mp3",
+      "review": "keep"
+    },
+    {
+      "term": "ticket",
+      "file": "grade/lop7/assets/audio/dan-20261227/ticket.mp3",
+      "review": "keep"
+    },
+    {
+      "term": "gripping",
+      "file": "grade/lop7/assets/audio/dan-20261227/gripping.mp3",
+      "review": "keep"
+    },
+    {
+      "term": "festival",
+      "file": "grade/lop7/assets/audio/dan-20261227/festival.mp3",
+      "review": "keep"
+    },
+    {
+      "term": "parade",
+      "file": "grade/lop7/assets/audio/dan-20261227/parade.mp3",
+      "review": "keep"
+    },
+    {
+      "term": "costume",
+      "file": "grade/lop7/assets/audio/dan-20261227/costume.mp3",
+      "review": "keep"
+    },
+    {
+      "term": "fireworks",
+      "file": "grade/lop7/assets/audio/dan-20261227/fireworks.mp3",
+      "review": "keep"
+    },
+    {
+      "term": "lantern",
+      "file": "grade/lop7/assets/audio/dan-20261227/lantern.mp3",
+      "review": "keep"
+    },
+    {
+      "term": "feast",
+      "file": "grade/lop7/assets/audio/dan-20261227/feast.mp3",
+      "review": "keep"
+    },
+    {
+      "term": "mask",
+      "file": "grade/lop7/assets/audio/dan-20261227/mask.mp3",
+      "review": "keep"
+    },
+    {
+      "term": "celebration",
+      "file": "grade/lop7/assets/audio/dan-20261227/celebration.mp3",
+      "review": "keep"
+    },
+    {
+      "term": "solar panel",
+      "file": "grade/lop7/assets/audio/dan-20261227/solar-panel.mp3",
+      "review": "keep"
+    },
+    {
+      "term": "wind turbine",
+      "file": "grade/lop7/assets/audio/dan-20261227/wind-turbine.mp3",
+      "review": "keep"
+    },
+    {
+      "term": "coal",
+      "file": "grade/lop7/assets/audio/dan-20261227/coal.mp3",
+      "review": "keep"
+    },
+    {
+      "term": "oil",
+      "file": "grade/lop7/assets/audio/dan-20261227/oil.mp3",
+      "review": "keep"
+    },
+    {
+      "term": "light bulb",
+      "file": "grade/lop7/assets/audio/dan-20261227/light-bulb.mp3",
+      "review": "keep"
+    },
+    {
+      "term": "electricity",
+      "file": "grade/lop7/assets/audio/dan-20261227/electricity.mp3",
+      "review": "keep"
+    },
+    {
+      "term": "renewable energy",
+      "file": "grade/lop7/assets/audio/dan-20261227/renewable-energy.mp3",
+      "review": "keep"
+    },
+    {
+      "term": "non-renewable energy",
+      "file": "grade/lop7/assets/audio/dan-20261227/non-renewable-energy.mp3",
+      "review": "keep"
+    },
+    {
+      "term": "electric car",
+      "file": "grade/lop7/assets/audio/dan-20261227/electric-car.mp3",
+      "review": "keep"
+    },
+    {
+      "term": "flying car",
+      "file": "grade/lop7/assets/audio/dan-20261227/flying-car.mp3",
+      "review": "keep"
+    },
+    {
+      "term": "spaceship",
+      "file": "grade/lop7/assets/audio/dan-20261227/spaceship.mp3",
+      "review": "keep"
+    },
+    {
+      "term": "helicopter",
+      "file": "grade/lop7/assets/audio/dan-20261227/helicopter.mp3",
+      "review": "keep"
+    },
+    {
+      "term": "boat",
+      "file": "grade/lop7/assets/audio/dan-20261227/boat.mp3",
+      "review": "keep"
+    },
+    {
+      "term": "train",
+      "file": "grade/lop7/assets/audio/dan-20261227/train.mp3",
+      "review": "keep"
+    },
+    {
+      "term": "passenger",
+      "file": "grade/lop7/assets/audio/dan-20261227/passenger.mp3",
+      "review": "keep"
+    },
+    {
+      "term": "driverless",
+      "file": "grade/lop7/assets/audio/dan-20261227/driverless.mp3",
+      "review": "keep"
+    },
+    {
+      "term": "kangaroo",
+      "file": "grade/lop7/assets/audio/dan-20261227/kangaroo.mp3",
+      "review": "keep"
+    },
+    {
+      "term": "koala",
+      "file": "grade/lop7/assets/audio/dan-20261227/koala.mp3",
+      "review": "keep"
+    },
+    {
+      "term": "castle",
+      "file": "grade/lop7/assets/audio/dan-20261227/castle.mp3",
+      "review": "keep"
+    },
+    {
+      "term": "island",
+      "file": "grade/lop7/assets/audio/dan-20261227/island.mp3",
+      "review": "keep"
+    },
+    {
+      "term": "coast",
+      "file": "grade/lop7/assets/audio/dan-20261227/coast.mp3",
+      "review": "keep"
+    },
+    {
+      "term": "tower",
+      "file": "grade/lop7/assets/audio/dan-20261227/tower.mp3",
+      "review": "keep"
+    },
+    {
+      "term": "landmark",
+      "file": "grade/lop7/assets/audio/dan-20261227/landmark.mp3",
+      "review": "keep"
+    },
+    {
+      "term": "native speaker",
+      "file": "grade/lop7/assets/audio/dan-20261227/native-speaker.mp3",
+      "review": "keep"
+    }
+  ]
+}
