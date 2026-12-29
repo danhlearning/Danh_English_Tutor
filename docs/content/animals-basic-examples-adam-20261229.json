@@ -1,0 +1,366 @@
+{
+  "provider": "ElevenLabs",
+  "voice": "Adam - Dominant, Firm",
+  "model": "Eleven Turbo v2",
+  "speed": 0.7,
+  "review": "approved",
+  "items": [
+    {
+      "animal": "dog",
+      "sentence": "The dog is friendly.",
+      "audio": "grade/lop2/assets/audio/animals-examples-adam-20261229/dog.mp3",
+      "source": "ElevenLabs_2026-12-29T09_04_28_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "sha256": "40a9e338d0b2b07656f4d8f5a41d73248c6e10a30fbc339b620203a2e396a01c"
+    },
+    {
+      "animal": "cat",
+      "sentence": "The cat is cute.",
+      "audio": "grade/lop2/assets/audio/animals-examples-adam-20261229/cat.mp3",
+      "source": "ElevenLabs_2026-12-29T09_04_34_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "sha256": "d8695adc957b907e1f24009f7f876e69d87293f43e96d721a6721eb1dc1b9756"
+    },
+    {
+      "animal": "mouse",
+      "sentence": "The mouse is small.",
+      "audio": "grade/lop2/assets/audio/animals-examples-adam-20261229/mouse.mp3",
+      "source": "ElevenLabs_2026-12-29T09_04_40_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "sha256": "822fb6623444c49c0871448a5c6f05be25f86c96da3cecce4d15bda57f905923"
+    },
+    {
+      "animal": "rabbit",
+      "sentence": "The rabbit is fast.",
+      "audio": "grade/lop2/assets/audio/animals-examples-adam-20261229/rabbit.mp3",
+      "source": "ElevenLabs_2026-12-29T09_04_45_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "sha256": "936ba962194d5cd41ed3d73faec6d48d6a293c1db273842f416a24fe550573ef"
+    },
+    {
+      "animal": "hamster",
+      "sentence": "The hamster is small.",
+      "audio": "grade/lop2/assets/audio/animals-examples-adam-20261229/hamster.mp3",
+      "source": "ElevenLabs_2026-12-29T09_04_50_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "sha256": "800b56f1ee700d5395eefe6697f5fb86635b09e68b6c9f4f64b1abbf38df54f4"
+    },
+    {
+      "animal": "fox",
+      "sentence": "The fox is quick.",
+      "audio": "grade/lop2/assets/audio/animals-examples-adam-20261229/fox.mp3",
+      "source": "ElevenLabs_2026-12-29T09_04_55_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "sha256": "7168d9a83ba0ad8c9f13f59ebf7ca4cb6f7e083e471ec510e6eb6ed737153b23"
+    },
+    {
+      "animal": "bear",
+      "sentence": "The bear is big.",
+      "audio": "grade/lop2/assets/audio/animals-examples-adam-20261229/bear.mp3",
+      "source": "ElevenLabs_2026-12-29T09_05_00_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "sha256": "1d841f5d0540b960daf8206db3e5c53418680c784d4d3554f5228df70ac6123c"
+    },
+    {
+      "animal": "panda",
+      "sentence": "The panda is black and white.",
+      "audio": "grade/lop2/assets/audio/animals-examples-adam-20261229/panda.mp3",
+      "source": "ElevenLabs_2026-12-29T09_05_05_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "sha256": "c3f1926b6076123b1d64543e92d07ceaa49e7fefb57958e340fc4df107ad9d40"
+    },
+    {
+      "animal": "tiger",
+      "sentence": "The tiger is strong.",
+      "audio": "grade/lop2/assets/audio/animals-examples-adam-20261229/tiger.mp3",
+      "source": "ElevenLabs_2026-12-29T09_05_10_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "sha256": "25c90c295cfc823317c9537df798cd844a1dd4f8bf04f2e20261c10407599bcc"
+    },
+    {
+      "animal": "lion",
+      "sentence": "The lion is big.",
+      "audio": "grade/lop2/assets/audio/animals-examples-adam-20261229/lion.mp3",
+      "source": "ElevenLabs_2026-12-29T09_05_15_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "sha256": "1bdcb4d45810849e4b7c317d2050a9318f887c7c0f2a9a05d0cde53021363b36"
+    },
+    {
+      "animal": "cow",
+      "sentence": "The cow is big.",
+      "audio": "grade/lop2/assets/audio/animals-examples-adam-20261229/cow.mp3",
+      "source": "ElevenLabs_2026-12-29T09_05_26_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "sha256": "36a58888b1854a9d5a07442493fd86110d75c3816a21eccb66b06d9f8f45c438"
+    },
+    {
+      "animal": "pig",
+      "sentence": "The pig is pink.",
+      "audio": "grade/lop2/assets/audio/animals-examples-adam-20261229/pig.mp3",
+      "source": "ElevenLabs_2026-12-29T09_05_31_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "sha256": "c8af5a781af53bfe83ffe96b2622d97e810f3ee6e29fc2df402edf814f3e1233"
+    },
+    {
+      "animal": "frog",
+      "sentence": "The frog is green.",
+      "audio": "grade/lop2/assets/audio/animals-examples-adam-20261229/frog.mp3",
+      "source": "ElevenLabs_2026-12-29T09_05_36_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "sha256": "2ad3c22dff47667022f8f1e58a31bddf443dc6efd626a627af0c30cce415183f"
+    },
+    {
+      "animal": "monkey",
+      "sentence": "The monkey is funny.",
+      "audio": "grade/lop2/assets/audio/animals-examples-adam-20261229/monkey.mp3",
+      "source": "ElevenLabs_2026-12-29T09_05_41_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "sha256": "2e6e5f3b82ae63e0d804aba5b6d689327e2d5991d0781e486ca3c36217cb5ec7"
+    },
+    {
+      "animal": "chicken",
+      "sentence": "The chicken is small.",
+      "audio": "grade/lop2/assets/audio/animals-examples-adam-20261229/chicken.mp3",
+      "source": "ElevenLabs_2026-12-29T09_05_46_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "sha256": "16bbc6504db037cda36cbd52fec0dc37300d9436b92e952dbc111c4c6dd26f55"
+    },
+    {
+      "animal": "duck",
+      "sentence": "The duck is white.",
+      "audio": "grade/lop2/assets/audio/animals-examples-adam-20261229/duck.mp3",
+      "source": "ElevenLabs_2026-12-29T09_05_51_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "sha256": "de079bb14565733da4672169f9382b44fe1c7f160d52c0b624771376c382cf53"
+    },
+    {
+      "animal": "bird",
+      "sentence": "The bird is small.",
+      "audio": "grade/lop2/assets/audio/animals-examples-adam-20261229/bird.mp3",
+      "source": "ElevenLabs_2026-12-29T09_05_56_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "sha256": "c4ae202621df3eef58a3bfee258153b22d5b9fef6e8069294595a8a2350ba0bd"
+    },
+    {
+      "animal": "eagle",
+      "sentence": "The eagle is strong.",
+      "audio": "grade/lop2/assets/audio/animals-examples-adam-20261229/eagle.mp3",
+      "source": "ElevenLabs_2026-12-29T09_06_02_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "sha256": "fce5219d89c91e62448d2d64c6861457a682ae405e42895bf75c0b5a8e514b40"
+    },
+    {
+      "animal": "owl",
+      "sentence": "The owl is quiet.",
+      "audio": "grade/lop2/assets/audio/animals-examples-adam-20261229/owl.mp3",
+      "source": "ElevenLabs_2026-12-29T09_06_08_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "sha256": "b643a9f48c836ae731e64182de523df0e59608bb4b010447331510f976a3c0b3"
+    },
+    {
+      "animal": "penguin",
+      "sentence": "The penguin is black and white.",
+      "audio": "grade/lop2/assets/audio/animals-examples-adam-20261229/penguin.mp3",
+      "source": "ElevenLabs_2026-12-29T09_06_13_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "sha256": "1f426dcf48a1aba6d26dd0be27e89b5fcd52b79525987aee518a5e49cc670e57"
+    },
+    {
+      "animal": "bat",
+      "sentence": "The bat is small.",
+      "audio": "grade/lop2/assets/audio/animals-examples-adam-20261229/bat.mp3",
+      "source": "ElevenLabs_2026-12-29T09_06_23_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "sha256": "36ae1ebb5324d9193d3e074af90b5afdc486e1a06c45754f76b69f6bac330016"
+    },
+    {
+      "animal": "wolf",
+      "sentence": "The wolf is gray.",
+      "audio": "grade/lop2/assets/audio/animals-examples-adam-20261229/wolf.mp3",
+      "source": "ElevenLabs_2026-12-29T09_06_28_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "sha256": "cd49a666d1295b580d5c35fad27568fe9c5c5348ec3330beb56a0a075694ff9a"
+    },
+    {
+      "animal": "horse",
+      "sentence": "The horse is fast.",
+      "audio": "grade/lop2/assets/audio/animals-examples-adam-20261229/horse.mp3",
+      "source": "ElevenLabs_2026-12-29T09_06_33_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "sha256": "298f84aac5c348fd8d7007f70a1c9518eb4319e24bdee254665e0586a26510d5"
+    },
+    {
+      "animal": "zebra",
+      "sentence": "The zebra is black and white.",
+      "audio": "grade/lop2/assets/audio/animals-examples-adam-20261229/zebra.mp3",
+      "source": "ElevenLabs_2026-12-29T09_06_38_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "sha256": "f114fcea0a0f41ea726c685e799fe30092d62a073fbd7543a28e494f3f041d4f"
+    },
+    {
+      "animal": "giraffe",
+      "sentence": "The giraffe is tall.",
+      "audio": "grade/lop2/assets/audio/animals-examples-adam-20261229/giraffe.mp3",
+      "source": "ElevenLabs_2026-12-29T09_06_44_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "sha256": "50b779001787292164df9763d129632121f3ee8e07365332043f61ec0cf41bad"
+    },
+    {
+      "animal": "elephant",
+      "sentence": "The elephant is big.",
+      "audio": "grade/lop2/assets/audio/animals-examples-adam-20261229/elephant.mp3",
+      "source": "ElevenLabs_2026-12-29T09_06_49_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "sha256": "6f4ca12874303d38202eb7ad0d250cd26770bc9289f074110898f5b7eea881b4"
+    },
+    {
+      "animal": "rhino",
+      "sentence": "The rhino is strong.",
+      "audio": "grade/lop2/assets/audio/animals-examples-adam-20261229/rhino.mp3",
+      "source": "ElevenLabs_2026-12-29T09_06_54_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "sha256": "e5999004a731c3c393733d85e5ef8ec454f2561dd2d2efb44cbdffa38af9b6a1"
+    },
+    {
+      "animal": "hippo",
+      "sentence": "The hippo is big.",
+      "audio": "grade/lop2/assets/audio/animals-examples-adam-20261229/hippo.mp3",
+      "source": "ElevenLabs_2026-12-29T09_06_59_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "sha256": "e0ed2fc675a6d3129b01269ee86235fec90f590b64cf3ca04b1d690862eb48c1"
+    },
+    {
+      "animal": "crocodile",
+      "sentence": "The crocodile is long.",
+      "audio": "grade/lop2/assets/audio/animals-examples-adam-20261229/crocodile.mp3",
+      "source": "ElevenLabs_2026-12-29T09_07_04_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "sha256": "a85a256910d81d49eec33d1e534c50d303b1906d111084b1f4804c67cd29ca22"
+    },
+    {
+      "animal": "snake",
+      "sentence": "The snake is long.",
+      "audio": "grade/lop2/assets/audio/animals-examples-adam-20261229/snake.mp3",
+      "source": "ElevenLabs_2026-12-29T09_07_09_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "sha256": "a17fd70b9f9de38848880ffa9eee83b69ba1e93440112accfaa1de1f65131892"
+    },
+    {
+      "animal": "turtle",
+      "sentence": "The turtle is slow.",
+      "audio": "grade/lop2/assets/audio/animals-examples-adam-20261229/turtle.mp3",
+      "source": "ElevenLabs_2026-12-29T09_07_19_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "sha256": "c11ac7045cb4a2e4c191b10265625536b1e70fdba64d160c496cf2d87b662e9f"
+    },
+    {
+      "animal": "whale",
+      "sentence": "The whale is big.",
+      "audio": "grade/lop2/assets/audio/animals-examples-adam-20261229/whale.mp3",
+      "source": "ElevenLabs_2026-12-29T09_07_24_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "sha256": "1808872e8c303019661162c4f8d8782f811796c17a2f4dbe47c01ae606d09fc7"
+    },
+    {
+      "animal": "dolphin",
+      "sentence": "The dolphin is fast.",
+      "audio": "grade/lop2/assets/audio/animals-examples-adam-20261229/dolphin.mp3",
+      "source": "ElevenLabs_2026-12-29T09_07_29_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "sha256": "20100f9ba4c06213b9725027712094b67cd302856f8e2aa149a44ca93465baf6"
+    },
+    {
+      "animal": "seal",
+      "sentence": "The seal is cute.",
+      "audio": "grade/lop2/assets/audio/animals-examples-adam-20261229/seal.mp3",
+      "source": "ElevenLabs_2026-12-29T09_07_34_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "sha256": "1c1615da91312dba670ec6ff38b0db9dea347de2a823fea21780ba54a0c4761a"
+    },
+    {
+      "animal": "fish",
+      "sentence": "The fish is small.",
+      "audio": "grade/lop2/assets/audio/animals-examples-adam-20261229/fish.mp3",
+      "source": "ElevenLabs_2026-12-29T09_07_39_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "sha256": "8bcad01eb8976f75f9e616d299195bc4d2dbd846db12143f45cd38fd136a89d4"
+    },
+    {
+      "animal": "shark",
+      "sentence": "The shark is big.",
+      "audio": "grade/lop2/assets/audio/animals-examples-adam-20261229/shark.mp3",
+      "source": "ElevenLabs_2026-12-29T09_07_44_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "sha256": "8872aa19f5f3d44bf268eae2170409a0b48fa67b0ddf854eb7c8829fcf74a588"
+    },
+    {
+      "animal": "octopus",
+      "sentence": "The octopus is soft.",
+      "audio": "grade/lop2/assets/audio/animals-examples-adam-20261229/octopus.mp3",
+      "source": "ElevenLabs_2026-12-29T09_07_49_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "sha256": "0a962b5b179d997a23f9a52777f1342b1241e4aac0a1c0c18a1816ab5108dfcf"
+    },
+    {
+      "animal": "crab",
+      "sentence": "The crab is small.",
+      "audio": "grade/lop2/assets/audio/animals-examples-adam-20261229/crab.mp3",
+      "source": "ElevenLabs_2026-12-29T09_07_54_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "sha256": "65d6e6d0da7ffbb3fa86a5029479bbb0af06f264afdd28580e21c00197eeefb7"
+    },
+    {
+      "animal": "butterfly",
+      "sentence": "The butterfly is pretty.",
+      "audio": "grade/lop2/assets/audio/animals-examples-adam-20261229/butterfly.mp3",
+      "source": "ElevenLabs_2026-12-29T09_07_59_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "sha256": "bac6b02f889d90a9819a6e612aaff8ecb8d523fc546d9d9abddbe88ffb6bddcc"
+    },
+    {
+      "animal": "bee",
+      "sentence": "The bee is small.",
+      "audio": "grade/lop2/assets/audio/animals-examples-adam-20261229/bee.mp3",
+      "source": "ElevenLabs_2026-12-29T09_08_04_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "sha256": "5bac52f0726184e567e789211cc1c6b5fe7b9e94f1a85f6c63ec9069faf58c04"
+    },
+    {
+      "animal": "ant",
+      "sentence": "The ant is tiny.",
+      "audio": "grade/lop2/assets/audio/animals-examples-adam-20261229/ant.mp3",
+      "source": "ElevenLabs_2026-12-29T09_08_14_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "sha256": "7f24af607eb0f9e95c26fa3881131392d7d49c168917e8234d8ec0314e7884fd"
+    },
+    {
+      "animal": "spider",
+      "sentence": "The spider is small.",
+      "audio": "grade/lop2/assets/audio/animals-examples-adam-20261229/spider.mp3",
+      "source": "ElevenLabs_2026-12-29T09_08_19_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "sha256": "db660b27463629e78975e714e042693ecb032e69cd33d3ca3880a5b9ce8e8e7b"
+    },
+    {
+      "animal": "kangaroo",
+      "sentence": "The kangaroo is fast.",
+      "audio": "grade/lop2/assets/audio/animals-examples-adam-20261229/kangaroo.mp3",
+      "source": "ElevenLabs_2026-12-29T09_08_24_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "sha256": "7a96d609e2e62f9ecafdcd65bea427e14ff7355b089102c250e56b8419f32499"
+    },
+    {
+      "animal": "camel",
+      "sentence": "The camel is tall.",
+      "audio": "grade/lop2/assets/audio/animals-examples-adam-20261229/camel.mp3",
+      "source": "ElevenLabs_2026-12-29T09_08_29_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "sha256": "320494aca03a8882618df0966a7cab7826d80cb86b67e7511891a0f4330a0d9c"
+    },
+    {
+      "animal": "sheep",
+      "sentence": "The sheep is white.",
+      "audio": "grade/lop2/assets/audio/animals-examples-adam-20261229/sheep.mp3",
+      "source": "ElevenLabs_2026-12-29T09_08_34_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "sha256": "03ebdd015d801da4ac3b9cae3812883a7581c96448ec09c866383df3895c91c8"
+    },
+    {
+      "animal": "goat",
+      "sentence": "The goat is small.",
+      "audio": "grade/lop2/assets/audio/animals-examples-adam-20261229/goat.mp3",
+      "source": "ElevenLabs_2026-12-29T09_08_40_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "sha256": "36a1cbf7d4cf4c687a1d6af4adbc9152f2a317f524e5c0d0bbe5fd5f8d2808f9"
+    },
+    {
+      "animal": "deer",
+      "sentence": "The deer is fast.",
+      "audio": "grade/lop2/assets/audio/animals-examples-adam-20261229/deer.mp3",
+      "source": "ElevenLabs_2026-12-29T09_08_45_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "sha256": "6829fdc471a7382fbc5fe535a0a5b26e418d27c9ff310e0f37931bca6c36d598"
+    },
+    {
+      "animal": "squirrel",
+      "sentence": "The squirrel is small.",
+      "audio": "grade/lop2/assets/audio/animals-examples-adam-20261229/squirrel.mp3",
+      "source": "ElevenLabs_2026-12-29T09_08_53_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "sha256": "b0e319af9b7f4e23537180e538535db8c6f15a665c738550d7600be375def08e"
+    },
+    {
+      "animal": "snail",
+      "sentence": "The snail is slow.",
+      "audio": "grade/lop2/assets/audio/animals-examples-adam-20261229/snail.mp3",
+      "source": "ElevenLabs_2026-12-29T09_08_58_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "sha256": "0e11dfbbe29699b5c30342a17e83640acc9d5e62efd6e5a6a512345e59d258f7"
+    },
+    {
+      "animal": "koala",
+      "sentence": "The koala is cute.",
+      "audio": "grade/lop2/assets/audio/animals-examples-adam-20261229/koala.mp3",
+      "source": "ElevenLabs_2026-12-29T09_09_03_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "sha256": "fd271d3265fc62c2d706bef1bcfad3042bf2781d3895bdf82262cc773dbffce6"
+    },
+    {
+      "animal": "goose",
+      "sentence": "The goose is white.",
+      "audio": "grade/lop2/assets/audio/animals-examples-adam-20261229/goose.mp3",
+      "source": "ElevenLabs_2026-12-29T09_09_09_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "sha256": "8ee82e505cd046231480766a04eef5d70aca2eca6461e7a85a6f042018f60ca9"
+    }
+  ]
+}

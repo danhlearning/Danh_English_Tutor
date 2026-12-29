@@ -55,7 +55,11 @@
       card.style.setProperty('--color-swatch', item.hex || '#90a4ae');
       card.innerHTML = `<div class="real-obj-wrapper">${item.icon}</div>
         <h3 class="word-title">${item.name}</h3><p class="phonetic">${item.ipa}</p>
-        <p class="meaning">${item.meaning}</p><div class="example-box"><span>${item.example}</span><p lang="en">${item.sentence}</p></div>`;
+        <p class="meaning">${item.meaning}</p><div class="example-box"><span>${item.example}</span><button type="button" class="color-example" lang="en"></button></div>`;
+      const example = card.querySelector('.color-example');
+      example.textContent = item.sentence;
+      example.setAttribute('aria-label', `Nghe câu: ${item.sentence}`);
+      example.addEventListener('click', () => window.DanhAnswerSpeech.listen(item.sentence));
       grid.append(card);
     }
   }

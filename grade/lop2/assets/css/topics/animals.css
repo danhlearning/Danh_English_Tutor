@@ -159,6 +159,15 @@
     box-shadow: 0 2px 4px rgba(0,0,0,0.05);
   }
 
+  .animal-example {
+    border: 0;
+    cursor: pointer;
+    font-family: inherit;
+  }
+
+  .animal-example i { text-decoration: underline; }
+  .animal-example:focus-visible { outline: 3px solid #176d8a; outline-offset: 3px; }
+
   .audio-btn {
     background: white;
     color: #2D3748;

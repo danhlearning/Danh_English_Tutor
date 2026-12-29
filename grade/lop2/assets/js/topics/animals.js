@@ -301,11 +301,19 @@ const speechTimeoutMs = window.DanhYoungSpeech.timeoutFor();
         <div class="word-title">${name}</div>
         <div class="phonetic">${item.cardIpa || item.ipa}</div>
         <div class="meaning">${item.meaning}</div>
-        <div class="example-box">
-          <b>Ví dụ:</b> <i>"The ${name.toLowerCase()} is cute."</i>
-        </div>
+        <button type="button" class="example-box animal-example">
+          <b>Ví dụ:</b> <i lang="en"></i>
+        </button>
         <button class="audio-btn" onclick="speak('${name}')">🔊</button>
       `;
+      const example = card.querySelector('.animal-example');
+      const sentence = window.DanhAnimalExamples.sentences[name.toLowerCase()];
+      example.querySelector('i').textContent = sentence;
+      example.setAttribute('aria-label', `Nghe câu: ${sentence}`);
+      example.addEventListener('click', () => {
+        stopSpeech();
+        window.DanhAnswerSpeech.listen(sentence);
+      });
       grid.appendChild(card);
     });
   }

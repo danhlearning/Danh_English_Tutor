@@ -1,0 +1,135 @@
+{
+  "provider": "ElevenLabs",
+  "voice": "Adam - Dominant, Firm",
+  "model": "Eleven Turbo v2",
+  "speed": 0.7,
+  "items": [
+    {
+      "id": "red",
+      "animal": "red",
+      "term": "It is a red apple.",
+      "meaning": "Màu đỏ",
+      "recording": "grade/lop2/assets/audio/colors-examples-adam-20261229/red.mp3",
+      "source": "ElevenLabs_2026-12-29T11_03_46_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "sha256": "52c50744f8f162b8c9844af1f6ff5e8ae2a2fffd4d0f664356eae21b5eac4db1"
+    },
+    {
+      "id": "blue",
+      "animal": "blue",
+      "term": "The umbrella is blue.",
+      "meaning": "Màu xanh dương",
+      "recording": "grade/lop2/assets/audio/colors-examples-adam-20261229/blue.mp3",
+      "source": "ElevenLabs_2026-12-29T11_03_51_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "sha256": "9e2fda76ca157c03dc24349f216a39391849cfde7f421ff03e6cdf55f78d01d0"
+    },
+    {
+      "id": "yellow",
+      "animal": "yellow",
+      "term": "I have a yellow banana.",
+      "meaning": "Màu vàng",
+      "recording": "grade/lop2/assets/audio/colors-examples-adam-20261229/yellow.mp3",
+      "source": "ElevenLabs_2026-12-29T11_03_57_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "sha256": "a9806d4b6f01bf66c5e706953ac6ab6bbfca20722bf42ec13260198801dd57ed"
+    },
+    {
+      "id": "green",
+      "animal": "green",
+      "term": "The leaf is green.",
+      "meaning": "Màu xanh lá",
+      "recording": "grade/lop2/assets/audio/colors-examples-adam-20261229/green.mp3",
+      "source": "ElevenLabs_2026-12-29T11_04_02_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "sha256": "15bae9b5be1102ce9e3ff288f7a43a1abb7bdff0050a3ef68ab1436f56821a2e"
+    },
+    {
+      "id": "orange",
+      "animal": "orange",
+      "term": "It is an orange fruit.",
+      "meaning": "Màu cam",
+      "recording": "grade/lop2/assets/audio/colors-examples-adam-20261229/orange.mp3",
+      "source": "ElevenLabs_2026-12-29T11_04_07_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "sha256": "42a3d6e58cb4660dabade7b68deed5aa27af6020e7efcaaacd88f44cbb501f9f"
+    },
+    {
+      "id": "purple",
+      "animal": "purple",
+      "term": "The grapes are purple.",
+      "meaning": "Màu tím",
+      "recording": "grade/lop2/assets/audio/colors-examples-adam-20261229/purple.mp3",
+      "source": "ElevenLabs_2026-12-29T11_04_12_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "sha256": "1bc4444ff4cad7e9d9f48e95bd87c60af7ff095166c27b8509fda0e3f367ae5e"
+    },
+    {
+      "id": "pink",
+      "animal": "pink",
+      "term": "I like the pink flower.",
+      "meaning": "Màu hồng",
+      "recording": "grade/lop2/assets/audio/colors-examples-adam-20261229/pink.mp3",
+      "source": "ElevenLabs_2026-12-29T11_04_17_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "sha256": "f0b368387167b9f7cb46cc62c7ca96a1424653182bcd14f262b0723657e0542e"
+    },
+    {
+      "id": "black",
+      "animal": "black",
+      "term": "The cat is black.",
+      "meaning": "Màu đen",
+      "recording": "grade/lop2/assets/audio/colors-examples-adam-20261229/black.mp3",
+      "source": "ElevenLabs_2026-12-29T11_04_22_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "sha256": "5f17cbe9ec9f8722a35695851e90a00459154468788e79a79c0dd47fe2590c0e"
+    },
+    {
+      "id": "white",
+      "animal": "white",
+      "term": "The dog is white.",
+      "meaning": "Màu trắng",
+      "recording": "grade/lop2/assets/audio/colors-examples-adam-20261229/white.mp3",
+      "source": "ElevenLabs_2026-12-29T11_04_27_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "sha256": "17771f9e9333a0b21d330e5820b565e7630cdd0a7eca5ae71080a53014201b58"
+    },
+    {
+      "id": "gray",
+      "animal": "gray",
+      "term": "It is a gray elephant.",
+      "meaning": "Màu xám",
+      "recording": "grade/lop2/assets/audio/colors-examples-adam-20261229/gray.mp3",
+      "source": "ElevenLabs_2026-12-29T11_04_32_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "sha256": "6b7a5c86e7b4f732001df2846ba5e4d34c7eb24d76b528d238d6e1e51d7ef4fc"
+    },
+    {
+      "id": "silver",
+      "animal": "silver",
+      "term": "The watch is silver.",
+      "meaning": "Màu bạc",
+      "recording": "grade/lop2/assets/audio/colors-examples-adam-20261229/silver.mp3",
+      "source": "ElevenLabs_2026-12-29T11_04_37_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "sha256": "78cbba097a9faaacdf12178ed74ceecbe896ffd80d7358dbea03a9e91fab017c"
+    },
+    {
+      "id": "brown",
+      "animal": "brown",
+      "term": "It is a brown bear.",
+      "meaning": "Màu nâu",
+      "recording": "grade/lop2/assets/audio/colors-examples-adam-20261229/brown.mp3",
+      "source": "ElevenLabs_2026-12-29T11_04_42_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "sha256": "249c80bb675e3fc903be2c95e76cd1167a43596971298bbced9e785df6993f30"
+    },
+    {
+      "id": "transparent",
+      "animal": "transparent",
+      "term": "The glass bottle is transparent.",
+      "meaning": "Trong suốt",
+      "recording": "grade/lop2/assets/audio/colors-examples-adam-20261229/transparent.mp3",
+      "source": "ElevenLabs_2026-12-29T11_04_47_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "sha256": "65c0fd89be336af0c72056ef3b32e3beed8d0de8f89dd091106ec8e5f372b173"
+    },
+    {
+      "id": "peach",
+      "animal": "peach",
+      "term": "The dress is peach.",
+      "meaning": "màu cam đào",
+      "recording": "grade/lop2/assets/audio/colors-examples-adam-20261229/peach.mp3",
+      "source": "ElevenLabs_2026-12-29T11_04_52_Adam - Dominant, Firm_pre_s50_t2.mp3",
+      "sha256": "37dc36b43a1897c97bedffb283bb833935af5c6b2d8399d30c46c68e5c89cbf2"
+    }
+  ],
+  "review": "approved"
+}

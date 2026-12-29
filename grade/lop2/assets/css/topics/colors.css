@@ -443,3 +443,6 @@ body.grade2-topic.colors-pencil header h1{color:#376c5b;text-shadow:1px 1px 0 #f
 body.grade2-topic.colors-pencil .g2-main-nav .nav-btn.active{background:#3c7a67!important;color:#fff}
 body.grade2-topic.colors-pencil :is(.g2-page-links a,.g2-game-choice,.tab-content){border-color:#cfbf9f}
 body.grade2-topic.colors-pencil :is(.tab-content>h2,#game-count h2){color:#376c5b!important}
+
+.color-example { display: block; font: inherit; color: inherit; background: transparent; border: 0; padding: 4px 0; text-align: left; text-decoration: underline; cursor: pointer; }
+.color-example:focus-visible { outline: 3px solid #176d8a; outline-offset: 3px; }
