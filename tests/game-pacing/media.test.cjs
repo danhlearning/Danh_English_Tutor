@@ -3,41 +3,41 @@ const fs = require('node:fs'), vm = require('node:vm');
 const source = fs.readFileSync('shared/learner-profile.js', 'utf8');
 const code = source.slice(source.indexOf('  const answerSpeechEnabled='), source.indexOf('  const memory ='));
 const flush = async () => { for (let i=0;i<12;i++) await new Promise(r=>setTimeout(r,2)); };
-function setup({playing=true, saveData=false, muted=false, fail=false, hold=false, blocked=false, size=128, page='grade/lop2/gsunit8.html'}={}) {
+function setup({playing=true, saveData=false, muted=false, fail=false, hold=false, blocked=false, neverStart=false, stalledSpeech=false, fastStartTimeout=false, size=128, page='grade/lop2/gsunit8.html'}={}) {
   const requests=[], audio=[], events=[], revoked=[], windowEvents={}, documentEvents={};
   const surface={closest:()=>null,getClientRects:()=>[{}]};
   const document={hidden:false,baseURI:new URL(page,'https://lesson.test/').href,documentElement:{dataset:{}},querySelectorAll:()=>playing?[surface]:[],
     addEventListener:(name,fn)=>{(documentEvents[name] ||= []).push(fn);},dispatchEvent:e=>events.push(e.detail)};
-  class Media { constructor(src){this.src=src;this.volume=1;audio.push(this);}play(){this.onplaying?.();return hold?new Promise((resolve,reject)=>this.reject=reject):Promise.resolve();}pause(){this.paused=true;}removeAttribute(){this.src='';}load(){} }
+  class Media { constructor(src){this.src=src;this.volume=1;audio.push(this);}play(){if(!neverStart)this.onplaying?.();return hold?new Promise((resolve,reject)=>this.reject=reject):Promise.resolve();}pause(){this.paused=true;}removeAttribute(){this.src='';}load(){} }
   class MediaURL extends URL { static createObjectURL(){return 'blob:lesson-'+Math.random();}static revokeObjectURL(url){revoked.push(url);} }
   const window={DanhLearningEffects:{soundEnabled:()=>!muted},DanhYoungSpeech:{configure:u=>{u.rate=window.DanhGameFlow.isPlaying()?.95:.5;}},
-    speechSynthesis:{getVoices:()=>[{lang:'en-GB'}],cancel(){},speak(u){window.utterance=u;u.onend?.();}},SpeechSynthesisUtterance:function(text){this.text=text;},
+    speechSynthesis:{getVoices:()=>[{lang:'en-GB'}],cancelled:0,cancel(){this.cancelled++;},speak(u){window.utterance=u;if(!stalledSpeech)u.onend?.();}},SpeechSynthesisUtterance:function(text){this.text=text;},
     addEventListener:(name,fn)=>{(windowEvents[name] ||= []).push(fn);}};
   const navigator={onLine:true,connection:{saveData,addEventListener(){}}};
   const network={blocked};
   const ctx={window,document,navigator,URL:MediaURL,base:new URL('https://lesson.test/'),Audio:Media,Image:class{decode(){return Promise.resolve();}},Blob,AbortController,
     CustomEvent:class{constructor(type,{detail}){this.type=type;this.detail=detail;}},
-    setTimeout:(fn,ms)=>{const t=setTimeout(fn,ms);t.unref();return t;},clearTimeout,
+    setTimeout:(fn,ms)=>{const t=setTimeout(fn,fastStartTimeout&&ms===5000?15:ms);t.unref();return t;},clearTimeout,
     fetch:async(url,opts)=>{requests.push({url,opts});if(fail)throw Error('offline');if(network.blocked)return new Promise((resolve,reject)=>opts.signal.addEventListener('abort',()=>reject(Error('aborted')),{once:true}));return new Response(new Uint8Array(size),{headers:{'content-length':String(size)}});}};
   vm.runInNewContext(fs.readFileSync('shared/young-learner-speech.js','utf8'),ctx);
   vm.runInNewContext(code,ctx);
   return {window,document,navigator,network,requests,audio,events,revoked,windowEvents,documentEvents,setPlaying:v=>playing=v};
 }
 
-test('prepares current + two next silently, deduplicates, and plays the cached file faster with pitch preserved', async()=>{
+test('prepares current + two next silently, deduplicates, and preserves grade 2 playback settings', async()=>{
   const s=setup();s.window.DanhGameFlow.prepare(['apple','pear','plum','not queued']);await flush();
   assert.equal(s.requests.length,3);assert.equal(s.audio.length,0);assert.equal(s.events.length,0);
   assert.equal(s.window.DanhGameFlow.stats.ready,3);
   s.window.DanhGameFlow.prepare(['apple','pear','plum']);await flush();assert.equal(s.requests.length,3);
   const result=s.window.DanhAnswerSpeech.listen('pear'),a=s.audio.at(-1);
-  assert.match(a.src,/^blob:/);assert.equal(a.playbackRate,1.15);assert.equal(a.preservesPitch,true);
+  assert.match(a.src,/^blob:/);assert.equal(a.playbackRate,.85);assert.equal(a.preservesPitch,true);
   a.onended();await result;assert.equal(s.requests.length,3);
   assert.deepEqual(s.events.map(e=>e.state),['playing','ended']);
   s.setPlaying(false);const slow=s.window.DanhAnswerSpeech.listen('apple');assert.equal(s.audio.at(-1).playbackRate,.85);s.audio.at(-1).onended();await slow;
 });
 
-test('game TTS is faster while study TTS keeps its slow reading', async()=>{
-  const s=setup();await s.window.DanhAnswerSpeech.say('apple',{preferSpeech:true});assert.equal(s.window.utterance.rate,.95);
+test('grade 2 game and study TTS use the same slow reading', async()=>{
+  const s=setup();await s.window.DanhAnswerSpeech.say('apple',{preferSpeech:true});assert.equal(s.window.utterance.rate,.82);
   s.setPlaying(false);await s.window.DanhAnswerSpeech.say('apple',{preferSpeech:true});assert.equal(s.window.utterance.rate,.82);
 });
 
@@ -65,7 +65,7 @@ test('grade 2 vocabulary cards slow recordings and device speech during study', 
   assert.equal(s.window.utterance.rate,.72);
   s.setPlaying(true);
   const game=s.window.DanhAnswerSpeech.listen('apple',{vocabulary:true});
-  assert.equal(s.audio.at(-1).playbackRate,1.15);
+  assert.equal(s.audio.at(-1).playbackRate,.70);
   s.audio.at(-1).onended();
   await game;
 });
@@ -101,6 +101,35 @@ test('failed warming never blocks direct playback; late rejection cannot restart
   const result=s.window.DanhAnswerSpeech.listen('apple');const a=s.audio[0];assert.match(a.src,/\/answer-audio\/.+\.mp3$/);
   s.window.DanhAnswerSpeech.stop();a.reject(Error('interrupted'));await result;await flush();
   assert.equal(s.audio.length,1);assert.equal(s.window.utterance,undefined);assert(!s.events.some(e=>e.state==='error'));
+});
+
+test('stalled audio falls back to speech without keeping the game waiting', async()=>{
+  const s=setup({neverStart:true,hold:true,fastStartTimeout:true});
+  const result=s.window.DanhAnswerSpeech.say('apple');
+  await new Promise(resolve=>setTimeout(resolve,40));
+  assert.equal(await result,true);
+  assert.equal(s.audio[0].paused,true);
+  assert.equal(s.window.utterance.text,'apple');
+});
+
+test('audio that starts is allowed to finish before the game continues', async()=>{
+  const s=setup({hold:true,fastStartTimeout:true});
+  let complete=false;
+  const result=s.window.DanhAnswerSpeech.say('apple').then(()=>{complete=true;});
+  await new Promise(resolve=>setTimeout(resolve,40));
+  assert.equal(complete,false);
+  s.audio[0].onended();
+  await result;
+  assert.equal(complete,true);
+});
+
+test('device speech that never starts releases the learning round', async()=>{
+  const s=setup({stalledSpeech:true,fastStartTimeout:true});
+  const result=s.window.DanhAnswerSpeech.say('apple',{preferSpeech:true});
+  const before=s.window.speechSynthesis.cancelled;
+  await new Promise(resolve=>setTimeout(resolve,40));
+  assert.equal(await result,true);
+  assert.equal(s.window.speechSynthesis.cancelled,before+1);
 });
 
 test('cache is bounded and page exit releases blob URLs', async()=>{

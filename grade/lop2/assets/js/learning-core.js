@@ -289,9 +289,9 @@
       else container.textContent = value;
     };
     const setText = (parent, selector, value) => { parent.querySelector(selector).textContent = value; };
-    const titles = { 'game-flip': window.DanhLetterLadder?.enabled ? 'Game 1 · Ghép chữ' : 'Game 1 · Flashcard', 'game-mcq': 'Game 2 · Trắc nghiệm', 'game-spelling': 'Game 3 · Chính tả' };
+    const titles = { 'game-flip': window.DanhLetterLadder?.enabled ? 'Game 1 · Ghép chữ' : 'Game 1 · Flashcard', 'game-mcq': 'Game 2 · Trắc nghiệm', 'game-spelling': 'Game 3 · Điền từ' };
     const ladder=window.DanhLetterLadder?.enabled?window.DanhLetterLadder.mount({topic,words,storage,selected:()=>learning.state.selected,effects,
-      goSpelling:()=>active==='game-spelling'?renderActive():show('game-spelling',{currentTarget:document.querySelector('[data-game-nav]')}),
+      goSpelling:()=>renderActive(),
       rerender:tab=>{if(tab)show(tab,{currentTarget:document.querySelector('[data-game-nav]')});else renderActive();}
     }):null;
 
@@ -412,7 +412,7 @@
     function renderActive() {
       if (!active || dialog.open) return;
       toolbar();
-      const inLadder=!!ladder&&(active==='game-flip'||active==='game-spelling'&&(ladder.hasFull()||ladder.game.state.active?.phase!==4));
+      const inLadder=!!ladder&&active==='game-flip';
       panel().querySelector('.learning-history').hidden=inLadder;
       if(pictureMode){panel().querySelector('h2').hidden=inLadder;panel().querySelector('.learning-pick').textContent='Chọn từ';}
       if(inLadder)feedback();
@@ -429,7 +429,7 @@
     }
     let cardView;
     function renderCards() {
-      if(ladder){ladder.render(panel().querySelector('.learning-stage'));return;}
+      if(ladder){ladder.render(panel().querySelector('.learning-stage'),true);return;}
       const cards = learning.cards(), stage = panel().querySelector('.learning-stage');
       const word = byId.get(cards.deck[cards.index]);
       window.DanhGameFlow?.prepare(cards.deck.slice(cards.index,cards.index+3).map(id=>byId.get(id)),stage);
@@ -512,7 +512,6 @@
     }
     function renderQuestion(game) {
       const stage = panel().querySelector('.learning-stage'); stage.replaceChildren();
-      if(game==='spelling'&&ladder&&(ladder.hasFull()||ladder.game.state.active?.phase!==4)){ladder.render(stage,ladder.hasFull());return;}
       stage.classList.remove('letter-ladder');
       const round = learning.round(game);
       if (round.index >= round.deck.length) {
@@ -674,7 +673,7 @@
     });
     onSelectionChange?.([...learning.state.selected]);
     if(ladder&&new URLSearchParams(location.search).get('game')==='letters'){
-      show(ladder.hasFull()?'game-spelling':'game-flip',{currentTarget:document.querySelector('[data-game-nav]')});
+      show('game-flip',{currentTarget:document.querySelector('[data-game-nav]')});
     } else if (typeof initialTab === 'string' && el(initialTab)?.classList.contains('tab-content')) {
       const control = document.querySelector(`nav [data-tab="${initialTab}"]`);
       show(initialTab, { currentTarget: control });

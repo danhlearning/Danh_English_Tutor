@@ -37,7 +37,7 @@
   const games = gameTabs.map(button => ({ id: tabId(button), label: ({
     'game-flip': window.DanhLetterLadder?.enabled ? 'Ghép chữ' : 'Lật thẻ',
     'game-mcq': 'Trắc nghiệm',
-    'game-spelling': 'Chính tả',
+    'game-spelling': 'Điền từ',
     'game-count': 'Viết câu'
   })[tabId(button)] })).filter(game => game.label);
   gameTabs.forEach(button => button.remove());

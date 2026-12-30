@@ -417,12 +417,16 @@
     audio.preservesPitch=true;
     return new Promise(resolve=>{
       let finished=false;
-      const done=(success=true)=>{if(finished)return;finished=true;clearTimeout(timeout);if(finishAnswerSpeech===done)finishAnswerSpeech=null;if(answerAudio===audio)answerAudio=null;resolve(success);};
-      const timeout=setTimeout(done,Math.max(20000,text.length*180+4000));finishAnswerSpeech=done;
+      let timeout;
+      const done=(success=true)=>{if(finished)return;finished=true;clearTimeout(timeout);audio.onended=audio.onplaying=audio.onerror=null;if(finishAnswerSpeech===done)finishAnswerSpeech=null;if(answerAudio===audio)answerAudio=null;resolve(success);};
+      const timedOut=(started)=>{if(finished)return;try{audio.pause();if(!cached?.player){audio.removeAttribute('src');audio.load();}}catch{}done(started);};
+      // A request that never starts should not hold the whole learning round.
+      // Once playback starts, allow the recording to finish at its normal speed.
+      timeout=setTimeout(()=>timedOut(false),5000);finishAnswerSpeech=done;
       audio.onended=()=>{answerSpeechState('ended','audio',text);done();};
-      audio.onplaying=()=>{if(!finished)answerSpeechState('playing','audio',text);};
+      audio.onplaying=()=>{if(!finished){clearTimeout(timeout);timeout=setTimeout(()=>timedOut(true),Math.max(20000,text.length*180+4000));answerSpeechState('playing','audio',text);}};
       const failed=()=>{if(finished)return;document.dispatchEvent(new CustomEvent('danh-answer-speech',{detail:{state:'error',mode:'audio',text}}));done(false);};
-      audio.onerror=failed;audio.play().catch(failed);
+      audio.onerror=failed;try{Promise.resolve(audio.play()).catch(failed);}catch{failed();}
     });
   };
   window.DanhAnswerSpeech={
@@ -461,11 +465,11 @@
         return new Promise(resolve=>{
           let finished=false;
           const done=()=>{if(finished)return;finished=true;clearTimeout(timeout);if(finishAnswerSpeech===done)finishAnswerSpeech=null;resolve(true);};
-          const timeout=setTimeout(done,Math.max(20000,clean.length*180+4000));
+          let timeout=setTimeout(()=>{if(finished)return;done();try{window.speechSynthesis.cancel();}catch{}},5000);
           finishAnswerSpeech=done;
-          utterance.onstart=()=>answerSpeechState('playing','speech',clean);
+          utterance.onstart=()=>{if(finished)return;clearTimeout(timeout);timeout=setTimeout(()=>{if(finished)return;done();try{window.speechSynthesis.cancel();}catch{}},Math.max(20000,clean.length*180+4000));answerSpeechState('playing','speech',clean);};
           const fallback=()=>{if(finished)return;if(speechToken!==answerSpeechToken||(!manual&&!answerSpeechEnabled())||document.hidden){done();return;}clearTimeout(timeout);if(deviceOnly){done();return;}playAnswerAudio(clean,manual,vocabulary).then(done);};
-          utterance.onend=()=>{answerSpeechState('ended','speech',clean);done();};utterance.onerror=event=>{if(['canceled','interrupted'].includes(event.error))done();else fallback();};
+          utterance.onend=()=>{if(finished)return;answerSpeechState('ended','speech',clean);done();};utterance.onerror=event=>{if(['canceled','interrupted'].includes(event.error))done();else fallback();};
           try{window.speechSynthesis.speak(utterance);}catch{fallback();}
         });
       }catch{return false;}

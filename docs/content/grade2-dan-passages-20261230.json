@@ -1,0 +1,311 @@
+{
+  "provider": "ElevenLabs",
+  "voice": "Dan - Friendly, Relaxed & Real",
+  "model": "Eleven Turbo v2",
+  "speed": 0.7,
+  "playbackRate": 1,
+  "review": "Downloaded from ElevenLabs; spoken content has not been listened to or verified.",
+  "items": [
+    {
+      "topic": "gsunit5",
+      "text": "This is my classroom. I have a book. I read my book.",
+      "file": "grade/lop2/assets/audio/short-passages-dan/gsunit5.mp3",
+      "source": "ElevenLabs_2026-12-30T19_04_36_Dan - Friendly, Relaxed & Real_pvc_s50_t2.mp3",
+      "sha256": "ff15bc8dde78074607647ec906400bd97bee2869e6f0027602e9fd02452b0658"
+    },
+    {
+      "topic": "gsunit6",
+      "text": "I am on a farm. I see a cow. The cow is big.",
+      "file": "grade/lop2/assets/audio/short-passages-dan/gsunit6.mp3",
+      "source": "ElevenLabs_2026-12-30T19_04_42_Dan - Friendly, Relaxed & Real_pvc_s50_t2.mp3",
+      "sha256": "69246c1b2d904c9b7a4a75b4172a3b129158d9c5873d24f3362585ee9121d844"
+    },
+    {
+      "topic": "gsunit7",
+      "text": "This is the kitchen. I see a cup. The cup is on the table.",
+      "file": "grade/lop2/assets/audio/short-passages-dan/gsunit7.mp3",
+      "source": "ElevenLabs_2026-12-30T19_04_47_Dan - Friendly, Relaxed & Real_pvc_s50_t2.mp3",
+      "sha256": "e89fcc87221cb1bca41445e0f8f8f3f1fa75c9d699a48a39c67198aaa0c660b8"
+    },
+    {
+      "topic": "gsunit8",
+      "text": "This is my village. I see a house. The house is small.",
+      "file": "grade/lop2/assets/audio/short-passages-dan/gsunit8.mp3",
+      "source": "ElevenLabs_2026-12-30T19_04_52_Dan - Friendly, Relaxed & Real_pvc_s50_t2.mp3",
+      "sha256": "456bc60715a50aeae5482a8a40662b872bcdc036d10852364c3862f5441dc2ac"
+    },
+    {
+      "topic": "gsunit9",
+      "text": "I am at the store. I see apples. I like apples.",
+      "file": "grade/lop2/assets/audio/short-passages-dan/gsunit9.mp3",
+      "source": "ElevenLabs_2026-12-30T19_05_05_Dan - Friendly, Relaxed & Real_pvc_s50_t2.mp3",
+      "sha256": "3a4c6e3606615f9def0530c23df99e56062d53ab34cf3db158b93ea1964822b3"
+    },
+    {
+      "topic": "gsunit10",
+      "text": "I am at the zoo. I see a tiger. The tiger is big.",
+      "file": "grade/lop2/assets/audio/short-passages-dan/gsunit10.mp3",
+      "source": "ElevenLabs_2026-12-30T19_05_10_Dan - Friendly, Relaxed & Real_pvc_s50_t2.mp3",
+      "sha256": "215f0a5dbfb40f706d2285534d1e2e90590ef1c1f220a53ec86b55e182dc4f45"
+    },
+    {
+      "topic": "gsunit11",
+      "text": "I am in the playground. I play with my friend. We are happy.",
+      "file": "grade/lop2/assets/audio/short-passages-dan/gsunit11.mp3",
+      "source": "ElevenLabs_2026-12-30T19_05_17_Dan - Friendly, Relaxed & Real_pvc_s50_t2.mp3",
+      "sha256": "1339b57b84ed904f4a3fa6717c8a7d6d57a9f1a5431cc8c8ca7bd766dfec8a0d"
+    },
+    {
+      "topic": "gsunit12",
+      "text": "I am at a café. I drink milk. My friend drinks juice.",
+      "file": "grade/lop2/assets/audio/short-passages-dan/gsunit12.mp3",
+      "source": "ElevenLabs_2026-12-30T19_05_22_Dan - Friendly, Relaxed & Real_pvc_s50_t2.mp3",
+      "sha256": "e651df1972d3539cb76f03012cbd2375bf5448be905604cf166e965787c38a87"
+    },
+    {
+      "topic": "gsunit13",
+      "text": "I have three pencils. My friend has two pencils. We count our pencils.",
+      "file": "grade/lop2/assets/audio/short-passages-dan/gsunit13.mp3",
+      "source": "ElevenLabs_2026-12-30T19_05_34_Dan - Friendly, Relaxed & Real_pvc_s50_t2.mp3",
+      "sha256": "ad42d32c719b62bfc338acc848851d572aed4c0dcdbcf661ccddaf88b4cce32b"
+    },
+    {
+      "topic": "gsunit14",
+      "text": "I am at home. I read a book. My cat is with me.",
+      "file": "grade/lop2/assets/audio/short-passages-dan/gsunit14.mp3",
+      "source": "ElevenLabs_2026-12-30T19_05_39_Dan - Friendly, Relaxed & Real_pvc_s50_t2.mp3",
+      "sha256": "6f9573156c2557664764b50c69aebda25c1bf35410fc4d1c8e93221efa024db8"
+    },
+    {
+      "topic": "gsunit15",
+      "text": "I see a shirt. The shirt is blue. I like the blue shirt.",
+      "file": "grade/lop2/assets/audio/short-passages-dan/gsunit15.mp3",
+      "source": "ElevenLabs_2026-12-30T19_05_45_Dan - Friendly, Relaxed & Real_pvc_s50_t2.mp3",
+      "sha256": "77c0be85ad08e66c61db70f1240cd422553c5422f31edf09bee8c5cdd1d61110"
+    },
+    {
+      "topic": "gsunit16",
+      "text": "I am at the campsite. I see a tent. The tent is big.",
+      "file": "grade/lop2/assets/audio/short-passages-dan/gsunit16.mp3",
+      "source": "ElevenLabs_2026-12-30T19_05_50_Dan - Friendly, Relaxed & Real_pvc_s50_t2.mp3",
+      "sha256": "43acb9df23a212a523e36b8171b892e2a6489f15796659e30055cee922f935da"
+    },
+    {
+      "topic": "animals",
+      "text": "I have a cat. My cat is small. It likes to play.",
+      "file": "grade/lop2/assets/audio/short-passages-dan/animals.mp3",
+      "source": "ElevenLabs_2026-12-30T19_06_01_Dan - Friendly, Relaxed & Real_pvc_s50_t2.mp3",
+      "sha256": "fe63754a600ee1e575f6b14c69950e994e933e213ae1d1141a333f27932bd445"
+    },
+    {
+      "topic": "clothes",
+      "text": "This is my shirt. It is blue. I like my shirt.",
+      "file": "grade/lop2/assets/audio/short-passages-dan/clothes.mp3",
+      "source": "ElevenLabs_2026-12-30T19_06_06_Dan - Friendly, Relaxed & Real_pvc_s50_t2.mp3",
+      "sha256": "968a8f5cab41f7778896890ce015dc9f7714439be97673fbf3f05f49270497ec"
+    },
+    {
+      "topic": "colors",
+      "text": "I have a red ball. My friend has a blue ball. We play together.",
+      "file": "grade/lop2/assets/audio/short-passages-dan/colors.mp3",
+      "source": "ElevenLabs_2026-12-30T19_06_11_Dan - Friendly, Relaxed & Real_pvc_s50_t2.mp3",
+      "sha256": "e36f93652f86c34fb6c3cadcc73f0c588ec13d3d34f13b5a489e638d65d61362"
+    },
+    {
+      "topic": "dates",
+      "text": "Today is Monday. I go to school. I see my friends.",
+      "file": "grade/lop2/assets/audio/short-passages-dan/dates.mp3",
+      "source": "ElevenLabs_2026-12-30T19_06_16_Dan - Friendly, Relaxed & Real_pvc_s50_t2.mp3",
+      "sha256": "176f93e815943db1f4b50a3ae1d759a3429e27c03c3db12fbfeabd0fdc508ffd"
+    },
+    {
+      "topic": "familyfriends",
+      "text": "This is my family. I love my mother and father. We are happy together.",
+      "file": "grade/lop2/assets/audio/short-passages-dan/familyfriends.mp3",
+      "source": "ElevenLabs_2026-12-30T19_06_21_Dan - Friendly, Relaxed & Real_pvc_s50_t2.mp3",
+      "sha256": "63ba235e01e69025db9eaea9f09a45e1dd77f178f310c074ea1809fb146a4851"
+    },
+    {
+      "topic": "feeling",
+      "text": "I am happy today. I play with my friend. My friend is happy, too.",
+      "file": "grade/lop2/assets/audio/short-passages-dan/feeling.mp3",
+      "source": "ElevenLabs_2026-12-30T19_06_27_Dan - Friendly, Relaxed & Real_pvc_s50_t2.mp3",
+      "sha256": "658013a9ded9658a1d04ec5c8c43120826e1f020dc48401a33b02a05781f8082"
+    },
+    {
+      "topic": "fooddrinks",
+      "text": "I like rice and fish. I drink water. My lunch is yummy.",
+      "file": "grade/lop2/assets/audio/short-passages-dan/fooddrinks.mp3",
+      "source": "ElevenLabs_2026-12-30T19_06_43_Dan - Friendly, Relaxed & Real_pvc_s50_t2.mp3",
+      "sha256": "98eb821b500e23b857c3b8eda19fa43428670ff80038a4f47c391dd0659097b0"
+    },
+    {
+      "topic": "fruits",
+      "text": "I have an apple and a banana. The apple is red. The banana is yellow.",
+      "file": "grade/lop2/assets/audio/short-passages-dan/fruits.mp3",
+      "source": "ElevenLabs_2026-12-30T19_06_48_Dan - Friendly, Relaxed & Real_pvc_s50_t2.mp3",
+      "sha256": "b7f2b544c5188045708db5078e397d0820ce470c2e479c239a279682778e382f"
+    },
+    {
+      "topic": "numbers",
+      "text": "I have two pencils. My friend has three pencils. We have five pencils.",
+      "file": "grade/lop2/assets/audio/short-passages-dan/numbers.mp3",
+      "source": "ElevenLabs_2026-12-30T19_06_53_Dan - Friendly, Relaxed & Real_pvc_s50_t2.mp3",
+      "sha256": "18044c903c2c035be5af8ee2f6f627f4b646b4e4d5c82bbadde4b7cf3a941e4d"
+    },
+    {
+      "topic": "schoolsupplies",
+      "text": "This is my school bag. I have a book and a ruler. I put them in my bag.",
+      "file": "grade/lop2/assets/audio/short-passages-dan/schoolsupplies.mp3",
+      "source": "ElevenLabs_2026-12-30T19_06_59_Dan - Friendly, Relaxed & Real_pvc_s50_t2.mp3",
+      "sha256": "bcb0cd6c93d2e027c6c0e892b28efcbbaa2218da574c170ecde02624c9fd6b92"
+    },
+    {
+      "topic": "bodyparts",
+      "text": "I have two eyes and two ears. I see with my eyes. I hear with my ears.",
+      "file": "grade/lop2/assets/audio/short-passages-dan/bodyparts.mp3",
+      "source": "ElevenLabs_2026-12-30T19_07_04_Dan - Friendly, Relaxed & Real_pvc_s50_t2.mp3",
+      "sha256": "cc93c862877de4edc7c76db39802e3f7de5e368eab21aafa50d1a4385b41b394"
+    },
+    {
+      "topic": "householditems",
+      "text": "This is my home. I see a table and a chair. The chair is by the table.",
+      "file": "grade/lop2/assets/audio/short-passages-dan/householditems.mp3",
+      "source": "ElevenLabs_2026-12-30T19_07_08_Dan - Friendly, Relaxed & Real_pvc_s50_t2.mp3",
+      "sha256": "63ca1c0e79fe04581497a7bfc6bd1a6d1c1df367401ef149fee7558765118346"
+    },
+    {
+      "topic": "verbs",
+      "text": "I can run. I can jump. I can play with my friends.",
+      "file": "grade/lop2/assets/audio/short-passages-dan/verbs.mp3",
+      "source": "ElevenLabs_2026-12-30T19_07_21_Dan - Friendly, Relaxed & Real_pvc_s50_t2.mp3",
+      "sha256": "2ceef0e72256e1a0e6ecd2d13d18140175a3a529eaf4d8dae601687a03505160"
+    },
+    {
+      "topic": "nouns",
+      "text": "I see a tree. A bird is in the tree. A cat is under the tree.",
+      "file": "grade/lop2/assets/audio/short-passages-dan/nouns.mp3",
+      "source": "ElevenLabs_2026-12-30T19_07_25_Dan - Friendly, Relaxed & Real_pvc_s50_t2.mp3",
+      "sha256": "7c02ee1fed371892b0db45a2e8cccd91c2904e20b339b173a8dfdc873e53b059"
+    },
+    {
+      "topic": "adjectives",
+      "text": "I have two balls. The red ball is big. The blue ball is small.",
+      "file": "grade/lop2/assets/audio/short-passages-dan/adjectives.mp3",
+      "source": "ElevenLabs_2026-12-30T19_07_31_Dan - Friendly, Relaxed & Real_pvc_s50_t2.mp3",
+      "sha256": "5a8e59b8cd2e4f8a21b5886c795d30cfc3242c9c285ed4a74a38fb15d48ab7a9"
+    },
+    {
+      "topic": "shapes",
+      "text": "I see a circle. I see a square. I draw a circle and a square.",
+      "file": "grade/lop2/assets/audio/short-passages-dan/shapes.mp3",
+      "source": "ElevenLabs_2026-12-30T19_07_36_Dan - Friendly, Relaxed & Real_pvc_s50_t2.mp3",
+      "sha256": "8be965c6ee6f6d21ee2397118358f5dedc8685f97d0f555ed97526b9a7f2e3b1"
+    },
+    {
+      "topic": "toys",
+      "text": "I have a teddy bear. My teddy bear is brown. I play with it every day.",
+      "file": "grade/lop2/assets/audio/short-passages-dan/toys.mp3",
+      "source": "ElevenLabs_2026-12-30T19_07_40_Dan - Friendly, Relaxed & Real_pvc_s50_t2.mp3",
+      "sha256": "a37959d114dc9428b651d67e7e0a2753865419d25cab12eb9e22eeec60df56cc"
+    },
+    {
+      "topic": "weather",
+      "text": "It is sunny today. I go to the park. I play with my ball.",
+      "file": "grade/lop2/assets/audio/short-passages-dan/weather.mp3",
+      "source": "ElevenLabs_2026-12-30T19_07_46_Dan - Friendly, Relaxed & Real_pvc_s50_t2.mp3",
+      "sha256": "57aefa247146b372aefae7c23c3ac69ef47d003f3333ae360458330034819e5a"
+    },
+    {
+      "topic": "rooms",
+      "text": "This is my home. I sleep in my bedroom. I eat in the kitchen.",
+      "file": "grade/lop2/assets/audio/short-passages-dan/rooms.mp3",
+      "source": "ElevenLabs_2026-12-30T19_07_59_Dan - Friendly, Relaxed & Real_pvc_s50_t2.mp3",
+      "sha256": "7262acfbc79f4cb54ee5d20c04318ef1d8e6a4d810a1c7ac33daaa727f7b00e5"
+    },
+    {
+      "topic": "transport",
+      "text": "I go to school by bus. I see a car and a bike. The bus is yellow.",
+      "file": "grade/lop2/assets/audio/short-passages-dan/transport.mp3",
+      "source": "ElevenLabs_2026-12-30T19_08_04_Dan - Friendly, Relaxed & Real_pvc_s50_t2.mp3",
+      "sha256": "6e537a74549362628174302ab5f0afd089afc687e4ffd87352a73d2ab4fba1be"
+    },
+    {
+      "topic": "clocks",
+      "text": "It is seven o'clock. I get up. It is time for school.",
+      "file": "grade/lop2/assets/audio/short-passages-dan/clocks.mp3",
+      "source": "ElevenLabs_2026-12-30T19_08_09_Dan - Friendly, Relaxed & Real_pvc_s50_t2.mp3",
+      "sha256": "2675fd041f2c9e2a8b3a93bfa874f1ffc0f04df8a61315902f40591aa460dff8"
+    },
+    {
+      "topic": "jobs",
+      "text": "My mother is a teacher. She works at a school. I love my mother.",
+      "file": "grade/lop2/assets/audio/short-passages-dan/jobs.mp3",
+      "source": "ElevenLabs_2026-12-30T19_08_14_Dan - Friendly, Relaxed & Real_pvc_s50_t2.mp3",
+      "sha256": "50e1b61931846e9c6d90d96a7ab9e5c224465e24150abb15a76b899f4eed19fe"
+    },
+    {
+      "topic": "music",
+      "text": "I like music. My friend plays the piano. We sing together.",
+      "file": "grade/lop2/assets/audio/short-passages-dan/music.mp3",
+      "source": "ElevenLabs_2026-12-30T19_08_18_Dan - Friendly, Relaxed & Real_pvc_s50_t2.mp3",
+      "sha256": "722c1a61fb50482a0e2b8afe31765c3894e2269205500285bbb903f38c043106"
+    },
+    {
+      "topic": "health",
+      "text": "I have a headache. I tell my mother. I rest at home.",
+      "file": "grade/lop2/assets/audio/short-passages-dan/health.mp3",
+      "source": "ElevenLabs_2026-12-30T19_08_23_Dan - Friendly, Relaxed & Real_pvc_s50_t2.mp3",
+      "sha256": "000bd7161783eff8e0317fc3d7267eea766b3b5aa8d3145087d3687921957ff6"
+    },
+    {
+      "topic": "safety",
+      "text": "I see a stop sign. I stop and look. I hold an adult's hand.",
+      "file": "grade/lop2/assets/audio/short-passages-dan/safety.mp3",
+      "source": "ElevenLabs_2026-12-30T19_08_36_Dan - Friendly, Relaxed & Real_pvc_s50_t2.mp3",
+      "sha256": "b43ed7a6c74fd7af19652b8a06b71352572e91df34d478f7ad05958384447ebb"
+    },
+    {
+      "topic": "plants",
+      "text": "I have a plant. I give it water. It grows in the sun.",
+      "file": "grade/lop2/assets/audio/short-passages-dan/plants.mp3",
+      "source": "ElevenLabs_2026-12-30T19_08_41_Dan - Friendly, Relaxed & Real_pvc_s50_t2.mp3",
+      "sha256": "3eb37a58001c00fb70977af6f952f97104d2010837c4b9f5dbcf0d38c1148331"
+    },
+    {
+      "topic": "stories",
+      "text": "I read a story. A little rabbit has a friend. They play together.",
+      "file": "grade/lop2/assets/audio/short-passages-dan/stories.mp3",
+      "source": "ElevenLabs_2026-12-30T19_08_46_Dan - Friendly, Relaxed & Real_pvc_s50_t2.mp3",
+      "sha256": "19368f70117c9f4d41e8183dcf110be101127e17296bc5b3ea7a6513c6b25b2a"
+    },
+    {
+      "topic": "tickets",
+      "text": "I go to the zoo with my family. We have tickets. We see many animals.",
+      "file": "grade/lop2/assets/audio/short-passages-dan/tickets.mp3",
+      "source": "ElevenLabs_2026-12-30T19_08_51_Dan - Friendly, Relaxed & Real_pvc_s50_t2.mp3",
+      "sha256": "29e4e5f4843623103d9765d4835a59080f9e4266fe5bc64de05c78df536b26f2"
+    },
+    {
+      "topic": "cooking",
+      "text": "I make a fruit salad with my mother. We wash the fruit. We eat it together.",
+      "file": "grade/lop2/assets/audio/short-passages-dan/cooking.mp3",
+      "source": "ElevenLabs_2026-12-30T19_08_56_Dan - Friendly, Relaxed & Real_pvc_s50_t2.mp3",
+      "sha256": "96242ded3a3f9d7937eab406e7618272a67f410a93224205cc0d5e4f04ac8e30"
+    },
+    {
+      "topic": "celebrations",
+      "text": "It is my birthday. I have a cake. My friends sing for me.",
+      "file": "grade/lop2/assets/audio/short-passages-dan/celebrations.mp3",
+      "source": "ElevenLabs_2026-12-30T19_09_01_Dan - Friendly, Relaxed & Real_pvc_s50_t2.mp3",
+      "sha256": "c463c4e495a8289f2eb10a8cca45c354cfe993ae1114cc138a09bf85d965a209"
+    },
+    {
+      "topic": "countries",
+      "text": "I live in Vietnam. My friend lives in Japan. We are friends.",
+      "file": "grade/lop2/assets/audio/short-passages-dan/countries.mp3",
+      "source": "ElevenLabs_2026-12-30T19_09_05_Dan - Friendly, Relaxed & Real_pvc_s50_t2.mp3",
+      "sha256": "fed7b50031239230e6b78b2f502481759497094bce0c45fcf68c499dfd9d0b4b"
+    }
+  ]
+}
