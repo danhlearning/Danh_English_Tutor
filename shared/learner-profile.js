@@ -274,6 +274,9 @@
     const word = text.toLowerCase();
     const colorExample = /\/grade\/lop2\/colors\.html$/i.test(new URL(document.baseURI).pathname) && window.DanhColorExampleRecordings?.get(word);
     if (colorExample) return colorExample;
+    const exampleTopic = document.body?.dataset.topic || new URL(document.baseURI).pathname.match(/\/grade\/lop2\/(verbs|fruits|fooddrinks)\.html$/i)?.[1];
+    const example = Object.values(window.DanhGrade2Examples?.[exampleTopic] || {}).find(item => item.sentence.toLowerCase() === word);
+    if (example) return example.file;
     const animalExample = animalsPage && window.DanhAnimalExamples?.recordings.get(word);
     if (animalExample) return animalExample;
     if (/\/grade\/lop6\//.test(document.baseURI) && grade6DanWords.has(word)) return `grade/lop6/assets/audio/dan-20261226/${word.replaceAll(' ', '-')}.mp3`;

@@ -205,11 +205,14 @@
         <div class="word-title">${item.name}</div>
         <div class="phonetic">${item.ipa}</div>
         <div class="meaning">${item.meaning}</div>
-        <div class="example-box">
-          <b>Ví dụ:</b> <i>"It is ${item.article} ${item.name.toLowerCase()}."</i>
-        </div>
+        <button type="button" class="example-box grade2-example-listen"><b>Ví dụ:</b> <i lang="en"></i></button>
         <button class="audio-btn" onclick="speak('${item.name}')">🔊</button>
       `;
+      const example = card.querySelector('.grade2-example-listen');
+      const sentence = window.DanhGrade2Examples['fruits'][item.name.toLowerCase()].sentence;
+      example.querySelector('i').textContent = sentence;
+      example.setAttribute('aria-label', `Nghe câu: ${sentence}`);
+      example.addEventListener('click', () => window.DanhAnswerSpeech.listen(sentence));
       grid.appendChild(card);
     });
   }

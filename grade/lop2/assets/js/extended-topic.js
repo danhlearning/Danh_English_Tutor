@@ -254,7 +254,18 @@
         flag.draggable = false;
         card.append(flag);
       }
-      card.append(english, ipa, meaning, audio); grid.append(card);
+      card.append(english, ipa, meaning, audio);
+      const example = window.DanhGrade2Examples?.[topic.id]?.[word.name.toLowerCase()];
+      if (example) {
+        const sentence = document.createElement('button');
+        sentence.type = 'button';
+        sentence.className = 'grade2-example-listen';
+        sentence.textContent = example.sentence;
+        sentence.setAttribute('aria-label', `Nghe câu: ${example.sentence}`);
+        sentence.addEventListener('click', () => window.DanhAnswerSpeech.listen(example.sentence));
+        card.append(sentence);
+      }
+      grid.append(card);
     }
     el('sentence-pattern').textContent = topic.pattern;
     const list = el('sentence-examples');
